@@ -1,0 +1,76 @@
+{
+ "category": "FortiProxy",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiProxy-2000E",
+   "category": "FortiProxy",
+   "end_of_order": "2023-10-02",
+   "last_service_extension": "2027-10-02",
+   "end_of_support": "2028-10-02",
+   "last_supported_software": null,
+   "notice_published": "2023-07-04T06:15:04-07:00",
+   "title_raw": "FortiProxy-2000E"
+  },
+  {
+   "model": "FortiProxy-2000G-TAA-FGDUS",
+   "category": "FortiProxy",
+   "end_of_order": "2024-01-29",
+   "last_service_extension": "2028-01-29",
+   "end_of_support": "2029-01-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-31T06:15:23-07:00",
+   "title_raw": "FortiProxy-2000G-TAA-FGDUS"
+  },
+  {
+   "model": "FortiProxy-4000E",
+   "category": "FortiProxy",
+   "end_of_order": "2023-09-03",
+   "last_service_extension": "2027-09-03",
+   "end_of_support": "2028-09-03",
+   "last_supported_software": null,
+   "notice_published": "2023-06-05T06:15:40-07:00",
+   "title_raw": "FortiProxy-4000E"
+  },
+  {
+   "model": "FortiProxy-400E",
+   "category": "FortiProxy",
+   "end_of_order": "2023-09-03",
+   "last_service_extension": "2027-09-03",
+   "end_of_support": "2028-09-03",
+   "last_supported_software": null,
+   "notice_published": "2023-06-05T06:15:40-07:00",
+   "title_raw": "FortiProxy-400E"
+  },
+  {
+   "model": "FortiProxy-400E-TAA-FGDUS",
+   "category": "FortiProxy",
+   "end_of_order": "2024-01-29",
+   "last_service_extension": "2028-01-29",
+   "end_of_support": "2029-01-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-31T06:15:22-07:00",
+   "title_raw": "FortiProxy-400E-TAA-FGDUS"
+  },
+  {
+   "model": "FortiProxy-400G",
+   "category": "FortiProxy",
+   "end_of_order": "2026-12-31",
+   "last_service_extension": "2030-12-31",
+   "end_of_support": "2031-12-31",
+   "last_supported_software": null,
+   "notice_published": "2026-10-02T00:10:10-07:00",
+   "title_raw": "FortiProxy-400G"
+  },
+  {
+   "model": "LIC-FPRXY-VM01",
+   "category": "FortiProxy",
+   "end_of_order": "2022-10-30",
+   "last_service_extension": "2026-10-30",
+   "end_of_support": "2027-10-30",
+   "last_supported_software": null,
+   "notice_published": "2022-08-01T06:15:46-07:00",
+   "title_raw": "LIC-FPRXY-VM01"
+  }
+ ]
+}

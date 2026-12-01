@@ -1,0 +1,56 @@
+{
+ "category": "FortiDNS",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiDNS-1000C",
+   "category": "FortiDNS",
+   "end_of_order": "2014-03-11",
+   "last_service_extension": "2018-03-11",
+   "end_of_support": "2019-03-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDNS-1000C"
+  },
+  {
+   "model": "FortiDNS-1000C-G",
+   "category": "FortiDNS",
+   "end_of_order": "2014-04-14",
+   "last_service_extension": "2018-04-14",
+   "end_of_support": "2019-04-14",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDNS-1000C-G"
+  },
+  {
+   "model": "FortiDNS-3000D",
+   "category": "FortiDNS",
+   "end_of_order": "2015-07-27",
+   "last_service_extension": "2019-07-27",
+   "end_of_support": "2020-07-27",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDNS-3000D"
+  },
+  {
+   "model": "FortiDNS-400C",
+   "category": "FortiDNS",
+   "end_of_order": "2015-07-27",
+   "last_service_extension": "2019-07-27",
+   "end_of_support": "2020-07-27",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDNS-400C"
+  },
+  {
+   "model": "FortiDNS-400C-G",
+   "category": "FortiDNS",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:23-07:00",
+   "title_raw": "FortiDNS-400C-G"
+  }
+ ]
+}

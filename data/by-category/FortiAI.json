@@ -1,0 +1,16 @@
+{
+ "category": "FortiAI",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiAI-VM",
+   "category": "FortiAI",
+   "end_of_order": "2022-04-03",
+   "last_service_extension": "2026-04-03",
+   "end_of_support": "2027-04-03",
+   "last_supported_software": null,
+   "notice_published": "2022-03-10T12:23:31-08:00",
+   "title_raw": "FortiAI-VM"
+  }
+ ]
+}

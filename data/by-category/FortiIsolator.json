@@ -1,0 +1,26 @@
+{
+ "category": "FortiIsolator",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiIsolator VM",
+   "category": "FortiIsolator",
+   "end_of_order": "2026-05-10",
+   "last_service_extension": "2030-05-10",
+   "end_of_support": "2031-05-10",
+   "last_supported_software": null,
+   "notice_published": "2026-02-09T00:10:20-08:00",
+   "title_raw": "FortiIsolator VM"
+  },
+  {
+   "model": "FortiIsolator-1000F",
+   "category": "FortiIsolator",
+   "end_of_order": "2024-08-04",
+   "last_service_extension": "2028-08-04",
+   "end_of_support": "2029-08-04",
+   "last_supported_software": null,
+   "notice_published": "2024-05-06T06:15:10-07:00",
+   "title_raw": "FortiIsolator-1000F"
+  }
+ ]
+}

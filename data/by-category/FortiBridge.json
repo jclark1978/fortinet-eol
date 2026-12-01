@@ -1,0 +1,196 @@
+{
+ "category": "FortiBridge",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiBridge-1000",
+   "category": "FortiBridge",
+   "end_of_order": "2008-10-16",
+   "last_service_extension": "2012-10-16",
+   "end_of_support": "2013-10-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiBridge-1000"
+  },
+  {
+   "model": "FortiBridge-1000F",
+   "category": "FortiBridge",
+   "end_of_order": "2007-10-16",
+   "last_service_extension": "2009-10-16",
+   "end_of_support": "2012-10-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiBridge-1000F"
+  },
+  {
+   "model": "FortiBridge-2001",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:05-07:00",
+   "title_raw": "FortiBridge-2001"
+  },
+  {
+   "model": "FortiBridge-2001-G",
+   "category": "FortiBridge",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:16-07:00",
+   "title_raw": "FortiBridge-2001-G"
+  },
+  {
+   "model": "FortiBridge-2001F",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:07-07:00",
+   "title_raw": "FortiBridge-2001F"
+  },
+  {
+   "model": "FortiBridge-2001F-G",
+   "category": "FortiBridge",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:17-07:00",
+   "title_raw": "FortiBridge-2001F-G"
+  },
+  {
+   "model": "FortiBridge-2002",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:09-07:00",
+   "title_raw": "FortiBridge-2002"
+  },
+  {
+   "model": "FortiBridge-2002-G",
+   "category": "FortiBridge",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:19-07:00",
+   "title_raw": "FortiBridge-2002-G"
+  },
+  {
+   "model": "FortiBridge-2002F",
+   "category": "FortiBridge",
+   "end_of_order": "2018-05-08",
+   "last_service_extension": "2022-05-08",
+   "end_of_support": "2023-05-08",
+   "last_supported_software": null,
+   "notice_published": "2018-02-07T06:15:15-08:00",
+   "title_raw": "FortiBridge-2002F"
+  },
+  {
+   "model": "FortiBridge-2002F-G",
+   "category": "FortiBridge",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:20-07:00",
+   "title_raw": "FortiBridge-2002F-G"
+  },
+  {
+   "model": "FortiBridge-2002X",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:11-07:00",
+   "title_raw": "FortiBridge-2002X"
+  },
+  {
+   "model": "FortiBridge-2002X-G",
+   "category": "FortiBridge",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:22-07:00",
+   "title_raw": "FortiBridge-2002X-G"
+  },
+  {
+   "model": "FortiBridge-3002L",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:12-07:00",
+   "title_raw": "FortiBridge-3002L"
+  },
+  {
+   "model": "FortiBridge-3002S",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:14-07:00",
+   "title_raw": "FortiBridge-3002S"
+  },
+  {
+   "model": "FortiBridge-3004L",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:15-07:00",
+   "title_raw": "FortiBridge-3004L"
+  },
+  {
+   "model": "FortiBridge-3004S",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:17-07:00",
+   "title_raw": "FortiBridge-3004S"
+  },
+  {
+   "model": "FortiBridge-3004SL",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:18-07:00",
+   "title_raw": "FortiBridge-3004SL"
+  },
+  {
+   "model": "FortiBridge-3041S",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:20-07:00",
+   "title_raw": "FortiBridge-3041S"
+  },
+  {
+   "model": "FortiBridge-3042S",
+   "category": "FortiBridge",
+   "end_of_order": "2018-01-18",
+   "last_service_extension": "2022-01-18",
+   "end_of_support": "2023-01-18",
+   "last_supported_software": null,
+   "notice_published": "2017-10-20T06:15:21-07:00",
+   "title_raw": "FortiBridge-3042S"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "category": "FortiDDoS",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiDDOS Central Manager",
+   "category": "FortiDDoS",
+   "end_of_order": "2024-04-14",
+   "last_service_extension": "2028-04-14",
+   "end_of_support": "2029-04-14",
+   "last_supported_software": null,
+   "notice_published": "2024-01-15T06:15:30-08:00",
+   "title_raw": "FortiDDOS Central Manager"
+  },
+  {
+   "model": "FortiDDos-1000B",
+   "category": "FortiDDoS",
+   "end_of_order": "2021-04-16",
+   "last_service_extension": "2025-04-16",
+   "end_of_support": "2026-04-16",
+   "last_supported_software": null,
+   "notice_published": "2021-01-16T06:15:07-08:00",
+   "title_raw": "FortiDDos-1000B"
+  },
+  {
+   "model": "FortiDDos-1000B-DC",
+   "category": "FortiDDoS",
+   "end_of_order": "2020-01-13",
+   "last_service_extension": "2024-01-13",
+   "end_of_support": "2025-01-13",
+   "last_supported_software": null,
+   "notice_published": "2019-10-15T06:15:27-07:00",
+   "title_raw": "FortiDDos-1000B-DC"
+  },
+  {
+   "model": "FortiDDoS-100A",
+   "category": "FortiDDoS",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDDoS-100A"
+  },
+  {
+   "model": "FortiDDoS-100A-G",
+   "category": "FortiDDoS",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDDoS-100A-G"
+  },
+  {
+   "model": "FortiDDos-1200B",
+   "category": "FortiDDoS",
+   "end_of_order": "2021-10-13",
+   "last_service_extension": "2025-10-13",
+   "end_of_support": "2026-10-13",
+   "last_supported_software": null,
+   "notice_published": "2021-07-15T06:15:16-07:00",
+   "title_raw": "FortiDDos-1200B"
+  },
+  {
+   "model": "FortiDDoS-1500E",
+   "category": "FortiDDoS",
+   "end_of_order": "2026-08-30",
+   "last_service_extension": "2030-08-30",
+   "end_of_support": "2031-08-30",
+   "last_supported_software": null,
+   "notice_published": "2026-06-01T00:10:59-07:00",
+   "title_raw": "FortiDDoS-1500E"
+  },
+  {
+   "model": "FortiDDoS-2000B",
+   "category": "FortiDDoS",
+   "end_of_order": "2016-07-16",
+   "last_service_extension": "2020-07-16",
+   "end_of_support": "2021-07-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDDoS-2000B"
+  },
+  {
+   "model": "FortiDDos-2000B-USG",
+   "category": "FortiDDoS",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:26-07:00",
+   "title_raw": "FortiDDos-2000B-USG"
+  },
+  {
+   "model": "FortiDDoS-2000E",
+   "category": "FortiDDoS",
+   "end_of_order": "2026-04-15",
+   "last_service_extension": "2030-04-15",
+   "end_of_support": "2031-04-15",
+   "last_supported_software": null,
+   "notice_published": "2026-01-15T00:10:37-08:00",
+   "title_raw": "FortiDDoS-2000E"
+  },
+  {
+   "model": "FortiDDoS-200A",
+   "category": "FortiDDoS",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDDoS-200A"
+  },
+  {
+   "model": "FortiDDoS-200A-G",
+   "category": "FortiDDoS",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDDoS-200A-G"
+  },
+  {
+   "model": "FortiDDoS-200B",
+   "category": "FortiDDoS",
+   "end_of_order": "2020-01-13",
+   "last_service_extension": "2024-01-13",
+   "end_of_support": "2025-01-13",
+   "last_supported_software": null,
+   "notice_published": "2019-10-15T06:15:28-07:00",
+   "title_raw": "FortiDDoS-200B"
+  },
+  {
+   "model": "FortiDDoS-300A",
+   "category": "FortiDDoS",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDDoS-300A"
+  },
+  {
+   "model": "FortiDDoS-400B",
+   "category": "FortiDDoS",
+   "end_of_order": "2021-10-13",
+   "last_service_extension": "2025-10-13",
+   "end_of_support": "2026-10-13",
+   "last_supported_software": null,
+   "notice_published": "2021-07-15T06:15:15-07:00",
+   "title_raw": "FortiDDoS-400B"
+  },
+  {
+   "model": "FortiDDOS-600B",
+   "category": "FortiDDoS",
+   "end_of_order": "2020-10-13",
+   "last_service_extension": "2024-10-13",
+   "end_of_support": "2025-10-13",
+   "last_supported_software": null,
+   "notice_published": "2020-07-15T06:15:24-07:00",
+   "title_raw": "FortiDDOS-600B"
+  },
+  {
+   "model": "FortiDDoS-800B",
+   "category": "FortiDDoS",
+   "end_of_order": "2020-12-14",
+   "last_service_extension": "2024-12-14",
+   "end_of_support": "2025-12-14",
+   "last_supported_software": null,
+   "notice_published": "2020-09-15T06:17:49-07:00",
+   "title_raw": "FortiDDoS-800B"
+  },
+  {
+   "model": "FortiDDOS-900B",
+   "category": "FortiDDoS",
+   "end_of_order": "2020-05-21",
+   "last_service_extension": "2024-05-21",
+   "end_of_support": "2025-05-21",
+   "last_supported_software": null,
+   "notice_published": "2020-02-21T06:15:33-08:00",
+   "title_raw": "FortiDDOS-900B"
+  }
+ ]
+}

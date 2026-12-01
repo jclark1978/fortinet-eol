@@ -1,0 +1,46 @@
+{
+ "category": "FortiCam",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiCam-20A",
+   "category": "FortiCam",
+   "end_of_order": "2015-09-23",
+   "last_service_extension": "2019-09-23",
+   "end_of_support": "2020-09-23",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCam-20A"
+  },
+  {
+   "model": "FortiCam-MB13",
+   "category": "FortiCam",
+   "end_of_order": "2015-09-23",
+   "last_service_extension": "2019-09-23",
+   "end_of_support": "2020-09-23",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCam-MB13"
+  },
+  {
+   "model": "FortiCam-OB20",
+   "category": "FortiCam",
+   "end_of_order": "2015-09-23",
+   "last_service_extension": "2019-09-23",
+   "end_of_support": "2020-09-23",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCam-OB20"
+  },
+  {
+   "model": "FortiCam-OB20-Mount",
+   "category": "FortiCam",
+   "end_of_order": "2015-09-23",
+   "last_service_extension": null,
+   "end_of_support": null,
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCam-OB20-Mount"
+  }
+ ]
+}

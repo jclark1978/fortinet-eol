@@ -1,0 +1,270 @@
+{
+ "Accessory": {
+  "file": "by-category/Accessory.json",
+  "count": 72
+ },
+ "Ascenlink": {
+  "file": "by-category/Ascenlink.json",
+  "count": 3
+ },
+ "ControllerWireless": {
+  "file": "by-category/ControllerWireless.json",
+  "count": 33
+ },
+ "Coyote Point": {
+  "file": "by-category/Coyote-Point.json",
+  "count": 17
+ },
+ "FortiADC": {
+  "file": "by-category/FortiADC.json",
+  "count": 36
+ },
+ "FortiAI": {
+  "file": "by-category/FortiAI.json",
+  "count": 1
+ },
+ "FortiAP": {
+  "file": "by-category/FortiAP.json",
+  "count": 72
+ },
+ "FortiAP-HD": {
+  "file": "by-category/FortiAP-HD.json",
+  "count": 1
+ },
+ "FortiAnalyzer": {
+  "file": "by-category/FortiAnalyzer.json",
+  "count": 70
+ },
+ "FortiAnalyzerBigData": {
+  "file": "by-category/FortiAnalyzerBigData.json",
+  "count": 7
+ },
+ "FortiAuthenticator": {
+  "file": "by-category/FortiAuthenticator.json",
+  "count": 17
+ },
+ "FortiBalancer": {
+  "file": "by-category/FortiBalancer.json",
+  "count": 4
+ },
+ "FortiBridge": {
+  "file": "by-category/FortiBridge.json",
+  "count": 19
+ },
+ "FortiCART": {
+  "file": "by-category/FortiCART.json",
+  "count": 1
+ },
+ "FortiCASB-Legacy": {
+  "file": "by-category/FortiCASB-Legacy.json",
+  "count": 1
+ },
+ "FortiCache": {
+  "file": "by-category/FortiCache.json",
+  "count": 14
+ },
+ "FortiCam": {
+  "file": "by-category/FortiCam.json",
+  "count": 4
+ },
+ "FortiCarrier": {
+  "file": "by-category/FortiCarrier.json",
+  "count": 13
+ },
+ "FortiChassis": {
+  "file": "by-category/FortiChassis.json",
+  "count": 29
+ },
+ "FortiClient": {
+  "file": "by-category/FortiClient.json",
+  "count": 6
+ },
+ "FortiController": {
+  "file": "by-category/FortiController.json",
+  "count": 1
+ },
+ "FortiCore": {
+  "file": "by-category/FortiCore.json",
+  "count": 3
+ },
+ "FortiDB": {
+  "file": "by-category/FortiDB.json",
+  "count": 8
+ },
+ "FortiDDoS": {
+  "file": "by-category/FortiDDoS.json",
+  "count": 18
+ },
+ "FortiDDoS-F": {
+  "file": "by-category/FortiDDoS-F.json",
+  "count": 1
+ },
+ "FortiDNS": {
+  "file": "by-category/FortiDNS.json",
+  "count": 5
+ },
+ "FortiDeceptor": {
+  "file": "by-category/FortiDeceptor.json",
+  "count": 3
+ },
+ "FortiDirector": {
+  "file": "by-category/FortiDirector.json",
+  "count": 3
+ },
+ "FortiEdge": {
+  "file": "by-category/FortiEdge.json",
+  "count": 1
+ },
+ "FortiExtender": {
+  "file": "by-category/FortiExtender.json",
+  "count": 17
+ },
+ "FortiFone": {
+  "file": "by-category/FortiFone.json",
+  "count": 31
+ },
+ "FortiGate": {
+  "file": "by-category/FortiGate.json",
+  "count": 509
+ },
+ "FortiGate-ONE": {
+  "file": "by-category/FortiGate-ONE.json",
+  "count": 1
+ },
+ "FortiGateModule": {
+  "file": "by-category/FortiGateModule.json",
+  "count": 25
+ },
+ "FortiGateVoice": {
+  "file": "by-category/FortiGateVoice.json",
+  "count": 3
+ },
+ "FortiHypervisor": {
+  "file": "by-category/FortiHypervisor.json",
+  "count": 3
+ },
+ "FortiInsight": {
+  "file": "by-category/FortiInsight.json",
+  "count": 1
+ },
+ "FortiIsolator": {
+  "file": "by-category/FortiIsolator.json",
+  "count": 2
+ },
+ "FortiLog": {
+  "file": "by-category/FortiLog.json",
+  "count": 1
+ },
+ "FortiMail": {
+  "file": "by-category/FortiMail.json",
+  "count": 37
+ },
+ "FortiManager": {
+  "file": "by-category/FortiManager.json",
+  "count": 45
+ },
+ "FortiNAC": {
+  "file": "by-category/FortiNAC.json",
+  "count": 18
+ },
+ "FortiNDR": {
+  "file": "by-category/FortiNDR.json",
+  "count": 2
+ },
+ "FortiPolicy": {
+  "file": "by-category/FortiPolicy.json",
+  "count": 1
+ },
+ "FortiPortal": {
+  "file": "by-category/FortiPortal.json",
+  "count": 2
+ },
+ "FortiPresence": {
+  "file": "by-category/FortiPresence.json",
+  "count": 1
+ },
+ "FortiProxy": {
+  "file": "by-category/FortiProxy.json",
+  "count": 7
+ },
+ "FortiRecorder/Camera": {
+  "file": "by-category/FortiRecorder-Camera.json",
+  "count": 32
+ },
+ "FortiSIEM": {
+  "file": "by-category/FortiSIEM.json",
+  "count": 6
+ },
+ "FortiSRA": {
+  "file": "by-category/FortiSRA.json",
+  "count": 1
+ },
+ "FortiSandbox": {
+  "file": "by-category/FortiSandbox.json",
+  "count": 18
+ },
+ "FortiScan": {
+  "file": "by-category/FortiScan.json",
+  "count": 6
+ },
+ "FortiSwitch": {
+  "file": "by-category/FortiSwitch.json",
+  "count": 66
+ },
+ "FortiSwitch-AX": {
+  "file": "by-category/FortiSwitch-AX.json",
+  "count": 4
+ },
+ "FortiSwitch5000": {
+  "file": "by-category/FortiSwitch5000.json",
+  "count": 8
+ },
+ "FortiTAP": {
+  "file": "by-category/FortiTAP.json",
+  "count": 15
+ },
+ "FortiTelemetry": {
+  "file": "by-category/FortiTelemetry.json",
+  "count": 2
+ },
+ "FortiTester": {
+  "file": "by-category/FortiTester.json",
+  "count": 17
+ },
+ "FortiToken": {
+  "file": "by-category/FortiToken.json",
+  "count": 11
+ },
+ "FortiVoice": {
+  "file": "by-category/FortiVoice.json",
+  "count": 34
+ },
+ "FortiWAN": {
+  "file": "by-category/FortiWAN.json",
+  "count": 9
+ },
+ "FortiWLM": {
+  "file": "by-category/FortiWLM.json",
+  "count": 3
+ },
+ "FortiWeb": {
+  "file": "by-category/FortiWeb.json",
+  "count": 36
+ },
+ "FortiWiFiVoice": {
+  "file": "by-category/FortiWiFiVoice.json",
+  "count": 2
+ },
+ "LicensesAndServices": {
+  "file": "by-category/LicensesAndServices.json",
+  "count": 10
+ },
+ "Meru": {
+  "file": "by-category/Meru.json",
+  "count": 37
+ },
+ "Modules": {
+  "file": "by-category/Modules.json",
+  "count": 6
+ }
+}

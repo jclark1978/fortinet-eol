@@ -1,0 +1,146 @@
+{
+ "category": "FortiCache",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiCache-1000C",
+   "category": "FortiCache",
+   "end_of_order": "2014-03-11",
+   "last_service_extension": "2018-03-11",
+   "end_of_support": "2019-03-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCache-1000C"
+  },
+  {
+   "model": "FortiCache-1000D",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-25",
+   "last_service_extension": "2023-06-25",
+   "end_of_support": "2024-06-25",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:05:18-07:00",
+   "title_raw": "FortiCache-1000D"
+  },
+  {
+   "model": "FortiCache-3000C",
+   "category": "FortiCache",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCache-3000C"
+  },
+  {
+   "model": "FortiCache-3000D",
+   "category": "FortiCache",
+   "end_of_order": "2017-05-01",
+   "last_service_extension": "2021-05-01",
+   "end_of_support": "2022-05-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-31T06:15:05-08:00",
+   "title_raw": "FortiCache-3000D"
+  },
+  {
+   "model": "FortiCache-3000D-LENC",
+   "category": "FortiCache",
+   "end_of_order": "2017-05-01",
+   "last_service_extension": "2021-05-01",
+   "end_of_support": "2022-05-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-31T06:15:03-08:00",
+   "title_raw": "FortiCache-3000D-LENC"
+  },
+  {
+   "model": "FortiCache-3000E",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-25",
+   "last_service_extension": "2023-06-25",
+   "end_of_support": "2024-06-25",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:07:00-07:00",
+   "title_raw": "FortiCache-3000E"
+  },
+  {
+   "model": "FortiCache-3000E-LENC",
+   "category": "FortiCache",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2022-05-09T18:26:22-07:00",
+   "title_raw": "FortiCache-3000E-LENC"
+  },
+  {
+   "model": "FortiCache-3900E",
+   "category": "FortiCache",
+   "end_of_order": "2019-02-28",
+   "last_service_extension": "2023-02-28",
+   "end_of_support": "2024-02-28",
+   "last_supported_software": null,
+   "notice_published": "2018-11-30T06:15:28-08:00",
+   "title_raw": "FortiCache-3900E"
+  },
+  {
+   "model": "FortiCache-400C",
+   "category": "FortiCache",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCache-400C"
+  },
+  {
+   "model": "FortiCache-400E",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-25",
+   "last_service_extension": "2023-06-25",
+   "end_of_support": "2024-06-25",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:05:07-07:00",
+   "title_raw": "FortiCache-400E"
+  },
+  {
+   "model": "FortiCache-VM01",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-11",
+   "last_service_extension": "2023-06-11",
+   "end_of_support": "2024-06-11",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:01:46-07:00",
+   "title_raw": "FortiCache-VM01"
+  },
+  {
+   "model": "FortiCache-VM02",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-11",
+   "last_service_extension": "2023-06-11",
+   "end_of_support": "2024-06-11",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:04:24-07:00",
+   "title_raw": "FortiCache-VM02"
+  },
+  {
+   "model": "FortiCache-VM04",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-11",
+   "last_service_extension": "2023-06-11",
+   "end_of_support": "2024-06-11",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:04:30-07:00",
+   "title_raw": "FortiCache-VM04"
+  },
+  {
+   "model": "FortiCache-VM08",
+   "category": "FortiCache",
+   "end_of_order": "2019-06-11",
+   "last_service_extension": "2023-06-11",
+   "end_of_support": "2024-06-11",
+   "last_supported_software": null,
+   "notice_published": "2019-04-04T13:04:56-07:00",
+   "title_raw": "FortiCache-VM08"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "category": "FortiInsight",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiInsight VM",
+   "category": "FortiInsight",
+   "end_of_order": "2022-04-04",
+   "last_service_extension": "2026-04-04",
+   "end_of_support": "2027-04-04",
+   "last_supported_software": null,
+   "notice_published": "2022-01-04T06:15:51-08:00",
+   "title_raw": "FortiInsight VM"
+  }
+ ]
+}

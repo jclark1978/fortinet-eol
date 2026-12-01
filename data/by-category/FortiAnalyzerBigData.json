@@ -1,0 +1,76 @@
+{
+ "category": "FortiAnalyzerBigData",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiAnalyzer BigData Virtual Appliance",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2025-03-19",
+   "last_service_extension": "2029-03-19",
+   "end_of_support": "2030-03-19",
+   "last_supported_software": null,
+   "notice_published": "2024-12-19T06:15:02-08:00",
+   "title_raw": "FortiAnalyzer BigData Virtual Appliance"
+  },
+  {
+   "model": "FortiAnalyzer-BigData-4000D",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2019-05-09",
+   "last_service_extension": "2023-05-09",
+   "end_of_support": "2024-05-09",
+   "last_supported_software": null,
+   "notice_published": "2019-02-08T06:14:58-08:00",
+   "title_raw": "FortiAnalyzer-BigData-4000D"
+  },
+  {
+   "model": "FortiAnalyzer-BigData-4100D",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2017-07-09",
+   "last_service_extension": "2021-07-09",
+   "end_of_support": "2022-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-04-10T06:15:05-07:00",
+   "title_raw": "FortiAnalyzer-BigData-4100D"
+  },
+  {
+   "model": "FortiAnalyzer-BigData-4500F",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:31-08:00",
+   "title_raw": "FortiAnalyzer-BigData-4500F"
+  },
+  {
+   "model": "FortiAnalyzer-BigData-4500F-USG",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2025-05-30",
+   "last_service_extension": "2029-05-30",
+   "end_of_support": "2030-05-30",
+   "last_supported_software": null,
+   "notice_published": "2025-03-12T16:16:39-07:00",
+   "title_raw": "FortiAnalyzer-BigData-4500F-USG"
+  },
+  {
+   "model": "FortiAnalyzer-BigData-4500G-TAA-FGDUS",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2026-09-03",
+   "last_service_extension": "2030-09-03",
+   "end_of_support": "2031-09-03",
+   "last_supported_software": null,
+   "notice_published": "2026-06-05T00:10:31-07:00",
+   "title_raw": "FortiAnalyzer-BigData-4500G-TAA-FGDUS"
+  },
+  {
+   "model": "FortiMonitor-3000D",
+   "category": "FortiAnalyzerBigData",
+   "end_of_order": "2019-06-06",
+   "last_service_extension": "2023-06-06",
+   "end_of_support": "2024-06-06",
+   "last_supported_software": null,
+   "notice_published": "2019-03-08T06:14:55-08:00",
+   "title_raw": "FortiMonitor-3000D"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+name: Update Fortinet hardware EOL data
+
+on:
+  schedule:
+    # Every Monday 10:17 UTC (5:17 AM Eastern standard time, 6:17 AM daylight time)
+    - cron: "17 10 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-eol
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and parse feed
+        run: python scripts/parse_eol.py --changes "$RUNNER_TEMP/changes.md"
+
+      - name: Commit if data changed
+        run: |
+          {
+            echo "## Fortinet hardware EOL update"
+            echo
+            cat "$RUNNER_TEMP/changes.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes in the feed this week." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "Update hardware EOL data ($(date -u +%Y-%m-%d))"
+            echo
+            head -c 60000 "$RUNNER_TEMP/changes.md"
+          } > "$RUNNER_TEMP/msg.txt"
+          git commit -F "$RUNNER_TEMP/msg.txt"
+          git push

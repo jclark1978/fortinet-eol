@@ -1,0 +1,726 @@
+{
+ "category": "FortiAP",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FAP-224E",
+   "category": "FortiAP",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:11-07:00",
+   "title_raw": "FAP-224E"
+  },
+  {
+   "model": "FAP-421E",
+   "category": "FortiAP",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:20-07:00",
+   "title_raw": "FAP-421E"
+  },
+  {
+   "model": "FAP-423E",
+   "category": "FortiAP",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:28-07:00",
+   "title_raw": "FAP-423E"
+  },
+  {
+   "model": "FAP-431G",
+   "category": "FortiAP",
+   "end_of_order": "2026-04-09",
+   "last_service_extension": "2030-04-09",
+   "end_of_support": "2031-04-09",
+   "last_supported_software": null,
+   "notice_published": "2026-02-18T15:33:35-08:00",
+   "title_raw": "FAP-431G"
+  },
+  {
+   "model": "FAP-S421E",
+   "category": "FortiAP",
+   "end_of_order": "2019-07-30",
+   "last_service_extension": "2023-07-30",
+   "end_of_support": "2024-07-30",
+   "last_supported_software": null,
+   "notice_published": "2019-05-01T06:15:27-07:00",
+   "title_raw": "FAP-S421E"
+  },
+  {
+   "model": "FAP-S422E",
+   "category": "FortiAP",
+   "end_of_order": "2018-11-22",
+   "last_service_extension": "2022-11-22",
+   "end_of_support": "2023-11-22",
+   "last_supported_software": null,
+   "notice_published": "2018-08-24T06:15:14-07:00",
+   "title_raw": "FAP-S422E"
+  },
+  {
+   "model": "FAP-S423E",
+   "category": "FortiAP",
+   "end_of_order": "2018-11-22",
+   "last_service_extension": "2022-11-22",
+   "end_of_support": "2023-11-22",
+   "last_supported_software": null,
+   "notice_published": "2018-08-24T06:15:14-07:00",
+   "title_raw": "FAP-S423E"
+  },
+  {
+   "model": "FortiAntenna-614R",
+   "category": "FortiAP",
+   "end_of_order": "2021-12-30",
+   "last_service_extension": "2025-12-30",
+   "end_of_support": "2026-12-30",
+   "last_supported_software": null,
+   "notice_published": "2021-10-05T09:59:02-07:00",
+   "title_raw": "FortiAntenna-614R"
+  },
+  {
+   "model": "FortiAntenna-664R",
+   "category": "FortiAP",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2025-10-31",
+   "end_of_support": "2026-10-31",
+   "last_supported_software": null,
+   "notice_published": "2021-08-02T06:15:14-07:00",
+   "title_raw": "FortiAntenna-664R"
+  },
+  {
+   "model": "FortiAP-112B",
+   "category": "FortiAP",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:17:12-08:00",
+   "title_raw": "FortiAP-112B"
+  },
+  {
+   "model": "FortiAP-112D",
+   "category": "FortiAP",
+   "end_of_order": "2018-05-29",
+   "last_service_extension": "2022-05-29",
+   "end_of_support": "2023-05-29",
+   "last_supported_software": null,
+   "notice_published": "2018-02-28T06:15:14-08:00",
+   "title_raw": "FortiAP-112D"
+  },
+  {
+   "model": "FortiAP-11C",
+   "category": "FortiAP",
+   "end_of_order": "2018-05-29",
+   "last_service_extension": "2022-05-29",
+   "end_of_support": "2023-05-29",
+   "last_supported_software": null,
+   "notice_published": "2018-02-28T06:15:15-08:00",
+   "title_raw": "FortiAP-11C"
+  },
+  {
+   "model": "FortiAP-14C",
+   "category": "FortiAP",
+   "end_of_order": "2018-10-14",
+   "last_service_extension": "2022-10-14",
+   "end_of_support": "2023-10-14",
+   "last_supported_software": null,
+   "notice_published": "2018-07-16T06:15:04-07:00",
+   "title_raw": "FortiAP-14C"
+  },
+  {
+   "model": "FortiAP-210B",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:43-07:00",
+   "title_raw": "FortiAP-210B"
+  },
+  {
+   "model": "FortiAP-21D",
+   "category": "FortiAP",
+   "end_of_order": "2019-12-05",
+   "last_service_extension": "2023-12-05",
+   "end_of_support": "2024-12-05",
+   "last_supported_software": null,
+   "notice_published": "2019-09-06T06:18:55-07:00",
+   "title_raw": "FortiAP-21D"
+  },
+  {
+   "model": "FortiAP-220A",
+   "category": "FortiAP",
+   "end_of_order": "2011-02-15",
+   "last_service_extension": "2015-02-15",
+   "end_of_support": "2016-02-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiAP-220A"
+  },
+  {
+   "model": "FortiAP-220B",
+   "category": "FortiAP",
+   "end_of_order": "2013-10-06",
+   "last_service_extension": "2017-10-06",
+   "end_of_support": "2018-10-06",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiAP-220B"
+  },
+  {
+   "model": "FortiAP-221B",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:42-07:00",
+   "title_raw": "FortiAP-221B"
+  },
+  {
+   "model": "FortiAP-221B-A-G",
+   "category": "FortiAP",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:13-07:00",
+   "title_raw": "FortiAP-221B-A-G"
+  },
+  {
+   "model": "FortiAP-221C",
+   "category": "FortiAP",
+   "end_of_order": "2018-10-14",
+   "last_service_extension": "2022-10-14",
+   "end_of_support": "2023-10-14",
+   "last_supported_software": null,
+   "notice_published": "2018-07-16T06:15:05-07:00",
+   "title_raw": "FortiAP-221C"
+  },
+  {
+   "model": "FortiAP-221E",
+   "category": "FortiAP",
+   "end_of_order": "2025-12-30",
+   "last_service_extension": "2029-12-30",
+   "end_of_support": "2030-12-30",
+   "last_supported_software": null,
+   "notice_published": "2025-11-17T17:37:48-08:00",
+   "title_raw": "FortiAP-221E"
+  },
+  {
+   "model": "FortiAP-222B",
+   "category": "FortiAP",
+   "end_of_order": "2017-01-04",
+   "last_service_extension": "2021-01-04",
+   "end_of_support": "2022-01-04",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:06:13-08:00",
+   "title_raw": "FortiAP-222B"
+  },
+  {
+   "model": "FortiAP-222C",
+   "category": "FortiAP",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:11-07:00",
+   "title_raw": "FortiAP-222C"
+  },
+  {
+   "model": "FortiAP-222E",
+   "category": "FortiAP",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:36-07:00",
+   "title_raw": "FortiAP-222E"
+  },
+  {
+   "model": "FortiAP-223B",
+   "category": "FortiAP",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiAP-223B"
+  },
+  {
+   "model": "FortiAP-223C",
+   "category": "FortiAP",
+   "end_of_order": "2018-10-14",
+   "last_service_extension": "2022-10-14",
+   "end_of_support": "2023-10-14",
+   "last_supported_software": null,
+   "notice_published": "2018-07-19T15:02:14-07:00",
+   "title_raw": "FortiAP-223C"
+  },
+  {
+   "model": "FortiAP-223E",
+   "category": "FortiAP",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-11-17T17:38:57-08:00",
+   "title_raw": "FortiAP-223E"
+  },
+  {
+   "model": "FortiAP-224D",
+   "category": "FortiAP",
+   "end_of_order": "2019-04-16",
+   "last_service_extension": "2023-04-16",
+   "end_of_support": "2024-04-16",
+   "last_supported_software": null,
+   "notice_published": "2019-01-16T06:15:55-08:00",
+   "title_raw": "FortiAP-224D"
+  },
+  {
+   "model": "FortiAP-231E",
+   "category": "FortiAP",
+   "end_of_order": "2021-05-18",
+   "last_service_extension": "2025-05-18",
+   "end_of_support": "2026-05-18",
+   "last_supported_software": null,
+   "notice_published": "2024-02-20T17:47:34-08:00",
+   "title_raw": "FortiAP-231E"
+  },
+  {
+   "model": "FortiAP-231F",
+   "category": "FortiAP",
+   "end_of_order": "2024-10-24",
+   "last_service_extension": "2028-10-24",
+   "end_of_support": "2029-10-24",
+   "last_supported_software": null,
+   "notice_published": "2024-08-23T14:36:03-07:00",
+   "title_raw": "FortiAP-231F"
+  },
+  {
+   "model": "FortiAP-231F-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2024-10-24",
+   "last_service_extension": "2028-10-24",
+   "end_of_support": "2029-10-24",
+   "last_supported_software": null,
+   "notice_published": "2024-07-26T06:15:29-07:00",
+   "title_raw": "FortiAP-231F-TAA"
+  },
+  {
+   "model": "FortiAP-231G",
+   "category": "FortiAP",
+   "end_of_order": "2025-07-06",
+   "last_service_extension": "2029-07-06",
+   "end_of_support": "2030-07-06",
+   "last_supported_software": null,
+   "notice_published": "2026-11-24T13:04:36-08:00",
+   "title_raw": "FortiAP-231G"
+  },
+  {
+   "model": "FortiAP-231G-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2025-07-06",
+   "last_service_extension": "2029-07-06",
+   "end_of_support": "2030-07-06",
+   "last_supported_software": null,
+   "notice_published": "2025-09-05T16:17:07-07:00",
+   "title_raw": "FortiAP-231G-TAA"
+  },
+  {
+   "model": "FortiAP-233G",
+   "category": "FortiAP",
+   "end_of_order": "2025-06-29",
+   "last_service_extension": "2029-06-29",
+   "end_of_support": "2030-06-29",
+   "last_supported_software": null,
+   "notice_published": "2025-09-19T14:49:31-07:00",
+   "title_raw": "FortiAP-233G"
+  },
+  {
+   "model": "FortiAP-234F",
+   "category": "FortiAP",
+   "end_of_order": "2026-04-09",
+   "last_service_extension": "2030-04-09",
+   "end_of_support": "2031-04-09",
+   "last_supported_software": null,
+   "notice_published": "2026-02-18T15:33:35-08:00",
+   "title_raw": "FortiAP-234F"
+  },
+  {
+   "model": "FortiAP-234F-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2026-04-09",
+   "last_service_extension": "2030-04-09",
+   "end_of_support": "2031-04-09",
+   "last_supported_software": null,
+   "notice_published": "2026-02-18T15:33:35-08:00",
+   "title_raw": "FortiAP-234F-TAA"
+  },
+  {
+   "model": "FortiAP-24D",
+   "category": "FortiAP",
+   "end_of_order": "2019-04-16",
+   "last_service_extension": "2023-04-16",
+   "end_of_support": "2024-04-16",
+   "last_supported_software": null,
+   "notice_published": "2019-01-16T06:15:53-08:00",
+   "title_raw": "FortiAP-24D"
+  },
+  {
+   "model": "FortiAP-25D",
+   "category": "FortiAP",
+   "end_of_order": "2018-10-14",
+   "last_service_extension": "2022-10-14",
+   "end_of_support": "2023-10-14",
+   "last_supported_software": null,
+   "notice_published": "2018-07-16T06:15:06-07:00",
+   "title_raw": "FortiAP-25D"
+  },
+  {
+   "model": "FortiAP-28C",
+   "category": "FortiAP",
+   "end_of_order": "2018-10-14",
+   "last_service_extension": "2022-10-14",
+   "end_of_support": "2023-10-14",
+   "last_supported_software": null,
+   "notice_published": "2018-07-16T06:15:06-07:00",
+   "title_raw": "FortiAP-28C"
+  },
+  {
+   "model": "FortiAP-320B",
+   "category": "FortiAP",
+   "end_of_order": "2017-04-25",
+   "last_service_extension": "2021-04-25",
+   "end_of_support": "2022-04-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:09:15-08:00",
+   "title_raw": "FortiAP-320B"
+  },
+  {
+   "model": "FortiAP-320C",
+   "category": "FortiAP",
+   "end_of_order": "2020-09-03",
+   "last_service_extension": "2024-09-03",
+   "end_of_support": "2025-09-03",
+   "last_supported_software": null,
+   "notice_published": "2020-06-05T06:15:09-07:00",
+   "title_raw": "FortiAP-320C"
+  },
+  {
+   "model": "FortiAP-321C",
+   "category": "FortiAP",
+   "end_of_order": "2020-01-02",
+   "last_service_extension": "2024-01-02",
+   "end_of_support": "2025-01-02",
+   "last_supported_software": null,
+   "notice_published": "2019-10-04T06:15:12-07:00",
+   "title_raw": "FortiAP-321C"
+  },
+  {
+   "model": "FortiAP-321E",
+   "category": "FortiAP",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-19T17:23:36-07:00",
+   "title_raw": "FortiAP-321E"
+  },
+  {
+   "model": "FortiAP-431F",
+   "category": "FortiAP",
+   "end_of_order": "2025-08-29",
+   "last_service_extension": "2029-08-29",
+   "end_of_support": "2030-08-29",
+   "last_supported_software": null,
+   "notice_published": "2025-09-19T14:48:38-07:00",
+   "title_raw": "FortiAP-431F"
+  },
+  {
+   "model": "FortiAP-431F-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2025-08-29",
+   "last_service_extension": "2029-08-29",
+   "end_of_support": "2030-08-29",
+   "last_supported_software": null,
+   "notice_published": "2025-09-05T16:30:16-07:00",
+   "title_raw": "FortiAP-431F-TAA"
+  },
+  {
+   "model": "FortiAP-431G-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2026-04-09",
+   "last_service_extension": "2030-04-09",
+   "end_of_support": "2031-04-09",
+   "last_supported_software": null,
+   "notice_published": "2026-02-18T15:33:35-08:00",
+   "title_raw": "FortiAP-431G-TAA"
+  },
+  {
+   "model": "FortiAP-432F",
+   "category": "FortiAP",
+   "end_of_order": "2025-02-13",
+   "last_service_extension": "2029-02-13",
+   "end_of_support": "2030-02-13",
+   "last_supported_software": null,
+   "notice_published": "2024-11-15T06:15:35-08:00",
+   "title_raw": "FortiAP-432F"
+  },
+  {
+   "model": "FortiAP-432F-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2025-02-13",
+   "last_service_extension": "2029-02-13",
+   "end_of_support": "2030-02-13",
+   "last_supported_software": null,
+   "notice_published": "2024-11-15T06:15:36-08:00",
+   "title_raw": "FortiAP-432F-TAA"
+  },
+  {
+   "model": "FortiAP-432FR",
+   "category": "FortiAP",
+   "end_of_order": "2026-10-29",
+   "last_service_extension": "2030-10-29",
+   "end_of_support": "2031-10-29",
+   "last_supported_software": null,
+   "notice_published": "2026-09-15T11:12:25-07:00",
+   "title_raw": "FortiAP-432FR"
+  },
+  {
+   "model": "FortiAP-433F",
+   "category": "FortiAP",
+   "end_of_order": "2025-06-29",
+   "last_service_extension": "2029-06-29",
+   "end_of_support": "2030-06-29",
+   "last_supported_software": null,
+   "notice_published": "2025-09-19T14:49:09-07:00",
+   "title_raw": "FortiAP-433F"
+  },
+  {
+   "model": "FortiAP-433F-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2025-06-29",
+   "last_service_extension": "2029-06-29",
+   "end_of_support": "2030-06-29",
+   "last_supported_software": null,
+   "notice_published": "2025-09-05T16:30:29-07:00",
+   "title_raw": "FortiAP-433F-TAA"
+  },
+  {
+   "model": "FortiAP-433G",
+   "category": "FortiAP",
+   "end_of_order": "2025-12-30",
+   "last_service_extension": "2029-12-30",
+   "end_of_support": "2030-12-30",
+   "last_supported_software": null,
+   "notice_published": "2025-11-18T14:09:29-08:00",
+   "title_raw": "FortiAP-433G"
+  },
+  {
+   "model": "FortiAP-831F",
+   "category": "FortiAP",
+   "end_of_order": "2026-09-07",
+   "last_service_extension": "2030-09-07",
+   "end_of_support": "2031-09-07",
+   "last_supported_software": null,
+   "notice_published": "2026-09-15T11:11:02-07:00",
+   "title_raw": "FortiAP-831F"
+  },
+  {
+   "model": "FortiAP-831F-TAA",
+   "category": "FortiAP",
+   "end_of_order": "2026-09-07",
+   "last_service_extension": "2030-09-07",
+   "end_of_support": "2031-09-07",
+   "last_supported_software": null,
+   "notice_published": "2026-09-15T11:11:12-07:00",
+   "title_raw": "FortiAP-831F-TAA"
+  },
+  {
+   "model": "FortiAP-Antenna-612R",
+   "category": "FortiAP",
+   "end_of_order": "2021-08-17",
+   "last_service_extension": "2025-08-17",
+   "end_of_support": "2026-08-17",
+   "last_supported_software": null,
+   "notice_published": "2021-05-19T15:27:39-07:00",
+   "title_raw": "FortiAP-Antenna-612R"
+  },
+  {
+   "model": "FortiAP-C220C",
+   "category": "FortiAP",
+   "end_of_order": "2018-02-13",
+   "last_service_extension": "2022-02-13",
+   "end_of_support": "2023-02-13",
+   "last_supported_software": null,
+   "notice_published": "2017-11-15T06:15:10-08:00",
+   "title_raw": "FortiAP-C220C"
+  },
+  {
+   "model": "FortiAP-C225C",
+   "category": "FortiAP",
+   "end_of_order": "2018-02-13",
+   "last_service_extension": "2022-02-13",
+   "end_of_support": "2023-02-13",
+   "last_supported_software": null,
+   "notice_published": "2017-11-15T06:15:11-08:00",
+   "title_raw": "FortiAP-C225C"
+  },
+  {
+   "model": "FortiAP-C23JD",
+   "category": "FortiAP",
+   "end_of_order": "2018-05-29",
+   "last_service_extension": "2022-05-29",
+   "end_of_support": "2023-05-29",
+   "last_supported_software": null,
+   "notice_published": "2018-02-28T06:15:16-08:00",
+   "title_raw": "FortiAP-C23JD"
+  },
+  {
+   "model": "FortiAP-C24JE",
+   "category": "FortiAP",
+   "end_of_order": "2023-01-29",
+   "last_service_extension": "2027-01-29",
+   "end_of_support": "2028-01-29",
+   "last_supported_software": null,
+   "notice_published": "2022-10-31T06:15:48-07:00",
+   "title_raw": "FortiAP-C24JE"
+  },
+  {
+   "model": "FortiAP-S221E",
+   "category": "FortiAP",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:50-07:00",
+   "title_raw": "FortiAP-S221E"
+  },
+  {
+   "model": "FortiAP-S223E",
+   "category": "FortiAP",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:51-07:00",
+   "title_raw": "FortiAP-S223E"
+  },
+  {
+   "model": "FortiAP-S311C",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:29-07:00",
+   "title_raw": "FortiAP-S311C"
+  },
+  {
+   "model": "FortiAP-S313C",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:31-07:00",
+   "title_raw": "FortiAP-S313C"
+  },
+  {
+   "model": "FortiAP-S321C",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:34-07:00",
+   "title_raw": "FortiAP-S321C"
+  },
+  {
+   "model": "FortiAP-S321CR",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:36-07:00",
+   "title_raw": "FortiAP-S321CR"
+  },
+  {
+   "model": "FortiAP-S322C",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:32-07:00",
+   "title_raw": "FortiAP-S322C"
+  },
+  {
+   "model": "FortiAP-S322CR",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:33-07:00",
+   "title_raw": "FortiAP-S322CR"
+  },
+  {
+   "model": "FortiAP-S323C",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:37-07:00",
+   "title_raw": "FortiAP-S323C"
+  },
+  {
+   "model": "FortiAP-S323CR",
+   "category": "FortiAP",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:38-07:00",
+   "title_raw": "FortiAP-S323CR"
+  },
+  {
+   "model": "FortiPlanner",
+   "category": "FortiAP",
+   "end_of_order": "2017-08-29",
+   "last_service_extension": "2021-08-29",
+   "end_of_support": "2022-08-29",
+   "last_supported_software": null,
+   "notice_published": "2017-05-31T06:16:22-07:00",
+   "title_raw": "FortiPlanner"
+  },
+  {
+   "model": "FortiPresence",
+   "category": "FortiAP",
+   "end_of_order": "2022-11-10",
+   "last_service_extension": "2026-11-10",
+   "end_of_support": "2027-11-10",
+   "last_supported_software": null,
+   "notice_published": "2022-08-12T06:15:26-07:00",
+   "title_raw": "FortiPresence"
+  },
+  {
+   "model": "OAP832E",
+   "category": "FortiAP",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:47-07:00",
+   "title_raw": "OAP832E"
+  }
+ ]
+}

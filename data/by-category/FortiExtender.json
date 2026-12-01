@@ -1,0 +1,176 @@
+{
+ "category": "FortiExtender",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiExtender-100A-VZW",
+   "category": "FortiExtender",
+   "end_of_order": "2017-01-25",
+   "last_service_extension": "2021-01-25",
+   "end_of_support": "2022-01-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:17:20-08:00",
+   "title_raw": "FortiExtender-100A-VZW"
+  },
+  {
+   "model": "FortiExtender-100B",
+   "category": "FortiExtender",
+   "end_of_order": "2019-06-27",
+   "last_service_extension": "2023-06-27",
+   "end_of_support": "2024-06-27",
+   "last_supported_software": null,
+   "notice_published": "2019-03-29T06:17:18-07:00",
+   "title_raw": "FortiExtender-100B"
+  },
+  {
+   "model": "FortiExtender-101F-AM",
+   "category": "FortiExtender",
+   "end_of_order": "2024-10-31",
+   "last_service_extension": "2028-10-31",
+   "end_of_support": "2029-10-31",
+   "last_supported_software": null,
+   "notice_published": "2024-08-02T06:15:55-07:00",
+   "title_raw": "FortiExtender-101F-AM"
+  },
+  {
+   "model": "FortiExtender-101F-EA",
+   "category": "FortiExtender",
+   "end_of_order": "2025-08-28",
+   "last_service_extension": "2029-08-28",
+   "end_of_support": "2030-08-28",
+   "last_supported_software": null,
+   "notice_published": "2025-05-30T00:10:40-07:00",
+   "title_raw": "FortiExtender-101F-EA"
+  },
+  {
+   "model": "FortiExtender-201E",
+   "category": "FortiExtender",
+   "end_of_order": "2022-10-30",
+   "last_service_extension": "2026-10-30",
+   "end_of_support": "2027-10-30",
+   "last_supported_software": null,
+   "notice_published": "2022-08-01T06:15:47-07:00",
+   "title_raw": "FortiExtender-201E"
+  },
+  {
+   "model": "FortiExtender-201F-AM",
+   "category": "FortiExtender",
+   "end_of_order": "2025-12-01",
+   "last_service_extension": "2029-12-01",
+   "end_of_support": "2030-12-01",
+   "last_supported_software": null,
+   "notice_published": "2025-09-02T00:10:33-07:00",
+   "title_raw": "FortiExtender-201F-AM"
+  },
+  {
+   "model": "FortiExtender-202F-EA",
+   "category": "FortiExtender",
+   "end_of_order": "2026-03-15",
+   "last_service_extension": "2030-03-15",
+   "end_of_support": "2031-03-15",
+   "last_supported_software": null,
+   "notice_published": "2026-03-09T11:46:40-07:00",
+   "title_raw": "FortiExtender-202F-EA"
+  },
+  {
+   "model": "FortiExtender-20B",
+   "category": "FortiExtender",
+   "end_of_order": "2017-01-05",
+   "last_service_extension": "2021-01-05",
+   "end_of_support": "2022-01-05",
+   "last_supported_software": null,
+   "notice_published": "2017-03-22T08:27:23-07:00",
+   "title_raw": "FortiExtender-20B"
+  },
+  {
+   "model": "FortiExtender-20D",
+   "category": "FortiExtender",
+   "end_of_order": "2019-06-27",
+   "last_service_extension": "2023-06-27",
+   "end_of_support": "2024-06-27",
+   "last_supported_software": null,
+   "notice_published": "2019-03-29T06:17:19-07:00",
+   "title_raw": "FortiExtender-20D"
+  },
+  {
+   "model": "FortiExtender-211E",
+   "category": "FortiExtender",
+   "end_of_order": "2024-07-16",
+   "last_service_extension": "2028-07-16",
+   "end_of_support": "2029-07-16",
+   "last_supported_software": null,
+   "notice_published": "2024-04-17T06:15:31-07:00",
+   "title_raw": "FortiExtender-211E"
+  },
+  {
+   "model": "FortiExtender-212F",
+   "category": "FortiExtender",
+   "end_of_order": "2025-04-10",
+   "last_service_extension": "2029-04-10",
+   "end_of_support": "2030-04-10",
+   "last_supported_software": null,
+   "notice_published": "2025-01-10T06:15:09-08:00",
+   "title_raw": "FortiExtender-212F"
+  },
+  {
+   "model": "FortiExtender-212F-TAA",
+   "category": "FortiExtender",
+   "end_of_order": "2025-04-10",
+   "last_service_extension": "2029-04-10",
+   "end_of_support": "2030-04-10",
+   "last_supported_software": null,
+   "notice_published": "2025-01-10T06:15:09-08:00",
+   "title_raw": "FortiExtender-212F-TAA"
+  },
+  {
+   "model": "FortiExtender-311F",
+   "category": "FortiExtender",
+   "end_of_order": "2026-04-14",
+   "last_service_extension": "2030-04-14",
+   "end_of_support": "2031-04-14",
+   "last_supported_software": null,
+   "notice_published": "2026-04-22T11:01:06-07:00",
+   "title_raw": "FortiExtender-311F"
+  },
+  {
+   "model": "FortiExtender-40D-AMEU",
+   "category": "FortiExtender",
+   "end_of_order": "2020-01-13",
+   "last_service_extension": "2024-01-13",
+   "end_of_support": "2025-01-13",
+   "last_supported_software": null,
+   "notice_published": "2019-10-15T06:15:28-07:00",
+   "title_raw": "FortiExtender-40D-AMEU"
+  },
+  {
+   "model": "FortiExtender-40D-INTL",
+   "category": "FortiExtender",
+   "end_of_order": "2019-08-01",
+   "last_service_extension": "2023-08-01",
+   "end_of_support": "2024-08-01",
+   "last_supported_software": null,
+   "notice_published": "2019-05-03T06:15:30-07:00",
+   "title_raw": "FortiExtender-40D-INTL"
+  },
+  {
+   "model": "FortiExtender-40D-NAM",
+   "category": "FortiExtender",
+   "end_of_order": "2019-08-01",
+   "last_service_extension": "2023-08-01",
+   "end_of_support": "2024-08-01",
+   "last_supported_software": null,
+   "notice_published": "2019-05-03T06:15:31-07:00",
+   "title_raw": "FortiExtender-40D-NAM"
+  },
+  {
+   "model": "FortiExtender-511F",
+   "category": "FortiExtender",
+   "end_of_order": "2026-05-25",
+   "last_service_extension": "2030-05-25",
+   "end_of_support": "2031-05-25",
+   "last_supported_software": null,
+   "notice_published": "2026-04-22T10:58:06-07:00",
+   "title_raw": "FortiExtender-511F"
+  }
+ ]
+}

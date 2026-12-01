@@ -1,0 +1,106 @@
+{
+ "category": "LicensesAndServices",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "EOL-FortiGuard-Premier-Services",
+   "category": "LicensesAndServices",
+   "end_of_order": "2017-04-17",
+   "last_service_extension": "2021-04-17",
+   "end_of_support": "2022-04-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-17T06:15:03-08:00",
+   "title_raw": "EOL-FortiGuard-Premier-Services"
+  },
+  {
+   "model": "EOL_FG-VM_Fabric_Monthly_Program",
+   "category": "LicensesAndServices",
+   "end_of_order": "2024-06-29",
+   "last_service_extension": "2028-06-29",
+   "end_of_support": "2029-06-29",
+   "last_supported_software": null,
+   "notice_published": "2024-03-31T06:16:04-07:00",
+   "title_raw": "EOL_FG-VM_Fabric_Monthly_Program"
+  },
+  {
+   "model": "FNDN - FortiGuard Add-ons",
+   "category": "LicensesAndServices",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2021-12-14",
+   "end_of_support": "2022-12-14",
+   "last_supported_software": null,
+   "notice_published": "2017-09-20T16:10:12-07:00",
+   "title_raw": "FNDN - FortiGuard Add-ons"
+  },
+  {
+   "model": "FNDN-Toolkit-Licenses",
+   "category": "LicensesAndServices",
+   "end_of_order": "2018-06-26",
+   "last_service_extension": "2022-06-26",
+   "end_of_support": "2023-06-26",
+   "last_supported_software": null,
+   "notice_published": "2018-03-29T11:31:08-07:00",
+   "title_raw": "FNDN-Toolkit-Licenses"
+  },
+  {
+   "model": "FortiAnalyzer Management License",
+   "category": "LicensesAndServices",
+   "end_of_order": "2019-02-28",
+   "last_service_extension": "2023-02-28",
+   "end_of_support": "2024-02-28",
+   "last_supported_software": null,
+   "notice_published": "2018-11-30T06:15:30-08:00",
+   "title_raw": "FortiAnalyzer Management License"
+  },
+  {
+   "model": "FortiCare 360",
+   "category": "LicensesAndServices",
+   "end_of_order": "2019-06-30",
+   "last_service_extension": "2019-06-30",
+   "end_of_support": "2020-06-30",
+   "last_supported_software": null,
+   "notice_published": "2019-04-03T10:13:17-07:00",
+   "title_raw": "FortiCare 360"
+  },
+  {
+   "model": "FortiConnect",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-09-29",
+   "last_service_extension": "2026-09-29",
+   "end_of_support": "2027-09-29",
+   "last_supported_software": null,
+   "notice_published": "2022-07-01T06:15:58-07:00",
+   "title_raw": "FortiConnect"
+  },
+  {
+   "model": "FortiDeceptor Windows Combined Add On for EOL",
+   "category": "LicensesAndServices",
+   "end_of_order": "2019-08-22",
+   "last_service_extension": "2023-08-22",
+   "end_of_support": "2024-08-22",
+   "last_supported_software": null,
+   "notice_published": "2019-05-24T06:17:49-07:00",
+   "title_raw": "FortiDeceptor Windows Combined Add On for EOL"
+  },
+  {
+   "model": "FortiGuard Threat Intelligence Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2019-04-15",
+   "last_service_extension": "2019-04-15",
+   "end_of_support": "2020-04-15",
+   "last_supported_software": null,
+   "notice_published": "2019-04-05T14:19:09-07:00",
+   "title_raw": "FortiGuard Threat Intelligence Service"
+  },
+  {
+   "model": "FortiPenTest VM version",
+   "category": "LicensesAndServices",
+   "end_of_order": "2025-01-05",
+   "last_service_extension": "2029-01-05",
+   "end_of_support": "2030-01-05",
+   "last_supported_software": null,
+   "notice_published": "2024-10-07T06:15:07-07:00",
+   "title_raw": "FortiPenTest VM version"
+  }
+ ]
+}

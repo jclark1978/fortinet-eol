@@ -1,0 +1,186 @@
+{
+ "category": "FortiNAC",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiNAC Application VM",
+   "category": "FortiNAC",
+   "end_of_order": "2019-07-25",
+   "last_service_extension": "2023-07-25",
+   "end_of_support": "2024-07-25",
+   "last_supported_software": null,
+   "notice_published": "2019-04-26T06:20:24-07:00",
+   "title_raw": "FortiNAC Application VM"
+  },
+  {
+   "model": "FortiNAC Control and Application VM",
+   "category": "FortiNAC",
+   "end_of_order": "2024-02-13",
+   "last_service_extension": "2028-02-13",
+   "end_of_support": "2029-02-13",
+   "last_supported_software": null,
+   "notice_published": "2023-11-15T06:15:36-08:00",
+   "title_raw": "FortiNAC Control and Application VM"
+  },
+  {
+   "model": "FortiNAC Control VM",
+   "category": "FortiNAC",
+   "end_of_order": "2019-07-25",
+   "last_service_extension": "2023-07-25",
+   "end_of_support": "2024-07-25",
+   "last_supported_software": null,
+   "notice_published": "2019-04-26T06:20:25-07:00",
+   "title_raw": "FortiNAC Control VM"
+  },
+  {
+   "model": "FortiNAC Manager VM",
+   "category": "FortiNAC",
+   "end_of_order": "2024-02-13",
+   "last_service_extension": "2028-02-13",
+   "end_of_support": "2029-02-13",
+   "last_supported_software": null,
+   "notice_published": "2023-11-15T06:15:37-08:00",
+   "title_raw": "FortiNAC Manager VM"
+  },
+  {
+   "model": "FortiNAC Reporting VM",
+   "category": "FortiNAC",
+   "end_of_order": "2019-12-05",
+   "last_service_extension": "2023-12-05",
+   "end_of_support": "2024-12-05",
+   "last_supported_software": null,
+   "notice_published": "2019-09-06T06:18:56-07:00",
+   "title_raw": "FortiNAC Reporting VM"
+  },
+  {
+   "model": "FortiNAC Subscription PRO 500",
+   "category": "FortiNAC",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:52-07:00",
+   "title_raw": "FortiNAC Subscription PRO 500"
+  },
+  {
+   "model": "FortiNAC-A-1000C",
+   "category": "FortiNAC",
+   "end_of_order": "2019-08-15",
+   "last_service_extension": "2023-08-15",
+   "end_of_support": "2024-08-15",
+   "last_supported_software": null,
+   "notice_published": "2019-05-17T06:17:03-07:00",
+   "title_raw": "FortiNAC-A-1000C"
+  },
+  {
+   "model": "FortiNAC-A-2000C",
+   "category": "FortiNAC",
+   "end_of_order": "2019-08-15",
+   "last_service_extension": "2023-08-15",
+   "end_of_support": "2024-08-15",
+   "last_supported_software": null,
+   "notice_published": "2019-05-17T06:17:04-07:00",
+   "title_raw": "FortiNAC-A-2000C"
+  },
+  {
+   "model": "FortiNAC-C-1000C",
+   "category": "FortiNAC",
+   "end_of_order": "2019-08-15",
+   "last_service_extension": "2023-08-15",
+   "end_of_support": "2024-08-15",
+   "last_supported_software": null,
+   "notice_published": "2019-05-17T06:17:05-07:00",
+   "title_raw": "FortiNAC-C-1000C"
+  },
+  {
+   "model": "FortiNAC-C-2000C",
+   "category": "FortiNAC",
+   "end_of_order": "2019-08-15",
+   "last_service_extension": "2023-08-15",
+   "end_of_support": "2024-08-15",
+   "last_supported_software": null,
+   "notice_published": "2019-05-17T06:17:05-07:00",
+   "title_raw": "FortiNAC-C-2000C"
+  },
+  {
+   "model": "FortiNAC-CA-500C",
+   "category": "FortiNAC",
+   "end_of_order": "2023-11-16",
+   "last_service_extension": "2027-11-16",
+   "end_of_support": "2028-11-16",
+   "last_supported_software": null,
+   "notice_published": "2023-08-18T06:15:15-07:00",
+   "title_raw": "FortiNAC-CA-500C"
+  },
+  {
+   "model": "FortiNAC-CA-600C",
+   "category": "FortiNAC",
+   "end_of_order": "2023-10-26",
+   "last_service_extension": "2027-10-26",
+   "end_of_support": "2028-10-26",
+   "last_supported_software": null,
+   "notice_published": "2023-07-28T06:15:50-07:00",
+   "title_raw": "FortiNAC-CA-600C"
+  },
+  {
+   "model": "FortiNAC-CA-600C-USG",
+   "category": "FortiNAC",
+   "end_of_order": "2024-01-29",
+   "last_service_extension": "2028-01-29",
+   "end_of_support": "2029-01-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-31T06:15:20-07:00",
+   "title_raw": "FortiNAC-CA-600C-USG"
+  },
+  {
+   "model": "FortiNAC-CA-700C",
+   "category": "FortiNAC",
+   "end_of_order": "2023-10-26",
+   "last_service_extension": "2027-10-26",
+   "end_of_support": "2028-10-26",
+   "last_supported_software": null,
+   "notice_published": "2023-07-28T06:15:49-07:00",
+   "title_raw": "FortiNAC-CA-700C"
+  },
+  {
+   "model": "FortiNAC-CA-700C-USG",
+   "category": "FortiNAC",
+   "end_of_order": "2024-01-29",
+   "last_service_extension": "2028-01-29",
+   "end_of_support": "2029-01-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-31T06:15:21-07:00",
+   "title_raw": "FortiNAC-CA-700C-USG"
+  },
+  {
+   "model": "FortiNAC-M-550C",
+   "category": "FortiNAC",
+   "end_of_order": "2023-10-19",
+   "last_service_extension": "2027-10-19",
+   "end_of_support": "2028-10-19",
+   "last_supported_software": null,
+   "notice_published": "2023-07-21T06:15:51-07:00",
+   "title_raw": "FortiNAC-M-550C"
+  },
+  {
+   "model": "FortiNAC-M-550C-USG",
+   "category": "FortiNAC",
+   "end_of_order": "2024-01-29",
+   "last_service_extension": "2028-01-29",
+   "end_of_support": "2029-01-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-31T06:15:22-07:00",
+   "title_raw": "FortiNAC-M-550C-USG"
+  },
+  {
+   "model": "FortiNAC-R-650C",
+   "category": "FortiNAC",
+   "end_of_order": "2019-12-05",
+   "last_service_extension": "2023-12-05",
+   "end_of_support": "2024-12-05",
+   "last_supported_software": null,
+   "notice_published": "2019-09-06T06:18:55-07:00",
+   "title_raw": "FortiNAC-R-650C"
+  }
+ ]
+}

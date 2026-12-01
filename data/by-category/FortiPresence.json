@@ -1,0 +1,16 @@
+{
+ "category": "FortiPresence",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiPresence-VM",
+   "category": "FortiPresence",
+   "end_of_order": "2025-12-30",
+   "last_service_extension": "2029-12-30",
+   "end_of_support": "2030-12-30",
+   "last_supported_software": null,
+   "notice_published": "2025-10-01T00:10:37-07:00",
+   "title_raw": "FortiPresence-VM"
+  }
+ ]
+}

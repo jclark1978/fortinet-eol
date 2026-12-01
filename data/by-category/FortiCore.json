@@ -1,0 +1,36 @@
+{
+ "category": "FortiCore",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiCore-3600E",
+   "category": "FortiCore",
+   "end_of_order": "2017-08-24",
+   "last_service_extension": "2021-08-24",
+   "end_of_support": "2022-08-24",
+   "last_supported_software": null,
+   "notice_published": "2017-05-26T06:16:22-07:00",
+   "title_raw": "FortiCore-3600E"
+  },
+  {
+   "model": "FortiCore-3700E",
+   "category": "FortiCore",
+   "end_of_order": "2017-08-24",
+   "last_service_extension": "2021-08-24",
+   "end_of_support": "2022-08-24",
+   "last_supported_software": null,
+   "notice_published": "2017-05-26T06:16:23-07:00",
+   "title_raw": "FortiCore-3700E"
+  },
+  {
+   "model": "FortiCore-3800E",
+   "category": "FortiCore",
+   "end_of_order": "2017-08-24",
+   "last_service_extension": "2021-08-24",
+   "end_of_support": "2022-08-24",
+   "last_supported_software": null,
+   "notice_published": "2017-05-26T06:16:25-07:00",
+   "title_raw": "FortiCore-3800E"
+  }
+ ]
+}

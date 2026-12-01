@@ -1,0 +1,86 @@
+{
+ "category": "FortiDB",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiDB-1000B",
+   "category": "FortiDB",
+   "end_of_order": "2011-02-28",
+   "last_service_extension": "2015-02-28",
+   "end_of_support": "2016-02-28",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDB-1000B"
+  },
+  {
+   "model": "FortiDB-1000C",
+   "category": "FortiDB",
+   "end_of_order": "2014-03-11",
+   "last_service_extension": "2018-03-11",
+   "end_of_support": "2019-03-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDB-1000C"
+  },
+  {
+   "model": "FortiDB-1000D",
+   "category": "FortiDB",
+   "end_of_order": "2017-05-02",
+   "last_service_extension": "2021-05-02",
+   "end_of_support": "2022-05-02",
+   "last_supported_software": null,
+   "notice_published": "2017-02-01T06:15:07-08:00",
+   "title_raw": "FortiDB-1000D"
+  },
+  {
+   "model": "FortiDB-2000B",
+   "category": "FortiDB",
+   "end_of_order": "2013-07-25",
+   "last_service_extension": "2017-07-25",
+   "end_of_support": "2018-07-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDB-2000B"
+  },
+  {
+   "model": "FortiDB-3000D",
+   "category": "FortiDB",
+   "end_of_order": "2017-04-02",
+   "last_service_extension": "2021-04-02",
+   "end_of_support": "2022-04-02",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:19:32-08:00",
+   "title_raw": "FortiDB-3000D"
+  },
+  {
+   "model": "FortiDB-400B",
+   "category": "FortiDB",
+   "end_of_order": "2012-10-25",
+   "last_service_extension": "2016-10-25",
+   "end_of_support": "2017-10-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiDB-400B"
+  },
+  {
+   "model": "FortiDB-400C",
+   "category": "FortiDB",
+   "end_of_order": "2016-10-13",
+   "last_service_extension": "2020-10-13",
+   "end_of_support": "2021-10-13",
+   "last_supported_software": null,
+   "notice_published": "2020-10-29T18:31:53-07:00",
+   "title_raw": "FortiDB-400C"
+  },
+  {
+   "model": "FortiDB-500D",
+   "category": "FortiDB",
+   "end_of_order": "2017-05-02",
+   "last_service_extension": "2021-05-02",
+   "end_of_support": "2022-05-02",
+   "last_supported_software": null,
+   "notice_published": "2017-02-01T06:15:05-08:00",
+   "title_raw": "FortiDB-500D"
+  }
+ ]
+}

@@ -1,0 +1,726 @@
+{
+ "category": "Accessory",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FAN-336R-60F-60",
+   "category": "Accessory",
+   "end_of_order": "2026-12-14",
+   "last_service_extension": "2030-12-14",
+   "end_of_support": "2031-12-14",
+   "last_supported_software": null,
+   "notice_published": "2026-09-15T00:10:08-07:00",
+   "title_raw": "FAN-336R-60F-60 #1"
+  },
+  {
+   "model": "FANT-3IN1-RND-5M",
+   "category": "Accessory",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-01-30T11:10:15-08:00",
+   "title_raw": "FANT-3IN1-RND-5M"
+  },
+  {
+   "model": "FANT-5IN1-RND-5M",
+   "category": "Accessory",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-01-30T11:10:01-08:00",
+   "title_raw": "FANT-5IN1-RND-5M"
+  },
+  {
+   "model": "FANT-7IN1-RND-5M",
+   "category": "Accessory",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-01-30T11:09:34-08:00",
+   "title_raw": "FANT-7IN1-RND-5M"
+  },
+  {
+   "model": "FG-60C-PDC",
+   "category": "Accessory",
+   "end_of_order": "2021-04-16",
+   "last_service_extension": "2025-04-16",
+   "end_of_support": "2026-04-16",
+   "last_supported_software": null,
+   "notice_published": "2021-01-19T13:39:31-08:00",
+   "title_raw": "FG-60C-PDC"
+  },
+  {
+   "model": "FG-TRAN-CFP2-SR10",
+   "category": "Accessory",
+   "end_of_order": "2025-09-18",
+   "last_service_extension": "2029-09-18",
+   "end_of_support": "2030-09-18",
+   "last_supported_software": null,
+   "notice_published": "2025-06-20T00:10:12-07:00",
+   "title_raw": "FG-TRAN-CFP2-SR10"
+  },
+  {
+   "model": "FG-TRAN-GC",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:03-07:00",
+   "title_raw": "FG-TRAN-GC"
+  },
+  {
+   "model": "FG-TRAN-LX",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:04-07:00",
+   "title_raw": "FG-TRAN-LX"
+  },
+  {
+   "model": "FG-TRAN-QSFP+SR-BIDI",
+   "category": "Accessory",
+   "end_of_order": "2026-01-29",
+   "last_service_extension": "2030-01-29",
+   "end_of_support": "2031-01-29",
+   "last_supported_software": null,
+   "notice_published": "2025-10-31T00:11:01-07:00",
+   "title_raw": "FG-TRAN-QSFP+SR-BIDI"
+  },
+  {
+   "model": "FG-TRAN-QSFP-SR",
+   "category": "Accessory",
+   "end_of_order": "2020-10-18",
+   "last_service_extension": "2024-10-18",
+   "end_of_support": "2025-10-18",
+   "last_supported_software": null,
+   "notice_published": "2020-07-20T06:15:38-07:00",
+   "title_raw": "FG-TRAN-QSFP-SR"
+  },
+  {
+   "model": "FG-TRAN-QSFP28-LR4",
+   "category": "Accessory",
+   "end_of_order": "2020-12-29",
+   "last_service_extension": "2024-12-29",
+   "end_of_support": "2025-12-29",
+   "last_supported_software": null,
+   "notice_published": "2023-06-01T14:36:48-07:00",
+   "title_raw": "FG-TRAN-QSFP28-LR4"
+  },
+  {
+   "model": "FG-TRAN-QSFP28-SR4",
+   "category": "Accessory",
+   "end_of_order": "2020-07-29",
+   "last_service_extension": "2024-07-29",
+   "end_of_support": "2025-07-29",
+   "last_supported_software": null,
+   "notice_published": "2023-06-01T14:45:51-07:00",
+   "title_raw": "FG-TRAN-QSFP28-SR4"
+  },
+  {
+   "model": "FG-TRAN-SFP-LR",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:06-07:00",
+   "title_raw": "FG-TRAN-SFP-LR"
+  },
+  {
+   "model": "FG-TRAN-SFP-SR",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:05-07:00",
+   "title_raw": "FG-TRAN-SFP-SR"
+  },
+  {
+   "model": "FG-TRAN-SFP28-LR",
+   "category": "Accessory",
+   "end_of_order": "2021-08-29",
+   "last_service_extension": "2025-08-29",
+   "end_of_support": "2026-08-29",
+   "last_supported_software": null,
+   "notice_published": "2021-05-31T06:15:35-07:00",
+   "title_raw": "FG-TRAN-SFP28-LR"
+  },
+  {
+   "model": "FG-TRAN-SFP28-SR",
+   "category": "Accessory",
+   "end_of_order": "2020-07-29",
+   "last_service_extension": "2024-07-29",
+   "end_of_support": "2025-07-29",
+   "last_supported_software": null,
+   "notice_published": "2020-04-30T06:17:13-07:00",
+   "title_raw": "FG-TRAN-SFP28-SR"
+  },
+  {
+   "model": "FG-TRAN-SX",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:03-07:00",
+   "title_raw": "FG-TRAN-SX"
+  },
+  {
+   "model": "FG-TRAN-XFP",
+   "category": "Accessory",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:15-07:00",
+   "title_raw": "FG-TRAN-XFP"
+  },
+  {
+   "model": "FN-TRAN-DSL",
+   "category": "Accessory",
+   "end_of_order": "2024-04-25",
+   "last_service_extension": "2028-04-25",
+   "end_of_support": "2029-04-25",
+   "last_supported_software": null,
+   "notice_published": "2024-01-26T06:15:55-08:00",
+   "title_raw": "FN-TRAN-DSL"
+  },
+  {
+   "model": "FN-TRAN-SFP+ER",
+   "category": "Accessory",
+   "end_of_order": "2026-09-03",
+   "last_service_extension": "2030-09-03",
+   "end_of_support": "2031-09-03",
+   "last_supported_software": null,
+   "notice_published": "2026-06-05T00:10:31-07:00",
+   "title_raw": "FN-TRAN-SFP+ER"
+  },
+  {
+   "model": "FN-TRAN-SFP+ZR",
+   "category": "Accessory",
+   "end_of_order": "2026-09-03",
+   "last_service_extension": "2030-09-03",
+   "end_of_support": "2031-09-03",
+   "last_supported_software": null,
+   "notice_published": "2026-06-05T00:10:31-07:00",
+   "title_raw": "FN-TRAN-SFP+ZR"
+  },
+  {
+   "model": "FON-PSC71",
+   "category": "Accessory",
+   "end_of_order": "2024-12-05",
+   "last_service_extension": "2028-12-05",
+   "end_of_support": "2029-12-05",
+   "last_supported_software": null,
+   "notice_published": "2024-09-06T06:15:12-07:00",
+   "title_raw": "FON-PSC71"
+  },
+  {
+   "model": "FortiGate-5140-Accessories",
+   "category": "Accessory",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:19-07:00",
+   "title_raw": "FortiGate-5140-Accessories"
+  },
+  {
+   "model": "FortiRPS-100",
+   "category": "Accessory",
+   "end_of_order": "2021-01-14",
+   "last_service_extension": "2025-01-14",
+   "end_of_support": "2026-01-14",
+   "last_supported_software": null,
+   "notice_published": "2020-10-16T06:15:17-07:00",
+   "title_raw": "FortiRPS-100"
+  },
+  {
+   "model": "FR-TRAN-LX",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:05-07:00",
+   "title_raw": "FR-TRAN-LX"
+  },
+  {
+   "model": "FR-TRAN-SX",
+   "category": "Accessory",
+   "end_of_order": "2026-09-24",
+   "last_service_extension": "2030-09-24",
+   "end_of_support": "2031-09-24",
+   "last_supported_software": null,
+   "notice_published": "2026-06-26T00:10:27-07:00",
+   "title_raw": "FR-TRAN-SX"
+  },
+  {
+   "model": "FR-TRAN-ZX",
+   "category": "Accessory",
+   "end_of_order": "2026-09-24",
+   "last_service_extension": "2030-09-24",
+   "end_of_support": "2031-09-24",
+   "last_supported_software": null,
+   "notice_published": "2026-06-26T00:10:27-07:00",
+   "title_raw": "FR-TRAN-ZX"
+  },
+  {
+   "model": "FS-TRAN-FX",
+   "category": "Accessory",
+   "end_of_order": "2024-07-28",
+   "last_service_extension": "2028-07-28",
+   "end_of_support": "2029-07-28",
+   "last_supported_software": null,
+   "notice_published": "2024-04-29T06:15:07-07:00",
+   "title_raw": "FS-TRAN-FX"
+  },
+  {
+   "model": "FS-TRAN-GC",
+   "category": "Accessory",
+   "end_of_order": "2023-06-29",
+   "last_service_extension": "2027-06-29",
+   "end_of_support": "2028-06-29",
+   "last_supported_software": null,
+   "notice_published": "2023-04-05T22:01:31-07:00",
+   "title_raw": "FS-TRAN-GC"
+  },
+  {
+   "model": "FS-TRAN-SFP+SR",
+   "category": "Accessory",
+   "end_of_order": "2020-07-29",
+   "last_service_extension": "2024-07-29",
+   "end_of_support": "2025-07-29",
+   "last_supported_software": null,
+   "notice_published": "2023-04-05T12:12:16-07:00",
+   "title_raw": "FS-TRAN-SFP+SR"
+  },
+  {
+   "model": "FS-TRAN-SFP-ER",
+   "category": "Accessory",
+   "end_of_order": "2021-01-07",
+   "last_service_extension": "2025-01-07",
+   "end_of_support": "2026-01-07",
+   "last_supported_software": null,
+   "notice_published": "2020-10-09T06:17:07-07:00",
+   "title_raw": "FS-TRAN-SFP-ER"
+  },
+  {
+   "model": "MNT-SCRMKIT-03",
+   "category": "Accessory",
+   "end_of_order": "2025-01-30",
+   "last_service_extension": "2029-01-30",
+   "end_of_support": "2030-01-30",
+   "last_supported_software": null,
+   "notice_published": "2024-11-01T06:15:56-07:00",
+   "title_raw": "MNT-SCRMKIT-03"
+  },
+  {
+   "model": "Power_Supplies",
+   "category": "Accessory",
+   "end_of_order": "2025-01-30",
+   "last_service_extension": "2029-01-30",
+   "end_of_support": "2030-01-30",
+   "last_supported_software": null,
+   "notice_published": "2024-11-01T06:15:55-07:00",
+   "title_raw": "Power_Supplies"
+  },
+  {
+   "model": "QSFP+_LR_Transceivers",
+   "category": "Accessory",
+   "end_of_order": "2020-10-18",
+   "last_service_extension": "2024-10-18",
+   "end_of_support": "2025-10-18",
+   "last_supported_software": null,
+   "notice_published": "2020-07-20T06:15:37-07:00",
+   "title_raw": "QSFP+_LR_Transceivers"
+  },
+  {
+   "model": "Rack_mount_tray",
+   "category": "Accessory",
+   "end_of_order": "2017-06-13",
+   "last_service_extension": "2021-06-13",
+   "end_of_support": "2022-06-13",
+   "last_supported_software": null,
+   "notice_published": "2017-03-15T06:15:05-07:00",
+   "title_raw": "Rack_mount_tray"
+  },
+  {
+   "model": "SP-ADAPTORPLUG-01",
+   "category": "Accessory",
+   "end_of_order": "2024-12-29",
+   "last_service_extension": "2028-12-29",
+   "end_of_support": "2029-12-29",
+   "last_supported_software": null,
+   "notice_published": "2024-09-30T06:15:55-07:00",
+   "title_raw": "SP-ADAPTORPLUG-01"
+  },
+  {
+   "model": "SP-CABLE-FS-QSFP+",
+   "category": "Accessory",
+   "end_of_order": "2024-12-08",
+   "last_service_extension": "2028-12-08",
+   "end_of_support": "2029-12-08",
+   "last_supported_software": null,
+   "notice_published": "2024-09-09T06:15:56-07:00",
+   "title_raw": "SP-CABLE-FS-QSFP+"
+  },
+  {
+   "model": "SP-CABLE-FS-SFP+",
+   "category": "Accessory",
+   "end_of_order": "2024-01-18",
+   "last_service_extension": "2028-01-18",
+   "end_of_support": "2029-01-18",
+   "last_supported_software": null,
+   "notice_published": "2023-10-20T06:15:38-07:00",
+   "title_raw": "SP-CABLE-FS-SFP+"
+  },
+  {
+   "model": "SP-CABLE-FS-SFP+7",
+   "category": "Accessory",
+   "end_of_order": "2023-02-16",
+   "last_service_extension": "2027-02-16",
+   "end_of_support": "2028-02-16",
+   "last_supported_software": null,
+   "notice_published": "2022-11-18T06:15:57-08:00",
+   "title_raw": "SP-CABLE-FS-SFP+7"
+  },
+  {
+   "model": "SP-CABLE-KVM1",
+   "category": "Accessory",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2025-07-15",
+   "end_of_support": "2026-07-15",
+   "last_supported_software": null,
+   "notice_published": "2021-04-16T06:15:05-07:00",
+   "title_raw": "SP-CABLE-KVM1"
+  },
+  {
+   "model": "SP-Cable-RJ48",
+   "category": "Accessory",
+   "end_of_order": "2014-09-12",
+   "last_service_extension": "2018-09-12",
+   "end_of_support": "2019-09-12",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "SP-Cable-RJ48"
+  },
+  {
+   "model": "SP-Cable-SAS",
+   "category": "Accessory",
+   "end_of_order": "2014-09-12",
+   "last_service_extension": "2018-09-12",
+   "end_of_support": "2019-09-12",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "SP-Cable-SAS"
+  },
+  {
+   "model": "SP-D1TB",
+   "category": "Accessory",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": null,
+   "end_of_support": null,
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "SP-D1TB"
+  },
+  {
+   "model": "SP-D1TC",
+   "category": "Accessory",
+   "end_of_order": "2025-03-01",
+   "last_service_extension": "2029-03-01",
+   "end_of_support": "2030-03-01",
+   "last_supported_software": null,
+   "notice_published": "2024-12-01T06:15:19-08:00",
+   "title_raw": "SP-D1TC"
+  },
+  {
+   "model": "SP-D2000",
+   "category": "Accessory",
+   "end_of_order": "2025-03-01",
+   "last_service_extension": "2029-03-01",
+   "end_of_support": "2030-03-01",
+   "last_supported_software": null,
+   "notice_published": "2024-12-01T06:15:20-08:00",
+   "title_raw": "SP-D2000"
+  },
+  {
+   "model": "SP-D2TE",
+   "category": "Accessory",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:35-07:00",
+   "title_raw": "SP-D2TE"
+  },
+  {
+   "model": "SP-D500",
+   "category": "Accessory",
+   "end_of_order": "2012-07-05",
+   "last_service_extension": null,
+   "end_of_support": null,
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "SP-D500"
+  },
+  {
+   "model": "SP-DFAI-3T",
+   "category": "Accessory",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:35-07:00",
+   "title_raw": "SP-DFAI-3T"
+  },
+  {
+   "model": "SP-DFWB2T",
+   "category": "Accessory",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:35-07:00",
+   "title_raw": "SP-DFWB2T"
+  },
+  {
+   "model": "SP-EAR-FG310B",
+   "category": "Accessory",
+   "end_of_order": "2018-09-20",
+   "last_service_extension": "2022-09-20",
+   "end_of_support": "2023-09-20",
+   "last_supported_software": null,
+   "notice_published": "2018-06-22T06:15:03-07:00",
+   "title_raw": "SP-EAR-FG310B"
+  },
+  {
+   "model": "SP-FAD1000F-PS",
+   "category": "Accessory",
+   "end_of_order": "2020-11-05",
+   "last_service_extension": "2024-11-05",
+   "end_of_support": "2025-11-05",
+   "last_supported_software": null,
+   "notice_published": "2020-08-07T06:16:15-07:00",
+   "title_raw": "SP-FAD1000F-PS"
+  },
+  {
+   "model": "SP-FAD5000F-SSD",
+   "category": "Accessory",
+   "end_of_order": "2026-08-20",
+   "last_service_extension": "2030-08-20",
+   "end_of_support": "2031-08-20",
+   "last_supported_software": null,
+   "notice_published": "2026-05-22T00:10:16-07:00",
+   "title_raw": "SP-FAD5000F-SSD"
+  },
+  {
+   "model": "SP-FAP221B-PA",
+   "category": "Accessory",
+   "end_of_order": "2025-03-01",
+   "last_service_extension": "2029-03-01",
+   "end_of_support": "2030-03-01",
+   "last_supported_software": null,
+   "notice_published": "2024-12-01T06:15:20-08:00",
+   "title_raw": "SP-FAP221B-PA"
+  },
+  {
+   "model": "SP-FAZ3500E-PS",
+   "category": "Accessory",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2025-07-15",
+   "end_of_support": "2026-07-15",
+   "last_supported_software": null,
+   "notice_published": "2021-04-16T06:15:06-07:00",
+   "title_raw": "SP-FAZ3500E-PS"
+  },
+  {
+   "model": "SP-FAZ3500E-RAIL",
+   "category": "Accessory",
+   "end_of_order": "2021-04-16",
+   "last_service_extension": "2025-04-16",
+   "end_of_support": "2026-04-16",
+   "last_supported_software": null,
+   "notice_published": "2021-01-16T06:15:09-08:00",
+   "title_raw": "SP-FAZ3500E-RAIL"
+  },
+  {
+   "model": "SP-FCR3800E-PS",
+   "category": "Accessory",
+   "end_of_order": "2021-10-14",
+   "last_service_extension": "2025-10-14",
+   "end_of_support": "2026-10-14",
+   "last_supported_software": null,
+   "notice_published": "2021-07-16T06:15:08-07:00",
+   "title_raw": "SP-FCR3800E-PS"
+  },
+  {
+   "model": "SP-FG1200D-PS",
+   "category": "Accessory",
+   "end_of_order": "2023-02-09",
+   "last_service_extension": "2027-02-09",
+   "end_of_support": "2028-02-09",
+   "last_supported_software": null,
+   "notice_published": "2022-11-11T06:15:24-08:00",
+   "title_raw": "SP-FG1200D-PS"
+  },
+  {
+   "model": "SP-FG1500D-DC-PS",
+   "category": "Accessory",
+   "end_of_order": "2020-03-03",
+   "last_service_extension": "2024-03-03",
+   "end_of_support": "2025-03-03",
+   "last_supported_software": null,
+   "notice_published": "2019-12-04T06:15:26-08:00",
+   "title_raw": "SP-FG1500D-DC-PS"
+  },
+  {
+   "model": "SP-FG2000E-PS",
+   "category": "Accessory",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "SP-FG2000E-PS"
+  },
+  {
+   "model": "SP-FG20C-PA",
+   "category": "Accessory",
+   "end_of_order": "2025-03-01",
+   "last_service_extension": "2029-03-01",
+   "end_of_support": "2030-03-01",
+   "last_supported_software": null,
+   "notice_published": "2024-12-01T06:15:18-08:00",
+   "title_raw": "SP-FG20C-PA"
+  },
+  {
+   "model": "SP-FG3000D-PS",
+   "category": "Accessory",
+   "end_of_order": "2026-05-01",
+   "last_service_extension": "2030-05-01",
+   "end_of_support": "2031-05-01",
+   "last_supported_software": null,
+   "notice_published": "2026-01-31T00:10:25-08:00",
+   "title_raw": "SP-FG3000D-PS"
+  },
+  {
+   "model": "SP-FG30D-POE-PDC",
+   "category": "Accessory",
+   "end_of_order": "2025-03-01",
+   "last_service_extension": "2029-03-01",
+   "end_of_support": "2030-03-01",
+   "last_supported_software": null,
+   "notice_published": "2024-12-01T06:15:19-08:00",
+   "title_raw": "SP-FG30D-POE-PDC"
+  },
+  {
+   "model": "SP-FG3600C-PS",
+   "category": "Accessory",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2025-07-15",
+   "end_of_support": "2026-07-15",
+   "last_supported_software": null,
+   "notice_published": "2021-04-16T06:15:07-07:00",
+   "title_raw": "SP-FG3600C-PS"
+  },
+  {
+   "model": "SP-FG3700D-PS",
+   "category": "Accessory",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2025-07-15",
+   "end_of_support": "2026-07-15",
+   "last_supported_software": null,
+   "notice_published": "2021-04-16T06:15:07-07:00",
+   "title_raw": "SP-FG3700D-PS"
+  },
+  {
+   "model": "SP-FG3950B-DC-PS",
+   "category": "Accessory",
+   "end_of_order": "2020-07-15",
+   "last_service_extension": "2024-07-15",
+   "end_of_support": "2025-07-15",
+   "last_supported_software": null,
+   "notice_published": "2020-04-16T06:15:38-07:00",
+   "title_raw": "SP-FG3950B-DC-PS"
+  },
+  {
+   "model": "SP-FG600C-PS",
+   "category": "Accessory",
+   "end_of_order": "2022-01-13",
+   "last_service_extension": "2026-01-13",
+   "end_of_support": "2027-01-13",
+   "last_supported_software": null,
+   "notice_published": "2021-10-15T06:15:58-07:00",
+   "title_raw": "SP-FG600C-PS"
+  },
+  {
+   "model": "SP-FG60D-POE-PDC",
+   "category": "Accessory",
+   "end_of_order": "2023-04-16",
+   "last_service_extension": "2027-04-16",
+   "end_of_support": "2028-04-16",
+   "last_supported_software": null,
+   "notice_published": "2023-01-16T06:16:00-08:00",
+   "title_raw": "SP-FG60D-POE-PDC"
+  },
+  {
+   "model": "SP-FG90D-POE-PDC",
+   "category": "Accessory",
+   "end_of_order": "2025-08-28",
+   "last_service_extension": "2029-08-28",
+   "end_of_support": "2030-08-28",
+   "last_supported_software": null,
+   "notice_published": "2025-05-30T00:10:40-07:00",
+   "title_raw": "SP-FG90D-POE-PDC"
+  },
+  {
+   "model": "SP-FG92D-PDC",
+   "category": "Accessory",
+   "end_of_order": "2021-01-30",
+   "last_service_extension": "2025-01-30",
+   "end_of_support": "2026-01-30",
+   "last_supported_software": null,
+   "notice_published": "2020-11-01T06:16:04-08:00",
+   "title_raw": "SP-FG92D-PDC"
+  },
+  {
+   "model": "SP-FMG1KF-HDD",
+   "category": "Accessory",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:35-07:00",
+   "title_raw": "SP-FMG1KF-HDD"
+  },
+  {
+   "model": "SP-FSA2000E-PS",
+   "category": "Accessory",
+   "end_of_order": "2021-10-14",
+   "last_service_extension": "2025-10-14",
+   "end_of_support": "2026-10-14",
+   "last_supported_software": null,
+   "notice_published": "2021-07-16T06:15:09-07:00",
+   "title_raw": "SP-FSA2000E-PS"
+  },
+  {
+   "model": "SP-FWB3000-PS",
+   "category": "Accessory",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2025-07-15",
+   "end_of_support": "2026-07-15",
+   "last_supported_software": null,
+   "notice_published": "2021-04-16T06:15:08-07:00",
+   "title_raw": "SP-FWB3000-PS"
+  }
+ ]
+}

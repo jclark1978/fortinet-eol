@@ -1,0 +1,176 @@
+{
+ "category": "Coyote Point",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "Coyote Point 250si-r",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point 250si-r"
+  },
+  {
+   "model": "Coyote Point 350si-r",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point 350si-r"
+  },
+  {
+   "model": "Coyote Point 450si-r",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point 450si-r"
+  },
+  {
+   "model": "Coyote Point 550si",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point 550si"
+  },
+  {
+   "model": "Coyote Point 550si-r",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point 550si-r"
+  },
+  {
+   "model": "Coyote Point 650si-r",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point 650si-r"
+  },
+  {
+   "model": "Coyote Point E250GX",
+   "category": "Coyote Point",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E250GX"
+  },
+  {
+   "model": "Coyote Point E350GX",
+   "category": "Coyote Point",
+   "end_of_order": "2013-06-15",
+   "last_service_extension": "2017-06-15",
+   "end_of_support": "2018-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E350GX"
+  },
+  {
+   "model": "Coyote Point E370LX",
+   "category": "Coyote Point",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E370LX"
+  },
+  {
+   "model": "Coyote Point E450GX",
+   "category": "Coyote Point",
+   "end_of_order": "2013-06-15",
+   "last_service_extension": "2017-06-15",
+   "end_of_support": "2018-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E450GX"
+  },
+  {
+   "model": "Coyote Point E470LX",
+   "category": "Coyote Point",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E470LX"
+  },
+  {
+   "model": "Coyote Point E650GX",
+   "category": "Coyote Point",
+   "end_of_order": "2013-06-15",
+   "last_service_extension": "2017-06-15",
+   "end_of_support": "2018-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E650GX"
+  },
+  {
+   "model": "Coyote Point E670LX",
+   "category": "Coyote Point",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E670LX"
+  },
+  {
+   "model": "Coyote Point E970LX",
+   "category": "Coyote Point",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point E970LX"
+  },
+  {
+   "model": "Coyote Point Express",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point Express"
+  },
+  {
+   "model": "Coyote Point Xcel",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point Xcel"
+  },
+  {
+   "model": "Coyote Point Xcel II",
+   "category": "Coyote Point",
+   "end_of_order": "2009-06-15",
+   "last_service_extension": "2013-01-15",
+   "end_of_support": "2014-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "Coyote Point Xcel II"
+  }
+ ]
+}

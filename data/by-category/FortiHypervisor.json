@@ -1,0 +1,36 @@
+{
+ "category": "FortiHypervisor",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiHypervisor-2500E",
+   "category": "FortiHypervisor",
+   "end_of_order": "2018-01-31",
+   "last_service_extension": "2022-01-31",
+   "end_of_support": "2023-01-31",
+   "last_supported_software": null,
+   "notice_published": "2017-11-02T06:15:09-07:00",
+   "title_raw": "FortiHypervisor-2500E"
+  },
+  {
+   "model": "FortiHypervisor-500D",
+   "category": "FortiHypervisor",
+   "end_of_order": "2018-01-31",
+   "last_service_extension": "2022-01-31",
+   "end_of_support": "2023-01-31",
+   "last_supported_software": null,
+   "notice_published": "2017-11-02T06:15:08-07:00",
+   "title_raw": "FortiHypervisor-500D"
+  },
+  {
+   "model": "FortiHypervisor-90E",
+   "category": "FortiHypervisor",
+   "end_of_order": "2018-01-31",
+   "last_service_extension": "2022-01-31",
+   "end_of_support": "2023-01-31",
+   "last_supported_software": null,
+   "notice_published": "2017-11-02T06:15:06-07:00",
+   "title_raw": "FortiHypervisor-90E"
+  }
+ ]
+}

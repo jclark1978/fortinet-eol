@@ -1,0 +1,176 @@
+{
+ "category": "FortiTester",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiTester-100F",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:08:58-07:00",
+   "title_raw": "FortiTester-100F"
+  },
+  {
+   "model": "FortiTester-2000D",
+   "category": "FortiTester",
+   "end_of_order": "2020-12-30",
+   "last_service_extension": "2024-12-30",
+   "end_of_support": "2025-12-30",
+   "last_supported_software": null,
+   "notice_published": "2020-10-01T06:16:09-07:00",
+   "title_raw": "FortiTester-2000D"
+  },
+  {
+   "model": "FortiTester-2000E",
+   "category": "FortiTester",
+   "end_of_order": "2023-08-24",
+   "last_service_extension": "2027-08-24",
+   "end_of_support": "2028-08-24",
+   "last_supported_software": null,
+   "notice_published": "2023-05-26T06:15:49-07:00",
+   "title_raw": "FortiTester-2000E"
+  },
+  {
+   "model": "FortiTester-2000F",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:09:11-07:00",
+   "title_raw": "FortiTester-2000F"
+  },
+  {
+   "model": "FortiTester-2000F-GEN2",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:09:25-07:00",
+   "title_raw": "FortiTester-2000F-GEN2"
+  },
+  {
+   "model": "FortiTester-2000F-TAA",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:09:42-07:00",
+   "title_raw": "FortiTester-2000F-TAA"
+  },
+  {
+   "model": "FortiTester-2500E",
+   "category": "FortiTester",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2029-03-02",
+   "end_of_support": "2030-03-02",
+   "last_supported_software": null,
+   "notice_published": "2024-12-02T06:15:06-08:00",
+   "title_raw": "FortiTester-2500E"
+  },
+  {
+   "model": "FortiTester-3000E",
+   "category": "FortiTester",
+   "end_of_order": "2023-08-24",
+   "last_service_extension": "2027-08-24",
+   "end_of_support": "2028-08-24",
+   "last_supported_software": null,
+   "notice_published": "2023-05-26T06:15:50-07:00",
+   "title_raw": "FortiTester-3000E"
+  },
+  {
+   "model": "FortiTester-3000F",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:10:08-07:00",
+   "title_raw": "FortiTester-3000F"
+  },
+  {
+   "model": "FortiTester-3000F-TAA",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:10:19-07:00",
+   "title_raw": "FortiTester-3000F-TAA"
+  },
+  {
+   "model": "FortiTester-4000E",
+   "category": "FortiTester",
+   "end_of_order": "2023-12-31",
+   "last_service_extension": "2027-12-31",
+   "end_of_support": "2028-12-31",
+   "last_supported_software": null,
+   "notice_published": "2023-10-02T06:15:31-07:00",
+   "title_raw": "FortiTester-4000E"
+  },
+  {
+   "model": "FortiTester-4000F",
+   "category": "FortiTester",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T17:10:28-07:00",
+   "title_raw": "FortiTester-4000F"
+  },
+  {
+   "model": "FortiTester-VM02",
+   "category": "FortiTester",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2029-03-02",
+   "end_of_support": "2030-03-02",
+   "last_supported_software": null,
+   "notice_published": "2024-12-02T06:15:07-08:00",
+   "title_raw": "FortiTester-VM02"
+  },
+  {
+   "model": "FortiTester-VM04",
+   "category": "FortiTester",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2029-03-02",
+   "end_of_support": "2030-03-02",
+   "last_supported_software": null,
+   "notice_published": "2024-12-02T06:15:07-08:00",
+   "title_raw": "FortiTester-VM04"
+  },
+  {
+   "model": "FortiTester-VM08",
+   "category": "FortiTester",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2029-03-02",
+   "end_of_support": "2030-03-02",
+   "last_supported_software": null,
+   "notice_published": "2024-12-02T06:15:08-08:00",
+   "title_raw": "FortiTester-VM08"
+  },
+  {
+   "model": "FortiTester-VM16",
+   "category": "FortiTester",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2029-03-02",
+   "end_of_support": "2030-03-02",
+   "last_supported_software": null,
+   "notice_published": "2024-12-02T06:15:08-08:00",
+   "title_raw": "FortiTester-VM16"
+  },
+  {
+   "model": "FortiTester-VM32",
+   "category": "FortiTester",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2029-03-02",
+   "end_of_support": "2030-03-02",
+   "last_supported_software": null,
+   "notice_published": "2024-12-02T06:15:08-08:00",
+   "title_raw": "FortiTester-VM32"
+  }
+ ]
+}

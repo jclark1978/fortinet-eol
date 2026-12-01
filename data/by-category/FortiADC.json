@@ -1,0 +1,366 @@
+{
+ "category": "FortiADC",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiADC-1000E",
+   "category": "FortiADC",
+   "end_of_order": "2017-06-29",
+   "last_service_extension": "2021-06-29",
+   "end_of_support": "2022-06-29",
+   "last_supported_software": null,
+   "notice_published": "2017-03-31T06:15:12-07:00",
+   "title_raw": "FortiADC-1000E"
+  },
+  {
+   "model": "FortiADC-1000F",
+   "category": "FortiADC",
+   "end_of_order": "2021-04-01",
+   "last_service_extension": "2025-04-01",
+   "end_of_support": "2026-04-01",
+   "last_supported_software": null,
+   "notice_published": "2022-12-16T11:33:51-08:00",
+   "title_raw": "FortiADC-1000F"
+  },
+  {
+   "model": "FortiADC-100E",
+   "category": "FortiADC",
+   "end_of_order": "2017-06-29",
+   "last_service_extension": "2021-06-29",
+   "end_of_support": "2022-06-29",
+   "last_supported_software": null,
+   "notice_published": "2017-03-31T06:15:04-07:00",
+   "title_raw": "FortiADC-100E"
+  },
+  {
+   "model": "FortiADC-100F",
+   "category": "FortiADC",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-12-16T11:39:19-08:00",
+   "title_raw": "FortiADC-100F"
+  },
+  {
+   "model": "FortiADC-1200F",
+   "category": "FortiADC",
+   "end_of_order": "2026-05-03",
+   "last_service_extension": "2030-05-03",
+   "end_of_support": "2031-05-03",
+   "last_supported_software": null,
+   "notice_published": "2026-02-02T00:10:07-08:00",
+   "title_raw": "FortiADC-1200F"
+  },
+  {
+   "model": "FortiADC-1200F-DC",
+   "category": "FortiADC",
+   "end_of_order": "2026-07-29",
+   "last_service_extension": "2030-07-29",
+   "end_of_support": "2031-07-29",
+   "last_supported_software": null,
+   "notice_published": "2026-04-30T00:10:59-07:00",
+   "title_raw": "FortiADC-1200F-DC"
+  },
+  {
+   "model": "FortiADC-120F",
+   "category": "FortiADC",
+   "end_of_order": "2024-01-30",
+   "last_service_extension": "2028-01-30",
+   "end_of_support": "2029-01-30",
+   "last_supported_software": null,
+   "notice_published": "2023-11-01T06:15:13-07:00",
+   "title_raw": "FortiADC-120F"
+  },
+  {
+   "model": "FortiADC-1500D",
+   "category": "FortiADC",
+   "end_of_order": "2017-12-31",
+   "last_service_extension": "2021-12-31",
+   "end_of_support": "2022-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-10-02T06:15:07-07:00",
+   "title_raw": "FortiADC-1500D"
+  },
+  {
+   "model": "FortiADC-2000D",
+   "category": "FortiADC",
+   "end_of_order": "2017-12-31",
+   "last_service_extension": "2021-12-31",
+   "end_of_support": "2022-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-10-02T06:15:07-07:00",
+   "title_raw": "FortiADC-2000D"
+  },
+  {
+   "model": "FortiADC-2000F",
+   "category": "FortiADC",
+   "end_of_order": "2021-04-01",
+   "last_service_extension": "2025-04-01",
+   "end_of_support": "2026-04-01",
+   "last_supported_software": null,
+   "notice_published": "2021-01-01T06:15:05-08:00",
+   "title_raw": "FortiADC-2000F"
+  },
+  {
+   "model": "FortiADC-2000F-USG",
+   "category": "FortiADC",
+   "end_of_order": "2024-01-14",
+   "last_service_extension": "2028-01-14",
+   "end_of_support": "2029-01-14",
+   "last_supported_software": null,
+   "notice_published": "2023-10-16T06:15:17-07:00",
+   "title_raw": "FortiADC-2000F-USG"
+  },
+  {
+   "model": "FortiADC-200D",
+   "category": "FortiADC",
+   "end_of_order": "2017-12-31",
+   "last_service_extension": "2021-12-31",
+   "end_of_support": "2022-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-10-02T06:15:08-07:00",
+   "title_raw": "FortiADC-200D"
+  },
+  {
+   "model": "FortiADC-200E",
+   "category": "FortiADC",
+   "end_of_order": "2017-06-29",
+   "last_service_extension": "2021-06-29",
+   "end_of_support": "2022-06-29",
+   "last_supported_software": null,
+   "notice_published": "2017-03-31T06:15:07-07:00",
+   "title_raw": "FortiADC-200E"
+  },
+  {
+   "model": "FortiADC-200F",
+   "category": "FortiADC",
+   "end_of_order": "2021-08-17",
+   "last_service_extension": "2025-08-17",
+   "end_of_support": "2026-08-17",
+   "last_supported_software": null,
+   "notice_published": "2021-10-01T15:22:32-07:00",
+   "title_raw": "FortiADC-200F"
+  },
+  {
+   "model": "FortiADC-2200F",
+   "category": "FortiADC",
+   "end_of_order": "2026-05-03",
+   "last_service_extension": "2030-05-03",
+   "end_of_support": "2031-05-03",
+   "last_supported_software": null,
+   "notice_published": "2026-02-02T00:10:05-08:00",
+   "title_raw": "FortiADC-2200F"
+  },
+  {
+   "model": "FortiADC-2200F-DC",
+   "category": "FortiADC",
+   "end_of_order": "2026-07-29",
+   "last_service_extension": "2030-07-29",
+   "end_of_support": "2031-07-29",
+   "last_supported_software": null,
+   "notice_published": "2026-04-30T00:10:59-07:00",
+   "title_raw": "FortiADC-2200F-DC"
+  },
+  {
+   "model": "FortiADC-220F",
+   "category": "FortiADC",
+   "end_of_order": "2026-11-01",
+   "last_service_extension": "2030-11-01",
+   "end_of_support": "2031-11-01",
+   "last_supported_software": null,
+   "notice_published": "2026-08-03T00:10:06-07:00",
+   "title_raw": "FortiADC-220F"
+  },
+  {
+   "model": "FortiADC-300D",
+   "category": "FortiADC",
+   "end_of_order": "2021-08-17",
+   "last_service_extension": "2025-08-17",
+   "end_of_support": "2026-08-17",
+   "last_supported_software": null,
+   "notice_published": "2021-05-19T06:15:26-07:00",
+   "title_raw": "FortiADC-300D"
+  },
+  {
+   "model": "FortiADC-300E",
+   "category": "FortiADC",
+   "end_of_order": "2017-06-29",
+   "last_service_extension": "2021-06-29",
+   "end_of_support": "2022-06-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-24T21:20:43-07:00",
+   "title_raw": "FortiADC-300E"
+  },
+  {
+   "model": "FortiADC-300F",
+   "category": "FortiADC",
+   "end_of_order": "2024-07-30",
+   "last_service_extension": "2028-07-30",
+   "end_of_support": "2029-07-30",
+   "last_supported_software": null,
+   "notice_published": "2024-05-01T06:15:52-07:00",
+   "title_raw": "FortiADC-300F"
+  },
+  {
+   "model": "FortiADC-4000D",
+   "category": "FortiADC",
+   "end_of_order": "2017-12-31",
+   "last_service_extension": "2021-12-31",
+   "end_of_support": "2022-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-10-02T06:15:09-07:00",
+   "title_raw": "FortiADC-4000D"
+  },
+  {
+   "model": "FortiADC-4000F",
+   "category": "FortiADC",
+   "end_of_order": "2021-04-01",
+   "last_service_extension": "2025-04-01",
+   "end_of_support": "2026-04-01",
+   "last_supported_software": null,
+   "notice_published": "2021-01-01T06:15:05-08:00",
+   "title_raw": "FortiADC-4000F"
+  },
+  {
+   "model": "FortiADC-400D",
+   "category": "FortiADC",
+   "end_of_order": "2019-10-06",
+   "last_service_extension": "2023-10-06",
+   "end_of_support": "2024-10-06",
+   "last_supported_software": null,
+   "notice_published": "2019-07-11T09:56:35-07:00",
+   "title_raw": "FortiADC-400D"
+  },
+  {
+   "model": "FortiADC-400E",
+   "category": "FortiADC",
+   "end_of_order": "2017-06-29",
+   "last_service_extension": "2021-06-29",
+   "end_of_support": "2022-06-29",
+   "last_supported_software": null,
+   "notice_published": "2017-03-31T06:15:09-07:00",
+   "title_raw": "FortiADC-400E"
+  },
+  {
+   "model": "FortiADC-400F",
+   "category": "FortiADC",
+   "end_of_order": "2024-07-29",
+   "last_service_extension": "2028-07-29",
+   "end_of_support": "2029-07-29",
+   "last_supported_software": null,
+   "notice_published": "2024-04-30T06:15:58-07:00",
+   "title_raw": "FortiADC-400F"
+  },
+  {
+   "model": "FortiADC-4200F",
+   "category": "FortiADC",
+   "end_of_order": "2026-05-03",
+   "last_service_extension": "2030-05-03",
+   "end_of_support": "2031-05-03",
+   "last_supported_software": null,
+   "notice_published": "2026-02-02T00:10:05-08:00",
+   "title_raw": "FortiADC-4200F"
+  },
+  {
+   "model": "FortiADC-4200F -DC",
+   "category": "FortiADC",
+   "end_of_order": "2026-07-29",
+   "last_service_extension": "2030-07-29",
+   "end_of_support": "2031-07-29",
+   "last_supported_software": null,
+   "notice_published": "2026-04-30T00:10:59-07:00",
+   "title_raw": "FortiADC-4200F -DC"
+  },
+  {
+   "model": "FortiADC-5000F",
+   "category": "FortiADC",
+   "end_of_order": "2026-03-01",
+   "last_service_extension": "2030-03-01",
+   "end_of_support": "2031-03-01",
+   "last_supported_software": null,
+   "notice_published": "2025-12-01T00:10:53-08:00",
+   "title_raw": "FortiADC-5000F"
+  },
+  {
+   "model": "FortiADC-600E",
+   "category": "FortiADC",
+   "end_of_order": "2017-06-29",
+   "last_service_extension": "2021-06-29",
+   "end_of_support": "2022-06-29",
+   "last_supported_software": null,
+   "notice_published": "2017-03-31T06:15:11-07:00",
+   "title_raw": "FortiADC-600E"
+  },
+  {
+   "model": "FortiADC-60F",
+   "category": "FortiADC",
+   "end_of_order": "2020-04-15",
+   "last_service_extension": "2024-04-15",
+   "end_of_support": "2025-04-15",
+   "last_supported_software": null,
+   "notice_published": "2020-01-16T06:17:26-08:00",
+   "title_raw": "FortiADC-60F"
+  },
+  {
+   "model": "FortiADC-700D",
+   "category": "FortiADC",
+   "end_of_order": "2017-12-31",
+   "last_service_extension": "2021-12-31",
+   "end_of_support": "2022-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-10-02T06:15:08-07:00",
+   "title_raw": "FortiADC-700D"
+  },
+  {
+   "model": "FortiADC-VM01-USG",
+   "category": "FortiADC",
+   "end_of_order": "2020-02-19",
+   "last_service_extension": "2024-02-19",
+   "end_of_support": "2025-02-19",
+   "last_supported_software": null,
+   "notice_published": "2020-01-10T10:55:15-08:00",
+   "title_raw": "FortiADC-VM01-USG"
+  },
+  {
+   "model": "FortiADC-VM02-USG",
+   "category": "FortiADC",
+   "end_of_order": "2020-02-18",
+   "last_service_extension": "2024-02-18",
+   "end_of_support": "2025-02-18",
+   "last_supported_software": null,
+   "notice_published": "2020-01-10T10:55:22-08:00",
+   "title_raw": "FortiADC-VM02-USG"
+  },
+  {
+   "model": "FortiADC-VM04-USG",
+   "category": "FortiADC",
+   "end_of_order": "2020-02-18",
+   "last_service_extension": "2024-02-18",
+   "end_of_support": "2025-02-18",
+   "last_supported_software": null,
+   "notice_published": "2020-01-10T10:55:31-08:00",
+   "title_raw": "FortiADC-VM04-USG"
+  },
+  {
+   "model": "FortiADC-VM08-USG",
+   "category": "FortiADC",
+   "end_of_order": "2020-02-18",
+   "last_service_extension": "2024-02-18",
+   "end_of_support": "2025-02-18",
+   "last_supported_software": null,
+   "notice_published": "2020-01-10T10:55:40-08:00",
+   "title_raw": "FortiADC-VM08-USG"
+  },
+  {
+   "model": "FortiADC-VME",
+   "category": "FortiADC",
+   "end_of_order": "2025-12-29",
+   "last_service_extension": "2029-12-29",
+   "end_of_support": "2030-12-29",
+   "last_supported_software": null,
+   "notice_published": "2025-09-30T00:10:45-07:00",
+   "title_raw": "FortiADC-VME"
+  }
+ ]
+}

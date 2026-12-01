@@ -1,0 +1,16 @@
+{
+ "category": "FortiGate-ONE",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiGate-ONE",
+   "category": "FortiGate-ONE",
+   "end_of_order": "2012-10-25",
+   "last_service_extension": "2016-10-25",
+   "end_of_support": "2017-10-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-ONE"
+  }
+ ]
+}

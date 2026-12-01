@@ -1,0 +1,66 @@
+{
+ "category": "FortiClient",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "Endpoint Telemetry & Compliance License for FortiGate",
+   "category": "FortiClient",
+   "end_of_order": "2018-04-05",
+   "last_service_extension": "2022-04-05",
+   "end_of_support": "2023-04-05",
+   "last_supported_software": null,
+   "notice_published": "2018-01-05T06:15:09-08:00",
+   "title_raw": "Endpoint Telemetry & Compliance License for FortiGate"
+  },
+  {
+   "model": "FortiClient-10K",
+   "category": "FortiClient",
+   "end_of_order": "2021-10-21",
+   "last_service_extension": "2025-10-21",
+   "end_of_support": "2026-10-21",
+   "last_supported_software": null,
+   "notice_published": "2021-07-23T06:15:55-07:00",
+   "title_raw": "FortiClient-10K"
+  },
+  {
+   "model": "FortiClient-2000",
+   "category": "FortiClient",
+   "end_of_order": "2021-10-21",
+   "last_service_extension": "2025-10-21",
+   "end_of_support": "2026-10-21",
+   "last_supported_software": null,
+   "notice_published": "2021-07-23T06:15:54-07:00",
+   "title_raw": "FortiClient-2000"
+  },
+  {
+   "model": "FortiClient-500",
+   "category": "FortiClient",
+   "end_of_order": "2021-10-21",
+   "last_service_extension": "2025-10-21",
+   "end_of_support": "2026-10-21",
+   "last_supported_software": null,
+   "notice_published": "2021-07-23T06:15:53-07:00",
+   "title_raw": "FortiClient-500"
+  },
+  {
+   "model": "FortiClient-USG",
+   "category": "FortiClient",
+   "end_of_order": "2023-12-31",
+   "last_service_extension": "2027-12-31",
+   "end_of_support": "2028-12-31",
+   "last_supported_software": null,
+   "notice_published": "2023-10-02T06:15:32-07:00",
+   "title_raw": "FortiClient-USG"
+  },
+  {
+   "model": "FortiEndpoint-NFR",
+   "category": "FortiClient",
+   "end_of_order": "2027-01-24",
+   "last_service_extension": "2031-01-24",
+   "end_of_support": "2032-01-24",
+   "last_supported_software": null,
+   "notice_published": "2026-10-26T00:10:38-07:00",
+   "title_raw": "FortiEndpoint-NFR"
+  }
+ ]
+}

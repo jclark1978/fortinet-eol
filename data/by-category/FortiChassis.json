@@ -1,0 +1,296 @@
+{
+ "category": "FortiChassis",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FG-5060FA",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:39-08:00",
+   "title_raw": "FG-5060FA"
+  },
+  {
+   "model": "FG-5060SAP",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:40-08:00",
+   "title_raw": "FG-5060SAP"
+  },
+  {
+   "model": "FG-5060SM",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:41-08:00",
+   "title_raw": "FG-5060SM"
+  },
+  {
+   "model": "FG-5144C-ABF",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:35-08:00",
+   "title_raw": "FG-5144C-ABF"
+  },
+  {
+   "model": "FG-5144C-ABR",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:37-08:00",
+   "title_raw": "FG-5144C-ABR"
+  },
+  {
+   "model": "FG-5144C-AF",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:36-08:00",
+   "title_raw": "FG-5144C-AF"
+  },
+  {
+   "model": "FG-5144C-FAN",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:42-08:00",
+   "title_raw": "FG-5144C-FAN"
+  },
+  {
+   "model": "FG-5144C-PEM",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:43-08:00",
+   "title_raw": "FG-5144C-PEM"
+  },
+  {
+   "model": "FG-5144C-SFRU",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:44-08:00",
+   "title_raw": "FG-5144C-SFRU"
+  },
+  {
+   "model": "FG-5144C-SM",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:44-08:00",
+   "title_raw": "FG-5144C-SM"
+  },
+  {
+   "model": "FortiGate 5053 Power converter tray",
+   "category": "FortiChassis",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:07-07:00",
+   "title_raw": "FortiGate 5053 Power converter tray"
+  },
+  {
+   "model": "FortiGate 5053B Power converter tray",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:33-08:00",
+   "title_raw": "FortiGate 5053B  Power converter tray"
+  },
+  {
+   "model": "FortiGate-5020",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:08-07:00",
+   "title_raw": "FortiGate-5020"
+  },
+  {
+   "model": "FortiGate-5020-Fan-Tray",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:18-07:00",
+   "title_raw": "FortiGate-5020-Fan-Tray"
+  },
+  {
+   "model": "FortiGate-5020-Fan-Tray-G",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:36-07:00",
+   "title_raw": "FortiGate-5020-Fan-Tray-G"
+  },
+  {
+   "model": "FortiGate-5020-G",
+   "category": "FortiChassis",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:20-07:00",
+   "title_raw": "FortiGate-5020-G"
+  },
+  {
+   "model": "FortiGate-5020-Power-Supply",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:20-07:00",
+   "title_raw": "FortiGate-5020-Power-Supply"
+  },
+  {
+   "model": "FortiGate-5020AC",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:45-08:00",
+   "title_raw": "FortiGate-5020AC"
+  },
+  {
+   "model": "FortiGate-5050-Shelf-Manager-G",
+   "category": "FortiChassis",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:14-07:00",
+   "title_raw": "FortiGate-5050-Shelf-Manager-G"
+  },
+  {
+   "model": "FortiGate-5060",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:29-08:00",
+   "title_raw": "FortiGate-5060"
+  },
+  {
+   "model": "FortiGate-5060-DC-G",
+   "category": "FortiChassis",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:16-07:00",
+   "title_raw": "FortiGate-5060-DC-G"
+  },
+  {
+   "model": "FortiGate-5140-Shelf-Manager-G",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:23-07:00",
+   "title_raw": "FortiGate-5140-Shelf-Manager-G"
+  },
+  {
+   "model": "FortiGate-5140B Chassis",
+   "category": "FortiChassis",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:13-07:00",
+   "title_raw": "FortiGate-5140B Chassis"
+  },
+  {
+   "model": "FortiGate-5140SM",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:21-07:00",
+   "title_raw": "FortiGate-5140SM"
+  },
+  {
+   "model": "FortiGate-5144C-DC",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:38-08:00",
+   "title_raw": "FortiGate-5144C-DC"
+  },
+  {
+   "model": "FortiGate-5144C-DC-NEBS",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:38-08:00",
+   "title_raw": "FortiGate-5144C-DC-NEBS"
+  },
+  {
+   "model": "FortiGate-5144C-HW-Bundle",
+   "category": "FortiChassis",
+   "end_of_order": "2020-10-14",
+   "last_service_extension": "2024-10-14",
+   "end_of_support": "2025-10-14",
+   "last_supported_software": null,
+   "notice_published": "2020-07-16T06:15:31-07:00",
+   "title_raw": "FortiGate-5144C-HW-Bundle"
+  },
+  {
+   "model": "FortiGate-5K-Rear-Slot-Filler-Panel",
+   "category": "FortiChassis",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:24-07:00",
+   "title_raw": "FortiGate-5K-Rear-Slot-Filler-Panel"
+  },
+  {
+   "model": "PSU-5000B",
+   "category": "FortiChassis",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:35-08:00",
+   "title_raw": "PSU-5000B"
+  }
+ ]
+}

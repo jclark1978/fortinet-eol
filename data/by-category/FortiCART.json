@@ -1,0 +1,16 @@
+{
+ "category": "FortiCART",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiCART",
+   "category": "FortiCART",
+   "end_of_order": "2026-12-06",
+   "last_service_extension": "2030-12-06",
+   "end_of_support": "2031-12-06",
+   "last_supported_software": null,
+   "notice_published": "2026-09-07T00:10:27-07:00",
+   "title_raw": "FortiCART"
+  }
+ ]
+}

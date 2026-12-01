@@ -1,0 +1,46 @@
+{
+ "category": "FortiSwitch-AX",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "AX-2530-08P-B",
+   "category": "FortiSwitch-AX",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2031-01-14",
+   "end_of_support": "2032-01-14",
+   "last_supported_software": null,
+   "notice_published": "2026-10-16T00:10:19-07:00",
+   "title_raw": "AX-2530-08P-B"
+  },
+  {
+   "model": "AX-2530-08TC1-B",
+   "category": "FortiSwitch-AX",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2031-01-14",
+   "end_of_support": "2032-01-14",
+   "last_supported_software": null,
+   "notice_published": "2026-10-16T00:10:18-07:00",
+   "title_raw": "AX-2530-08TC1-B"
+  },
+  {
+   "model": "AX-2530-16P4X-B",
+   "category": "FortiSwitch-AX",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2031-01-14",
+   "end_of_support": "2032-01-14",
+   "last_supported_software": null,
+   "notice_published": "2026-10-16T00:10:18-07:00",
+   "title_raw": "AX-2530-16P4X-B"
+  },
+  {
+   "model": "AX2530-EPUEPCA",
+   "category": "FortiSwitch-AX",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2031-01-14",
+   "end_of_support": "2032-01-14",
+   "last_supported_software": null,
+   "notice_published": "2026-10-16T00:10:18-07:00",
+   "title_raw": "AX2530-EPUEPCA"
+  }
+ ]
+}

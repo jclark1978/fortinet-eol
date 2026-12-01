@@ -1,0 +1,16 @@
+{
+ "category": "FortiSRA",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiSRA-VM",
+   "category": "FortiSRA",
+   "end_of_order": "2025-11-30",
+   "last_service_extension": "2029-11-30",
+   "end_of_support": "2030-11-30",
+   "last_supported_software": null,
+   "notice_published": "2025-09-01T00:10:42-07:00",
+   "title_raw": "FortiSRA-VM"
+  }
+ ]
+}

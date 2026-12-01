@@ -1,0 +1,86 @@
+{
+ "category": "FortiSwitch5000",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiController-5103B",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2018-10-18",
+   "last_service_extension": "2022-10-18",
+   "end_of_support": "2023-10-18",
+   "last_supported_software": null,
+   "notice_published": "2018-07-20T06:15:03-07:00",
+   "title_raw": "FortiController-5103B"
+  },
+  {
+   "model": "FortiController-5103B-G",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:19-07:00",
+   "title_raw": "FortiController-5103B-G"
+  },
+  {
+   "model": "FortiController-5903C",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:32-08:00",
+   "title_raw": "FortiController-5903C"
+  },
+  {
+   "model": "FortiController-5913C",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": null,
+   "notice_published": "2022-01-16T06:15:32-08:00",
+   "title_raw": "FortiController-5913C"
+  },
+  {
+   "model": "FortiSwitch-5003A",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2018-04-16",
+   "last_service_extension": "2022-04-16",
+   "end_of_support": "2023-04-16",
+   "last_supported_software": null,
+   "notice_published": "2018-01-16T06:15:19-08:00",
+   "title_raw": "FortiSwitch-5003A"
+  },
+  {
+   "model": "FortiSwitch-5003A-G",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2018-04-16",
+   "last_service_extension": "2022-04-16",
+   "end_of_support": "2023-04-16",
+   "last_supported_software": null,
+   "notice_published": "2018-01-16T06:15:13-08:00",
+   "title_raw": "FortiSwitch-5003A-G"
+  },
+  {
+   "model": "FortiSwitch-5003B",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2018-04-16",
+   "last_service_extension": "2022-04-16",
+   "end_of_support": "2023-04-16",
+   "last_supported_software": null,
+   "notice_published": "2018-01-16T06:15:20-08:00",
+   "title_raw": "FortiSwitch-5003B"
+  },
+  {
+   "model": "FortiSwitch-5003B-G",
+   "category": "FortiSwitch5000",
+   "end_of_order": "2018-04-16",
+   "last_service_extension": "2022-04-16",
+   "end_of_support": "2023-04-16",
+   "last_supported_software": null,
+   "notice_published": "2018-01-16T06:15:14-08:00",
+   "title_raw": "FortiSwitch-5003B-G"
+  }
+ ]
+}

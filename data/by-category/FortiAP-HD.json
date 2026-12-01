@@ -1,0 +1,16 @@
+{
+ "category": "FortiAP-HD",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiAP-HD-431G",
+   "category": "FortiAP-HD",
+   "end_of_order": "2026-06-29",
+   "last_service_extension": "2030-06-29",
+   "end_of_support": "2031-06-29",
+   "last_supported_software": null,
+   "notice_published": "2026-03-31T00:10:14-07:00",
+   "title_raw": "FortiAP-HD-431G"
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "category": "FortiMail",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiMail 200D",
+   "category": "FortiMail",
+   "end_of_order": "2016-12-14",
+   "last_service_extension": "2020-12-14",
+   "end_of_support": "2021-12-14",
+   "last_supported_software": null,
+   "notice_published": "2017-06-22T00:00:00-07:00",
+   "title_raw": "FortiMail 200D"
+  },
+  {
+   "model": "FortiMail 5002B",
+   "category": "FortiMail",
+   "end_of_order": "2016-12-14",
+   "last_service_extension": "2020-12-14",
+   "end_of_support": "2021-12-14",
+   "last_supported_software": null,
+   "notice_published": "2017-06-22T00:00:00-07:00",
+   "title_raw": "FortiMail 5002B"
+  },
+  {
+   "model": "FortiMail Cloud - Gateway",
+   "category": "FortiMail",
+   "end_of_order": "2021-11-11",
+   "last_service_extension": "2025-11-11",
+   "end_of_support": "2026-11-11",
+   "last_supported_software": null,
+   "notice_published": "2021-08-13T06:15:23-07:00",
+   "title_raw": "FortiMail Cloud -  Gateway"
+  },
+  {
+   "model": "FortiMail Cloud MSSP",
+   "category": "FortiMail",
+   "end_of_order": "2026-02-01",
+   "last_service_extension": "2030-02-01",
+   "end_of_support": "2031-02-01",
+   "last_supported_software": null,
+   "notice_published": "2025-11-03T00:11:01-08:00",
+   "title_raw": "FortiMail Cloud MSSP"
+  },
+  {
+   "model": "FortiMail Image Analysis add-on",
+   "category": "FortiMail",
+   "end_of_order": "2026-12-30",
+   "last_service_extension": "2030-12-30",
+   "end_of_support": "2031-12-30",
+   "last_supported_software": null,
+   "notice_published": "2026-10-01T00:10:20-07:00",
+   "title_raw": "FortiMail Image Analysis add-on"
+  },
+  {
+   "model": "FortiMail-100",
+   "category": "FortiMail",
+   "end_of_order": "2011-11-17",
+   "last_service_extension": "2015-11-17",
+   "end_of_support": "2016-11-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-100"
+  },
+  {
+   "model": "FortiMail-1000D",
+   "category": "FortiMail",
+   "end_of_order": "2019-05-11",
+   "last_service_extension": "2023-05-11",
+   "end_of_support": "2024-05-11",
+   "last_supported_software": null,
+   "notice_published": "2023-06-27T21:13:15-07:00",
+   "title_raw": "FortiMail-1000D"
+  },
+  {
+   "model": "FortiMail-1000D-USG",
+   "category": "FortiMail",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:12-07:00",
+   "title_raw": "FortiMail-1000D-USG"
+  },
+  {
+   "model": "FortiMail-100C",
+   "category": "FortiMail",
+   "end_of_order": "2012-10-25",
+   "last_service_extension": "2016-10-25",
+   "end_of_support": "2017-10-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-100C"
+  },
+  {
+   "model": "FortiMail-100C-G",
+   "category": "FortiMail",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-100C-G"
+  },
+  {
+   "model": "FortiMail-2000",
+   "category": "FortiMail",
+   "end_of_order": "2007-11-29",
+   "last_service_extension": "2011-11-29",
+   "end_of_support": "2013-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-2000"
+  },
+  {
+   "model": "FortiMail-2000A",
+   "category": "FortiMail",
+   "end_of_order": "2011-04-21",
+   "last_service_extension": "2015-04-21",
+   "end_of_support": "2016-04-21",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-2000A"
+  },
+  {
+   "model": "FortiMail-2000B",
+   "category": "FortiMail",
+   "end_of_order": "2015-04-01",
+   "last_service_extension": "2019-04-01",
+   "end_of_support": "2020-04-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-2000B"
+  },
+  {
+   "model": "FortiMail-2000B-G",
+   "category": "FortiMail",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:29-07:00",
+   "title_raw": "FortiMail-2000B-G"
+  },
+  {
+   "model": "FortiMail-2000E",
+   "category": "FortiMail",
+   "end_of_order": "2022-03-01",
+   "last_service_extension": "2026-03-01",
+   "end_of_support": "2027-03-01",
+   "last_supported_software": null,
+   "notice_published": "2021-12-01T06:15:38-08:00",
+   "title_raw": "FortiMail-2000E"
+  },
+  {
+   "model": "FortiMail-200D-G",
+   "category": "FortiMail",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:26-07:00",
+   "title_raw": "FortiMail-200D-G"
+  },
+  {
+   "model": "FortiMail-200E",
+   "category": "FortiMail",
+   "end_of_order": "2019-05-09",
+   "last_service_extension": "2023-05-09",
+   "end_of_support": "2024-05-09",
+   "last_supported_software": null,
+   "notice_published": "2019-02-08T06:14:59-08:00",
+   "title_raw": "FortiMail-200E"
+  },
+  {
+   "model": "FortiMail-3000C",
+   "category": "FortiMail",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-3000C"
+  },
+  {
+   "model": "FortiMail-3000C-G",
+   "category": "FortiMail",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:30-07:00",
+   "title_raw": "FortiMail-3000C-G"
+  },
+  {
+   "model": "FortiMail-3000D",
+   "category": "FortiMail",
+   "end_of_order": "2017-01-30",
+   "last_service_extension": "2021-01-30",
+   "end_of_support": "2022-01-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:18:04-08:00",
+   "title_raw": "FortiMail-3000D"
+  },
+  {
+   "model": "FortiMail-3000D-G",
+   "category": "FortiMail",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:20:32-08:00",
+   "title_raw": "FortiMail-3000D-G"
+  },
+  {
+   "model": "FortiMail-3000E",
+   "category": "FortiMail",
+   "end_of_order": "2022-05-05",
+   "last_service_extension": "2026-05-05",
+   "end_of_support": "2027-05-05",
+   "last_supported_software": null,
+   "notice_published": "2022-02-04T06:15:58-08:00",
+   "title_raw": "FortiMail-3000E"
+  },
+  {
+   "model": "FortiMail-3200E",
+   "category": "FortiMail",
+   "end_of_order": "2022-05-05",
+   "last_service_extension": "2026-05-05",
+   "end_of_support": "2027-05-05",
+   "last_supported_software": null,
+   "notice_published": "2022-02-04T06:15:59-08:00",
+   "title_raw": "FortiMail-3200E"
+  },
+  {
+   "model": "FortiMail-400",
+   "category": "FortiMail",
+   "end_of_order": "2011-11-17",
+   "last_service_extension": "2015-11-17",
+   "end_of_support": "2016-11-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-400"
+  },
+  {
+   "model": "FortiMail-4000",
+   "category": "FortiMail",
+   "end_of_order": "2007-03-01",
+   "last_service_extension": "2009-03-01",
+   "end_of_support": "2012-03-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-4000"
+  },
+  {
+   "model": "FortiMail-4000A",
+   "category": "FortiMail",
+   "end_of_order": "2010-12-26",
+   "last_service_extension": "2014-12-26",
+   "end_of_support": "2015-12-26",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-4000A"
+  },
+  {
+   "model": "FortiMail-400B",
+   "category": "FortiMail",
+   "end_of_order": "2012-06-13",
+   "last_service_extension": "2016-06-13",
+   "end_of_support": "2017-06-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-400B"
+  },
+  {
+   "model": "FortiMail-400C",
+   "category": "FortiMail",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-400C"
+  },
+  {
+   "model": "FortiMail-400C-G",
+   "category": "FortiMail",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:28-07:00",
+   "title_raw": "FortiMail-400C-G"
+  },
+  {
+   "model": "FortiMail-400E",
+   "category": "FortiMail",
+   "end_of_order": "2019-05-09",
+   "last_service_extension": "2023-05-09",
+   "end_of_support": "2024-05-09",
+   "last_supported_software": null,
+   "notice_published": "2019-02-08T06:14:59-08:00",
+   "title_raw": "FortiMail-400E"
+  },
+  {
+   "model": "FortiMail-400F",
+   "category": "FortiMail",
+   "end_of_order": "2027-01-31",
+   "last_service_extension": "2031-01-31",
+   "end_of_support": "2032-01-31",
+   "last_supported_software": null,
+   "notice_published": "2026-11-01T23:11:01-08:00",
+   "title_raw": "FortiMail-400F"
+  },
+  {
+   "model": "FortiMail-5001A",
+   "category": "FortiMail",
+   "end_of_order": "2013-07-25",
+   "last_service_extension": "2017-07-25",
+   "end_of_support": "2018-07-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiMail-5001A"
+  },
+  {
+   "model": "FortiMail-60D",
+   "category": "FortiMail",
+   "end_of_order": "2019-09-04",
+   "last_service_extension": "2023-09-04",
+   "end_of_support": "2024-09-04",
+   "last_supported_software": null,
+   "notice_published": "2020-01-10T10:54:51-08:00",
+   "title_raw": "FortiMail-60D"
+  },
+  {
+   "model": "FortiMail-900F",
+   "category": "FortiMail",
+   "end_of_order": "2026-01-01",
+   "last_service_extension": "2030-01-01",
+   "end_of_support": "2031-01-01",
+   "last_supported_software": null,
+   "notice_published": "2025-10-03T00:10:20-07:00",
+   "title_raw": "FortiMail-900F"
+  },
+  {
+   "model": "FortiMail-VM (Hypervisor-specific SKUs)",
+   "category": "FortiMail",
+   "end_of_order": "2018-09-29",
+   "last_service_extension": "2022-09-29",
+   "end_of_support": "2023-09-29",
+   "last_supported_software": null,
+   "notice_published": "2018-07-01T06:15:03-07:00",
+   "title_raw": "FortiMail-VM (Hypervisor-specific SKUs)"
+  },
+  {
+   "model": "FortiMail-VM-S Enterprise ATP reissue",
+   "category": "FortiMail",
+   "end_of_order": "2026-02-01",
+   "last_service_extension": "2030-02-01",
+   "end_of_support": "2031-02-01",
+   "last_supported_software": null,
+   "notice_published": "2025-11-03T00:11:01-08:00",
+   "title_raw": "FortiMail-VM-S Enterprise ATP reissue"
+  },
+  {
+   "model": "FortiMail-VM00",
+   "category": "FortiMail",
+   "end_of_order": "2020-12-29",
+   "last_service_extension": "2024-12-29",
+   "end_of_support": "2025-12-29",
+   "last_supported_software": null,
+   "notice_published": "2020-10-02T09:02:14-07:00",
+   "title_raw": "FortiMail-VM00"
+  }
+ ]
+}

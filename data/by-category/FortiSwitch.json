@@ -1,0 +1,666 @@
+{
+ "category": "FortiSwitch",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiSwitch-100",
+   "category": "FortiSwitch",
+   "end_of_order": "2011-01-26",
+   "last_service_extension": "2015-01-26",
+   "end_of_support": "2016-01-26",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-100"
+  },
+  {
+   "model": "FortiSwitch-1000",
+   "category": "FortiSwitch",
+   "end_of_order": "2011-02-01",
+   "last_service_extension": "2015-02-01",
+   "end_of_support": "2016-02-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-1000"
+  },
+  {
+   "model": "FortiSwitch-1024D",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-06-18",
+   "last_service_extension": "2028-06-18",
+   "end_of_support": "2029-06-18",
+   "last_supported_software": null,
+   "notice_published": "2024-03-20T06:15:51-07:00",
+   "title_raw": "FortiSwitch-1024D"
+  },
+  {
+   "model": "FortiSwitch-1048D",
+   "category": "FortiSwitch",
+   "end_of_order": "2019-10-29",
+   "last_service_extension": "2023-10-29",
+   "end_of_support": "2024-10-29",
+   "last_supported_software": null,
+   "notice_published": "2019-07-31T06:16:08-07:00",
+   "title_raw": "FortiSwitch-1048D"
+  },
+  {
+   "model": "FortiSwitch-1048E",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-04-23",
+   "last_service_extension": "2030-04-23",
+   "end_of_support": "2031-04-23",
+   "last_supported_software": null,
+   "notice_published": "2026-01-23T00:10:30-08:00",
+   "title_raw": "FortiSwitch-1048E"
+  },
+  {
+   "model": "FortiSwitch-1048E-USG",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-04-23",
+   "last_service_extension": "2030-04-23",
+   "end_of_support": "2031-04-23",
+   "last_supported_software": null,
+   "notice_published": "2026-01-23T00:10:30-08:00",
+   "title_raw": "FortiSwitch-1048E-USG"
+  },
+  {
+   "model": "FortiSwitch-108D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2018-04-19",
+   "last_service_extension": "2022-04-19",
+   "end_of_support": "2023-04-19",
+   "last_supported_software": null,
+   "notice_published": "2018-01-19T06:15:11-08:00",
+   "title_raw": "FortiSwitch-108D-POE"
+  },
+  {
+   "model": "FortiSwitch-108D-POE-USG",
+   "category": "FortiSwitch",
+   "end_of_order": "2017-11-06",
+   "last_service_extension": "2021-11-06",
+   "end_of_support": "2022-11-06",
+   "last_supported_software": null,
+   "notice_published": "2017-08-08T06:15:06-07:00",
+   "title_raw": "FortiSwitch-108D-POE-USG"
+  },
+  {
+   "model": "FortiSwitch-108E",
+   "category": "FortiSwitch",
+   "end_of_order": "2022-09-29",
+   "last_service_extension": "2026-09-29",
+   "end_of_support": "2027-09-29",
+   "last_supported_software": null,
+   "notice_published": "2022-07-01T06:15:59-07:00",
+   "title_raw": "FortiSwitch-108E"
+  },
+  {
+   "model": "FortiSwitch-108E-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-01-25",
+   "last_service_extension": "2028-01-25",
+   "end_of_support": "2029-01-25",
+   "last_supported_software": null,
+   "notice_published": "2023-10-27T06:15:53-07:00",
+   "title_raw": "FortiSwitch-108E-FPOE"
+  },
+  {
+   "model": "FortiSwitch-108E-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-01-25",
+   "last_service_extension": "2028-01-25",
+   "end_of_support": "2029-01-25",
+   "last_supported_software": null,
+   "notice_published": "2023-10-27T06:15:54-07:00",
+   "title_raw": "FortiSwitch-108E-POE"
+  },
+  {
+   "model": "FortiSwitch-124B-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2016-01-22",
+   "last_service_extension": "2020-01-22",
+   "end_of_support": "2021-01-22",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-124B-POE"
+  },
+  {
+   "model": "FortiSwitch-124D",
+   "category": "FortiSwitch",
+   "end_of_order": "2018-04-19",
+   "last_service_extension": "2022-04-19",
+   "end_of_support": "2023-04-19",
+   "last_supported_software": null,
+   "notice_published": "2018-01-19T06:15:13-08:00",
+   "title_raw": "FortiSwitch-124D"
+  },
+  {
+   "model": "FortiSwitch-124D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2018-05-10",
+   "last_service_extension": "2022-05-10",
+   "end_of_support": "2023-05-10",
+   "last_supported_software": null,
+   "notice_published": "2018-02-09T06:15:11-08:00",
+   "title_raw": "FortiSwitch-124D-POE"
+  },
+  {
+   "model": "FortiSwitch-124E",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-11-03",
+   "last_service_extension": "2028-11-03",
+   "end_of_support": "2029-11-03",
+   "last_supported_software": null,
+   "notice_published": "2024-08-05T06:15:40-07:00",
+   "title_raw": "FortiSwitch-124E"
+  },
+  {
+   "model": "FortiSwitch-124E-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-11-03",
+   "last_service_extension": "2028-11-03",
+   "end_of_support": "2029-11-03",
+   "last_supported_software": null,
+   "notice_published": "2024-08-05T06:15:41-07:00",
+   "title_raw": "FortiSwitch-124E-FPOE"
+  },
+  {
+   "model": "FortiSwitch-124E-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2025-01-30",
+   "last_service_extension": "2029-01-30",
+   "end_of_support": "2030-01-30",
+   "last_supported_software": null,
+   "notice_published": "2024-11-01T06:15:54-07:00",
+   "title_raw": "FortiSwitch-124E-POE"
+  },
+  {
+   "model": "FortiSwitch-148E",
+   "category": "FortiSwitch",
+   "end_of_order": "2025-03-13",
+   "last_service_extension": "2029-03-13",
+   "end_of_support": "2030-03-13",
+   "last_supported_software": null,
+   "notice_published": "2024-12-13T06:15:07-08:00",
+   "title_raw": "FortiSwitch-148E"
+  },
+  {
+   "model": "FortiSwitch-148E-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-10-03",
+   "last_service_extension": "2028-10-03",
+   "end_of_support": "2029-10-03",
+   "last_supported_software": null,
+   "notice_published": "2024-07-05T06:15:51-07:00",
+   "title_raw": "FortiSwitch-148E-POE"
+  },
+  {
+   "model": "FortiSwitch-224B-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2016-01-16",
+   "last_service_extension": "2020-01-16",
+   "end_of_support": "2021-01-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-224B-POE"
+  },
+  {
+   "model": "FortiSwitch-224D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2018-02-13",
+   "last_service_extension": "2022-02-13",
+   "end_of_support": "2023-02-13",
+   "last_supported_software": null,
+   "notice_published": "2017-11-15T06:15:07-08:00",
+   "title_raw": "FortiSwitch-224D-POE"
+  },
+  {
+   "model": "FortiSwitch-224D-POE-USG",
+   "category": "FortiSwitch",
+   "end_of_order": "2017-11-06",
+   "last_service_extension": "2021-11-06",
+   "end_of_support": "2022-11-06",
+   "last_supported_software": null,
+   "notice_published": "2017-08-08T06:15:04-07:00",
+   "title_raw": "FortiSwitch-224D-POE-USG"
+  },
+  {
+   "model": "FortiSwitch-224E",
+   "category": "FortiSwitch",
+   "end_of_order": "2027-02-07",
+   "last_service_extension": "2031-02-07",
+   "end_of_support": "2032-02-07",
+   "last_supported_software": null,
+   "notice_published": "2026-11-08T23:10:39-08:00",
+   "title_raw": "FortiSwitch-224E"
+  },
+  {
+   "model": "FortiSwitch-248B",
+   "category": "FortiSwitch",
+   "end_of_order": "2011-11-17",
+   "last_service_extension": "2015-11-17",
+   "end_of_support": "2016-11-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-248B"
+  },
+  {
+   "model": "FortiSwitch-248B-DPS",
+   "category": "FortiSwitch",
+   "end_of_order": "2014-12-31",
+   "last_service_extension": "2018-12-31",
+   "end_of_support": "2019-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-248B-DPS"
+  },
+  {
+   "model": "FortiSwitch-248D-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2018-02-13",
+   "last_service_extension": "2022-02-13",
+   "end_of_support": "2023-02-13",
+   "last_supported_software": null,
+   "notice_published": "2017-11-15T06:15:09-08:00",
+   "title_raw": "FortiSwitch-248D-FPOE"
+  },
+  {
+   "model": "FortiSwitch-248D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2018-03-29",
+   "last_service_extension": "2022-03-29",
+   "end_of_support": "2023-03-29",
+   "last_supported_software": null,
+   "notice_published": "2017-12-29T06:15:09-08:00",
+   "title_raw": "FortiSwitch-248D-POE"
+  },
+  {
+   "model": "FortiSwitch-28C",
+   "category": "FortiSwitch",
+   "end_of_order": "2016-04-01",
+   "last_service_extension": "2020-04-01",
+   "end_of_support": "2021-04-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-28C"
+  },
+  {
+   "model": "FortiSwitch-3032D",
+   "category": "FortiSwitch",
+   "end_of_order": "2021-08-17",
+   "last_service_extension": "2025-08-17",
+   "end_of_support": "2026-08-17",
+   "last_supported_software": null,
+   "notice_published": "2021-05-19T06:15:25-07:00",
+   "title_raw": "FortiSwitch-3032D"
+  },
+  {
+   "model": "FortiSwitch-3032E",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-01-29",
+   "last_service_extension": "2030-01-29",
+   "end_of_support": "2031-01-29",
+   "last_supported_software": null,
+   "notice_published": "2025-10-31T00:11:01-07:00",
+   "title_raw": "FortiSwitch-3032E"
+  },
+  {
+   "model": "FortiSwitch-3032E-USG",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-01-29",
+   "last_service_extension": "2030-01-29",
+   "end_of_support": "2031-01-29",
+   "last_supported_software": null,
+   "notice_published": "2025-10-31T00:11:01-07:00",
+   "title_raw": "FortiSwitch-3032E-USG"
+  },
+  {
+   "model": "FortiSwitch-324B-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2016-04-15",
+   "last_service_extension": "2020-04-15",
+   "end_of_support": "2021-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-324B-POE"
+  },
+  {
+   "model": "FortiSwitch-324B-POE-G",
+   "category": "FortiSwitch",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:11-07:00",
+   "title_raw": "FortiSwitch-324B-POE-G"
+  },
+  {
+   "model": "FortiSwitch-348B",
+   "category": "FortiSwitch",
+   "end_of_order": "2016-04-15",
+   "last_service_extension": "2020-04-15",
+   "end_of_support": "2021-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-348B"
+  },
+  {
+   "model": "FortiSwitch-424D",
+   "category": "FortiSwitch",
+   "end_of_order": "2020-11-19",
+   "last_service_extension": "2024-11-19",
+   "end_of_support": "2025-11-19",
+   "last_supported_software": null,
+   "notice_published": "2020-08-21T06:18:06-07:00",
+   "title_raw": "FortiSwitch-424D"
+  },
+  {
+   "model": "FortiSwitch-424D-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2020-11-19",
+   "last_service_extension": "2024-11-19",
+   "end_of_support": "2025-11-19",
+   "last_supported_software": null,
+   "notice_published": "2020-08-24T11:55:20-07:00",
+   "title_raw": "FortiSwitch-424D-FPOE"
+  },
+  {
+   "model": "FortiSwitch-424D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2020-11-19",
+   "last_service_extension": "2024-11-19",
+   "end_of_support": "2025-11-19",
+   "last_supported_software": null,
+   "notice_published": "2020-08-24T16:31:08-07:00",
+   "title_raw": "FortiSwitch-424D-POE"
+  },
+  {
+   "model": "FortiSwitch-424E",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-24",
+   "last_service_extension": "2030-09-24",
+   "end_of_support": "2031-09-24",
+   "last_supported_software": null,
+   "notice_published": "2026-06-26T00:10:27-07:00",
+   "title_raw": "FortiSwitch-424E"
+  },
+  {
+   "model": "FortiSwitch-424E-Fiber",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-11-29",
+   "last_service_extension": "2030-11-29",
+   "end_of_support": "2031-11-29",
+   "last_supported_software": null,
+   "notice_published": "2026-08-31T00:10:41-07:00",
+   "title_raw": "FortiSwitch-424E-Fiber"
+  },
+  {
+   "model": "FortiSwitch-424E-Fiber-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-11-29",
+   "last_service_extension": "2030-11-29",
+   "end_of_support": "2031-11-29",
+   "last_supported_software": null,
+   "notice_published": "2026-08-31T00:10:41-07:00",
+   "title_raw": "FortiSwitch-424E-Fiber-TAA"
+  },
+  {
+   "model": "FortiSwitch-424E-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-10-29",
+   "last_service_extension": "2030-10-29",
+   "end_of_support": "2031-10-29",
+   "last_supported_software": null,
+   "notice_published": "2026-07-31T00:10:37-07:00",
+   "title_raw": "FortiSwitch-424E-FPOE"
+  },
+  {
+   "model": "FortiSwitch-424E-FPOE-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-10-29",
+   "last_service_extension": "2030-10-29",
+   "end_of_support": "2031-10-29",
+   "last_supported_software": null,
+   "notice_published": "2026-07-31T00:10:37-07:00",
+   "title_raw": "FortiSwitch-424E-FPOE-TAA"
+  },
+  {
+   "model": "FortiSwitch-424E-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-24",
+   "last_service_extension": "2030-09-24",
+   "end_of_support": "2031-09-24",
+   "last_supported_software": null,
+   "notice_published": "2026-06-26T00:10:27-07:00",
+   "title_raw": "FortiSwitch-424E-POE"
+  },
+  {
+   "model": "FortiSwitch-424E-POE-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-24",
+   "last_service_extension": "2030-09-24",
+   "end_of_support": "2031-09-24",
+   "last_supported_software": null,
+   "notice_published": "2026-06-26T00:10:27-07:00",
+   "title_raw": "FortiSwitch-424E-POE-TAA"
+  },
+  {
+   "model": "FortiSwitch-424E-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-24",
+   "last_service_extension": "2030-09-24",
+   "end_of_support": "2031-09-24",
+   "last_supported_software": null,
+   "notice_published": "2026-06-26T00:10:27-07:00",
+   "title_raw": "FortiSwitch-424E-TAA"
+  },
+  {
+   "model": "FortiSwitch-448B",
+   "category": "FortiSwitch",
+   "end_of_order": "2016-04-15",
+   "last_service_extension": "2020-04-15",
+   "end_of_support": "2021-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-448B"
+  },
+  {
+   "model": "FortiSwitch-448D",
+   "category": "FortiSwitch",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:52-07:00",
+   "title_raw": "FortiSwitch-448D"
+  },
+  {
+   "model": "FortiSwitch-448D-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:26:01-07:00",
+   "title_raw": "FortiSwitch-448D-FPOE"
+  },
+  {
+   "model": "FortiSwitch-448D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:58-07:00",
+   "title_raw": "FortiSwitch-448D-POE"
+  },
+  {
+   "model": "FortiSwitch-448E",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2030-09-13",
+   "end_of_support": "2031-09-13",
+   "last_supported_software": null,
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiSwitch-448E"
+  },
+  {
+   "model": "FortiSwitch-448E-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2030-09-13",
+   "end_of_support": "2031-09-13",
+   "last_supported_software": null,
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiSwitch-448E-FPOE"
+  },
+  {
+   "model": "FortiSwitch-448E-FPOE-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-11-29",
+   "last_service_extension": "2030-11-29",
+   "end_of_support": "2031-11-29",
+   "last_supported_software": null,
+   "notice_published": "2026-08-31T00:10:41-07:00",
+   "title_raw": "FortiSwitch-448E-FPOE-TAA"
+  },
+  {
+   "model": "FortiSwitch-448E-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2030-09-13",
+   "end_of_support": "2031-09-13",
+   "last_supported_software": null,
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiSwitch-448E-POE"
+  },
+  {
+   "model": "FortiSwitch-448E-POE-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-11-29",
+   "last_service_extension": "2030-11-29",
+   "end_of_support": "2031-11-29",
+   "last_supported_software": null,
+   "notice_published": "2026-08-31T00:10:41-07:00",
+   "title_raw": "FortiSwitch-448E-POE-TAA"
+  },
+  {
+   "model": "FortiSwitch-448E-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-11-29",
+   "last_service_extension": "2030-11-29",
+   "end_of_support": "2031-11-29",
+   "last_supported_software": null,
+   "notice_published": "2026-08-31T00:10:41-07:00",
+   "title_raw": "FortiSwitch-448E-TAA"
+  },
+  {
+   "model": "FortiSwitch-500",
+   "category": "FortiSwitch",
+   "end_of_order": "2011-02-01",
+   "last_service_extension": "2015-02-01",
+   "end_of_support": "2016-02-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-500"
+  },
+  {
+   "model": "FortiSwitch-5003",
+   "category": "FortiSwitch",
+   "end_of_order": "2013-07-25",
+   "last_service_extension": "2017-07-25",
+   "end_of_support": "2018-07-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-5003"
+  },
+  {
+   "model": "FortiSwitch-524D",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-09-12",
+   "last_service_extension": "2028-09-12",
+   "end_of_support": "2029-09-12",
+   "last_supported_software": null,
+   "notice_published": "2024-06-14T06:15:12-07:00",
+   "title_raw": "FortiSwitch-524D"
+  },
+  {
+   "model": "FortiSwitch-524D-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2024-09-12",
+   "last_service_extension": "2028-09-12",
+   "end_of_support": "2029-09-12",
+   "last_supported_software": null,
+   "notice_published": "2024-06-14T06:15:11-07:00",
+   "title_raw": "FortiSwitch-524D-FPOE"
+  },
+  {
+   "model": "FortiSwitch-524D-TAA",
+   "category": "FortiSwitch",
+   "end_of_order": "2025-05-30",
+   "last_service_extension": "2029-05-30",
+   "end_of_support": "2030-05-30",
+   "last_supported_software": null,
+   "notice_published": "2025-03-20T09:57:05-07:00",
+   "title_raw": "FortiSwitch-524D-TAA"
+  },
+  {
+   "model": "FortiSwitch-548B",
+   "category": "FortiSwitch",
+   "end_of_order": "2014-09-30",
+   "last_service_extension": "2018-09-30",
+   "end_of_support": "2019-09-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiSwitch-548B"
+  },
+  {
+   "model": "FortiSwitch-548D",
+   "category": "FortiSwitch",
+   "end_of_order": "2025-05-01",
+   "last_service_extension": "2029-05-01",
+   "end_of_support": "2030-05-01",
+   "last_supported_software": null,
+   "notice_published": "2025-01-31T06:15:31-08:00",
+   "title_raw": "FortiSwitch-548D"
+  },
+  {
+   "model": "FortiSwitch-548D-FPOE",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-07-29",
+   "last_service_extension": "2030-07-29",
+   "end_of_support": "2031-07-29",
+   "last_supported_software": null,
+   "notice_published": "2026-04-30T00:10:59-07:00",
+   "title_raw": "FortiSwitch-548D-FPOE"
+  },
+  {
+   "model": "FortiSwitch-80-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2017-12-29",
+   "last_service_extension": "2021-12-29",
+   "end_of_support": "2022-12-29",
+   "last_supported_software": null,
+   "notice_published": "2017-09-30T06:15:07-07:00",
+   "title_raw": "FortiSwitch-80-POE"
+  },
+  {
+   "model": "FortiSwitchRugged-112D-POE",
+   "category": "FortiSwitch",
+   "end_of_order": "2025-07-29",
+   "last_service_extension": "2029-07-29",
+   "end_of_support": "2030-07-29",
+   "last_supported_software": null,
+   "notice_published": "2025-04-30T00:10:05-07:00",
+   "title_raw": "FortiSwitchRugged-112D-POE"
+  },
+  {
+   "model": "FortiSwitchRugged-124D",
+   "category": "FortiSwitch",
+   "end_of_order": "2022-06-16",
+   "last_service_extension": "2026-06-16",
+   "end_of_support": "2027-06-16",
+   "last_supported_software": null,
+   "notice_published": "2022-03-18T06:15:12-07:00",
+   "title_raw": "FortiSwitchRugged-124D"
+  }
+ ]
+}

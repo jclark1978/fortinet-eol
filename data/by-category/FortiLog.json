@@ -1,0 +1,16 @@
+{
+ "category": "FortiLog",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiLog-100",
+   "category": "FortiLog",
+   "end_of_order": "2006-02-03",
+   "last_service_extension": "2008-02-03",
+   "end_of_support": "2011-02-03",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiLog-100"
+  }
+ ]
+}

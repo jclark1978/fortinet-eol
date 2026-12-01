@@ -1,0 +1,36 @@
+{
+ "category": "FortiWLM",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiWLM-1000D",
+   "category": "FortiWLM",
+   "end_of_order": "2023-09-03",
+   "last_service_extension": "2027-09-03",
+   "end_of_support": "2028-09-03",
+   "last_supported_software": null,
+   "notice_published": "2023-06-05T06:15:37-07:00",
+   "title_raw": "FortiWLM-1000D"
+  },
+  {
+   "model": "FortiWLM-100D",
+   "category": "FortiWLM",
+   "end_of_order": "2023-09-03",
+   "last_service_extension": "2027-09-03",
+   "end_of_support": "2028-09-03",
+   "last_supported_software": null,
+   "notice_published": "2023-06-05T06:15:38-07:00",
+   "title_raw": "FortiWLM-100D"
+  },
+  {
+   "model": "FortiWLM-VM",
+   "category": "FortiWLM",
+   "end_of_order": "2023-09-03",
+   "last_service_extension": "2027-09-03",
+   "end_of_support": "2028-09-03",
+   "last_supported_software": null,
+   "notice_published": "2023-06-05T06:15:39-07:00",
+   "title_raw": "FortiWLM-VM"
+  }
+ ]
+}

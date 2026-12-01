@@ -1,0 +1,176 @@
+{
+ "category": "FortiAuthenticator",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiAuthenticator-1000C",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2014-03-11",
+   "last_service_extension": "2018-03-11",
+   "end_of_support": "2019-03-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiAuthenticator-1000C"
+  },
+  {
+   "model": "FortiAuthenticator-1000D",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2021-01-23",
+   "last_service_extension": "2025-01-23",
+   "end_of_support": "2026-01-23",
+   "last_supported_software": null,
+   "notice_published": "2020-10-25T06:15:41-07:00",
+   "title_raw": "FortiAuthenticator-1000D"
+  },
+  {
+   "model": "FortiAuthenticator-2000E",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2025-10-31",
+   "end_of_support": "2026-10-31",
+   "last_supported_software": null,
+   "notice_published": "2021-08-02T06:15:09-07:00",
+   "title_raw": "FortiAuthenticator-2000E"
+  },
+  {
+   "model": "FortiAuthenticator-200D",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2020-02-23",
+   "last_service_extension": "2024-02-23",
+   "end_of_support": "2025-02-23",
+   "last_supported_software": null,
+   "notice_published": "2019-11-25T06:15:25-08:00",
+   "title_raw": "FortiAuthenticator-200D"
+  },
+  {
+   "model": "FortiAuthenticator-200E",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2021-04-04",
+   "last_service_extension": "2025-04-04",
+   "end_of_support": "2026-04-04",
+   "last_supported_software": null,
+   "notice_published": "2021-01-04T06:15:05-08:00",
+   "title_raw": "FortiAuthenticator-200E"
+  },
+  {
+   "model": "FortiAuthenticator-3000B",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2013-07-25",
+   "last_service_extension": "2017-07-25",
+   "end_of_support": "2018-07-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiAuthenticator-3000B"
+  },
+  {
+   "model": "FortiAuthenticator-3000D",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2017-03-07",
+   "last_service_extension": "2021-03-07",
+   "end_of_support": "2022-03-07",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:18:57-08:00",
+   "title_raw": "FortiAuthenticator-3000D"
+  },
+  {
+   "model": "FortiAuthenticator-3000E",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2025-10-31",
+   "end_of_support": "2026-10-31",
+   "last_supported_software": null,
+   "notice_published": "2021-08-02T06:15:10-07:00",
+   "title_raw": "FortiAuthenticator-3000E"
+  },
+  {
+   "model": "FortiAuthenticator-3000F-TAA",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiAuthenticator-3000F-TAA"
+  },
+  {
+   "model": "FortiAuthenticator-300F",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiAuthenticator-300F"
+  },
+  {
+   "model": "FortiAuthenticator-300F-TAA",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiAuthenticator-300F-TAA"
+  },
+  {
+   "model": "FortiAuthenticator-400C",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2017-03-07",
+   "last_service_extension": "2021-03-07",
+   "end_of_support": "2022-03-07",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:19:16-08:00",
+   "title_raw": "FortiAuthenticator-400C"
+  },
+  {
+   "model": "FortiAuthenticator-400C-G",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:14-07:00",
+   "title_raw": "FortiAuthenticator-400C-G"
+  },
+  {
+   "model": "FortiAuthenticator-400E",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2021-04-04",
+   "last_service_extension": "2025-04-04",
+   "end_of_support": "2026-04-04",
+   "last_supported_software": null,
+   "notice_published": "2021-01-04T06:15:05-08:00",
+   "title_raw": "FortiAuthenticator-400E"
+  },
+  {
+   "model": "FortiAuthenticator-800F",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiAuthenticator-800F"
+  },
+  {
+   "model": "FortiAuthenticator-800F-TAA",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiAuthenticator-800F-TAA"
+  },
+  {
+   "model": "FortiAuthenticator-VM50K",
+   "category": "FortiAuthenticator",
+   "end_of_order": "2019-10-30",
+   "last_service_extension": "2023-10-30",
+   "end_of_support": "2024-10-30",
+   "last_supported_software": null,
+   "notice_published": "2019-08-01T06:16:12-07:00",
+   "title_raw": "FortiAuthenticator-VM50K"
+  }
+ ]
+}

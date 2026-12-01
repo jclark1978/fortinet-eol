@@ -1,0 +1,26 @@
+{
+ "category": "FortiPortal",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiPortal Subscription Licenses",
+   "category": "FortiPortal",
+   "end_of_order": "2022-12-08",
+   "last_service_extension": "2026-12-08",
+   "end_of_support": "2027-12-08",
+   "last_supported_software": null,
+   "notice_published": "2022-09-09T06:15:47-07:00",
+   "title_raw": "FortiPortal Subscription Licenses"
+  },
+  {
+   "model": "FortiPortal-VM-USG",
+   "category": "FortiPortal",
+   "end_of_order": "2020-03-15",
+   "last_service_extension": "2024-03-15",
+   "end_of_support": "2025-03-15",
+   "last_supported_software": null,
+   "notice_published": "2019-12-16T06:16:01-08:00",
+   "title_raw": "FortiPortal-VM-USG"
+  }
+ ]
+}

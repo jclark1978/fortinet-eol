@@ -1,0 +1,136 @@
+{
+ "category": "FortiCarrier",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiCarrier-3600E",
+   "category": "FortiCarrier",
+   "end_of_order": "2021-10-14",
+   "last_service_extension": "2025-10-14",
+   "end_of_support": "2026-10-14",
+   "last_supported_software": null,
+   "notice_published": "2021-07-16T06:15:05-07:00",
+   "title_raw": "FortiCarrier-3600E"
+  },
+  {
+   "model": "FortiCarrier-3800E",
+   "category": "FortiCarrier",
+   "end_of_order": "2021-10-14",
+   "last_service_extension": "2025-10-14",
+   "end_of_support": "2026-10-14",
+   "last_supported_software": null,
+   "notice_published": "2021-07-16T06:15:06-07:00",
+   "title_raw": "FortiCarrier-3800E"
+  },
+  {
+   "model": "FortiCarrier-3800E-DC",
+   "category": "FortiCarrier",
+   "end_of_order": "2021-10-14",
+   "last_service_extension": "2025-10-14",
+   "end_of_support": "2026-10-14",
+   "last_supported_software": null,
+   "notice_published": "2021-07-16T06:15:07-07:00",
+   "title_raw": "FortiCarrier-3800E-DC"
+  },
+  {
+   "model": "FortiCarrier-3810A",
+   "category": "FortiCarrier",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-3810A"
+  },
+  {
+   "model": "FortiCarrier-3810A-DC",
+   "category": "FortiCarrier",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-3810A-DC"
+  },
+  {
+   "model": "FortiCarrier-3950B",
+   "category": "FortiCarrier",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:20:22-08:00",
+   "title_raw": "FortiCarrier-3950B"
+  },
+  {
+   "model": "FortiCarrier-3950B-DC",
+   "category": "FortiCarrier",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:20:05-08:00",
+   "title_raw": "FortiCarrier-3950B-DC"
+  },
+  {
+   "model": "FortiCarrier-3951B",
+   "category": "FortiCarrier",
+   "end_of_order": "2012-02-17",
+   "last_service_extension": "2016-02-17",
+   "end_of_support": "2017-02-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-3951B"
+  },
+  {
+   "model": "FortiCarrier-3951B-DC",
+   "category": "FortiCarrier",
+   "end_of_order": "2012-02-17",
+   "last_service_extension": "2016-02-17",
+   "end_of_support": "2017-02-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-3951B-DC"
+  },
+  {
+   "model": "FortiCarrier-5001A-DW",
+   "category": "FortiCarrier",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-5001A-DW"
+  },
+  {
+   "model": "FortiCarrier-5001A-DW-DC",
+   "category": "FortiCarrier",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-5001A-DW-DC"
+  },
+  {
+   "model": "FortiCarrier-5001A-DW-LENC",
+   "category": "FortiCarrier",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiCarrier-5001A-DW-LENC"
+  },
+  {
+   "model": "FortiCarrier-5001B-G",
+   "category": "FortiCarrier",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:24-07:00",
+   "title_raw": "FortiCarrier-5001B-G"
+  }
+ ]
+}

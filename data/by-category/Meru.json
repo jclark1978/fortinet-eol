@@ -1,0 +1,376 @@
+{
+ "category": "Meru",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "AP1010",
+   "category": "Meru",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:27-07:00",
+   "title_raw": "AP1010"
+  },
+  {
+   "model": "AP1014",
+   "category": "Meru",
+   "end_of_order": "2015-01-16",
+   "last_service_extension": "2016-12-01",
+   "end_of_support": "2020-01-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP1014"
+  },
+  {
+   "model": "AP1020",
+   "category": "Meru",
+   "end_of_order": "2018-07-15",
+   "last_service_extension": "2022-07-15",
+   "end_of_support": "2023-07-15",
+   "last_supported_software": null,
+   "notice_published": "2018-04-16T06:15:28-07:00",
+   "title_raw": "AP1020"
+  },
+  {
+   "model": "AP110",
+   "category": "Meru",
+   "end_of_order": "2014-12-01",
+   "last_service_extension": "2016-12-01",
+   "end_of_support": "2019-12-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP110"
+  },
+  {
+   "model": "AP150",
+   "category": "Meru",
+   "end_of_order": "2011-06-30",
+   "last_service_extension": "2013-06-30",
+   "end_of_support": "2015-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP150"
+  },
+  {
+   "model": "AP201",
+   "category": "Meru",
+   "end_of_order": "2010-06-30",
+   "last_service_extension": "2012-06-30",
+   "end_of_support": "2015-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP201"
+  },
+  {
+   "model": "AP208",
+   "category": "Meru",
+   "end_of_order": "2010-06-30",
+   "last_service_extension": "2012-06-30",
+   "end_of_support": "2015-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP208"
+  },
+  {
+   "model": "AP301",
+   "category": "Meru",
+   "end_of_order": "2012-06-30",
+   "last_service_extension": "2016-02-15",
+   "end_of_support": "2017-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP301"
+  },
+  {
+   "model": "AP302",
+   "category": "Meru",
+   "end_of_order": "2012-06-30",
+   "last_service_extension": "2016-02-15",
+   "end_of_support": "2017-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP302"
+  },
+  {
+   "model": "AP310",
+   "category": "Meru",
+   "end_of_order": "2012-06-30",
+   "last_service_extension": "2016-02-15",
+   "end_of_support": "2017-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP310"
+  },
+  {
+   "model": "AP311",
+   "category": "Meru",
+   "end_of_order": "2012-06-30",
+   "last_service_extension": "2016-02-15",
+   "end_of_support": "2017-06-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP311"
+  },
+  {
+   "model": "AP320",
+   "category": "Meru",
+   "end_of_order": "2014-02-15",
+   "last_service_extension": "2016-02-15",
+   "end_of_support": "2019-02-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP320"
+  },
+  {
+   "model": "AP320i",
+   "category": "Meru",
+   "end_of_order": "2014-02-15",
+   "last_service_extension": "2016-02-15",
+   "end_of_support": "2019-02-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP320i"
+  },
+  {
+   "model": "AP332e",
+   "category": "Meru",
+   "end_of_order": "2015-10-01",
+   "last_service_extension": "2018-10-01",
+   "end_of_support": "2020-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP332e"
+  },
+  {
+   "model": "AP332i",
+   "category": "Meru",
+   "end_of_order": "2015-10-01",
+   "last_service_extension": "2018-10-01",
+   "end_of_support": "2020-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP332i"
+  },
+  {
+   "model": "AP433",
+   "category": "Meru",
+   "end_of_order": "2016-05-01",
+   "last_service_extension": "2017-05-01",
+   "end_of_support": "2021-05-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "AP433"
+  },
+  {
+   "model": "ESS-PRO",
+   "category": "Meru",
+   "end_of_order": "2017-05-09",
+   "last_service_extension": "2021-05-09",
+   "end_of_support": "2022-05-09",
+   "last_supported_software": null,
+   "notice_published": "2017-02-08T06:15:04-08:00",
+   "title_raw": "ESS-PRO"
+  },
+  {
+   "model": "MC-VE Virtual Controller",
+   "category": "Meru",
+   "end_of_order": "2017-08-29",
+   "last_service_extension": "2021-08-29",
+   "end_of_support": "2022-08-29",
+   "last_supported_software": null,
+   "notice_published": "2017-05-31T06:16:25-07:00",
+   "title_raw": "MC-VE Virtual Controller"
+  },
+  {
+   "model": "MC1000",
+   "category": "Meru",
+   "end_of_order": "2009-09-30",
+   "last_service_extension": "2011-09-30",
+   "end_of_support": "2012-09-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC1000"
+  },
+  {
+   "model": "MC1500",
+   "category": "Meru",
+   "end_of_order": "2013-04-01",
+   "last_service_extension": "2015-04-01",
+   "end_of_support": "2016-04-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC1500"
+  },
+  {
+   "model": "MC1550",
+   "category": "Meru",
+   "end_of_order": "2017-05-10",
+   "last_service_extension": "2021-05-10",
+   "end_of_support": "2022-05-10",
+   "last_supported_software": null,
+   "notice_published": "2017-04-17T12:37:20-07:00",
+   "title_raw": "MC1550"
+  },
+  {
+   "model": "MC3000",
+   "category": "Meru",
+   "end_of_order": "2011-10-31",
+   "last_service_extension": "2014-03-31",
+   "end_of_support": "2015-03-31",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC3000"
+  },
+  {
+   "model": "MC3200",
+   "category": "Meru",
+   "end_of_order": "2018-11-15",
+   "last_service_extension": "2022-11-15",
+   "end_of_support": "2023-11-15",
+   "last_supported_software": null,
+   "notice_published": "2018-10-17T13:06:41-07:00",
+   "title_raw": "MC3200"
+  },
+  {
+   "model": "MC4100",
+   "category": "Meru",
+   "end_of_order": "2012-03-31",
+   "last_service_extension": "2014-03-31",
+   "end_of_support": "2015-03-31",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC4100"
+  },
+  {
+   "model": "MC4200",
+   "category": "Meru",
+   "end_of_order": "2017-05-10",
+   "last_service_extension": "2021-05-10",
+   "end_of_support": "2022-05-10",
+   "last_supported_software": null,
+   "notice_published": "2017-04-17T12:45:30-07:00",
+   "title_raw": "MC4200"
+  },
+  {
+   "model": "MC500",
+   "category": "Meru",
+   "end_of_order": "2009-09-30",
+   "last_service_extension": "2011-09-30",
+   "end_of_support": "2012-09-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC500"
+  },
+  {
+   "model": "MC5000",
+   "category": "Meru",
+   "end_of_order": "2013-01-15",
+   "last_service_extension": "2015-01-15",
+   "end_of_support": "2016-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC5000"
+  },
+  {
+   "model": "MC6000",
+   "category": "Meru",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "MC6000"
+  },
+  {
+   "model": "OAP180",
+   "category": "Meru",
+   "end_of_order": "2012-04-01",
+   "last_service_extension": "2014-04-01",
+   "end_of_support": "2016-04-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "OAP180"
+  },
+  {
+   "model": "OAP340",
+   "category": "Meru",
+   "end_of_order": "2013-10-31",
+   "last_service_extension": "2015-10-31",
+   "end_of_support": "2018-10-31",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "OAP340"
+  },
+  {
+   "model": "OAP380",
+   "category": "Meru",
+   "end_of_order": "2013-10-31",
+   "last_service_extension": "2015-10-31",
+   "end_of_support": "2018-10-31",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "OAP380"
+  },
+  {
+   "model": "OAP433",
+   "category": "Meru",
+   "end_of_order": "2016-05-01",
+   "last_service_extension": "2017-05-01",
+   "end_of_support": "2021-05-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "OAP433"
+  },
+  {
+   "model": "PSM3X Spectrum Sensor",
+   "category": "Meru",
+   "end_of_order": "2017-08-29",
+   "last_service_extension": "2021-08-29",
+   "end_of_support": "2022-08-29",
+   "last_supported_software": null,
+   "notice_published": "2017-05-31T06:16:24-07:00",
+   "title_raw": "PSM3X Spectrum Sensor"
+  },
+  {
+   "model": "Sa-EzRF-Licenses-NM-WIPS-SM-SAM",
+   "category": "Meru",
+   "end_of_order": "2017-08-28",
+   "last_service_extension": "2021-08-28",
+   "end_of_support": "2022-08-28",
+   "last_supported_software": null,
+   "notice_published": "2017-05-30T06:16:23-07:00",
+   "title_raw": "Sa-EzRF-Licenses-NM-WIPS-SM-SAM"
+  },
+  {
+   "model": "SA2000",
+   "category": "Meru",
+   "end_of_order": "2017-05-18",
+   "last_service_extension": "2021-05-18",
+   "end_of_support": "2022-05-18",
+   "last_supported_software": null,
+   "notice_published": "2017-03-03T16:18:36-08:00",
+   "title_raw": "SA2000"
+  },
+  {
+   "model": "SA250",
+   "category": "Meru",
+   "end_of_order": "2017-05-18",
+   "last_service_extension": "2021-05-18",
+   "end_of_support": "2022-05-18",
+   "last_supported_software": null,
+   "notice_published": "2017-03-03T16:18:24-08:00",
+   "title_raw": "SA250"
+  },
+  {
+   "model": "Virtual Services Appliance for Meru Center",
+   "category": "Meru",
+   "end_of_order": "2018-07-24",
+   "last_service_extension": "2022-07-24",
+   "end_of_support": "2023-07-24",
+   "last_supported_software": null,
+   "notice_published": "2018-12-07T13:07:10-08:00",
+   "title_raw": "Virtual Services Appliance for Meru Center"
+  }
+ ]
+}

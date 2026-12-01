@@ -1,0 +1,36 @@
+{
+ "category": "FortiDeceptor",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiDeceptor-1000F",
+   "category": "FortiDeceptor",
+   "end_of_order": "2021-10-29",
+   "last_service_extension": "2025-10-29",
+   "end_of_support": "2026-10-29",
+   "last_supported_software": null,
+   "notice_published": "2021-07-31T06:15:30-07:00",
+   "title_raw": "FortiDeceptor-1000F"
+  },
+  {
+   "model": "FortiDeceptor-1000F-USG",
+   "category": "FortiDeceptor",
+   "end_of_order": "2024-01-29",
+   "last_service_extension": "2028-01-29",
+   "end_of_support": "2029-01-29",
+   "last_supported_software": null,
+   "notice_published": "2023-10-31T06:15:24-07:00",
+   "title_raw": "FortiDeceptor-1000F-USG"
+  },
+  {
+   "model": "FortiDeceptor-VM",
+   "category": "FortiDeceptor",
+   "end_of_order": "2021-10-29",
+   "last_service_extension": "2025-10-29",
+   "end_of_support": "2026-10-29",
+   "last_supported_software": null,
+   "notice_published": "2021-07-31T06:15:31-07:00",
+   "title_raw": "FortiDeceptor-VM"
+  }
+ ]
+}

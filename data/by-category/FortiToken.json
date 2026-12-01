@@ -1,0 +1,116 @@
+{
+ "category": "FortiToken",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiToken-200",
+   "category": "FortiToken",
+   "end_of_order": "2021-11-30",
+   "last_service_extension": "2025-11-30",
+   "end_of_support": "2026-11-30",
+   "last_supported_software": null,
+   "notice_published": "2021-09-01T06:15:16-07:00",
+   "title_raw": "FortiToken-200"
+  },
+  {
+   "model": "FortiToken-200B",
+   "category": "FortiToken",
+   "end_of_order": "2024-05-08",
+   "last_service_extension": "2028-05-08",
+   "end_of_support": "2029-05-08",
+   "last_supported_software": null,
+   "notice_published": "2024-02-08T06:15:02-08:00",
+   "title_raw": "FortiToken-200B"
+  },
+  {
+   "model": "FortiToken-200B-Custom",
+   "category": "FortiToken",
+   "end_of_order": "2025-05-29",
+   "last_service_extension": "2029-05-29",
+   "end_of_support": "2030-05-29",
+   "last_supported_software": null,
+   "notice_published": "2025-03-12T16:14:01-07:00",
+   "title_raw": "FortiToken-200B-Custom"
+  },
+  {
+   "model": "FortiToken-200BCD",
+   "category": "FortiToken",
+   "end_of_order": "2023-11-05",
+   "last_service_extension": "2027-11-05",
+   "end_of_support": "2028-11-05",
+   "last_supported_software": null,
+   "notice_published": "2023-08-07T06:15:40-07:00",
+   "title_raw": "FortiToken-200BCD"
+  },
+  {
+   "model": "FortiToken-200CD",
+   "category": "FortiToken",
+   "end_of_order": "2021-11-30",
+   "last_service_extension": "2025-11-30",
+   "end_of_support": "2026-11-30",
+   "last_supported_software": null,
+   "notice_published": "2021-09-01T06:15:17-07:00",
+   "title_raw": "FortiToken-200CD"
+  },
+  {
+   "model": "FortiToken-300",
+   "category": "FortiToken",
+   "end_of_order": "2024-04-28",
+   "last_service_extension": "2028-04-28",
+   "end_of_support": "2029-04-28",
+   "last_supported_software": null,
+   "notice_published": "2024-01-29T06:15:27-08:00",
+   "title_raw": "FortiToken-300"
+  },
+  {
+   "model": "FortiToken-400",
+   "category": "FortiToken",
+   "end_of_order": "2024-03-04",
+   "last_service_extension": "2028-03-04",
+   "end_of_support": "2029-03-04",
+   "last_supported_software": null,
+   "notice_published": "2023-12-05T06:15:43-08:00",
+   "title_raw": "FortiToken-400"
+  },
+  {
+   "model": "FortiToken-410",
+   "category": "FortiToken",
+   "end_of_order": "2026-11-01",
+   "last_service_extension": "2030-11-01",
+   "end_of_support": "2031-11-01",
+   "last_supported_software": null,
+   "notice_published": "2026-08-03T00:10:06-07:00",
+   "title_raw": "FortiToken-410"
+  },
+  {
+   "model": "FortiToken-Cloud",
+   "category": "FortiToken",
+   "end_of_order": "2021-08-17",
+   "last_service_extension": "2025-08-17",
+   "end_of_support": "2026-08-17",
+   "last_supported_software": null,
+   "notice_published": "2021-05-19T06:15:27-07:00",
+   "title_raw": "FortiToken-Cloud"
+  },
+  {
+   "model": "FortiToken-Edge",
+   "category": "FortiToken",
+   "end_of_order": "2023-07-02",
+   "last_service_extension": "2027-07-02",
+   "end_of_support": "2028-07-02",
+   "last_supported_software": null,
+   "notice_published": "2023-04-03T06:15:10-07:00",
+   "title_raw": "FortiToken-Edge"
+  },
+  {
+   "model": "FortiTokenMobile-LIC-20",
+   "category": "FortiToken",
+   "end_of_order": "2021-06-22",
+   "last_service_extension": "2025-06-22",
+   "end_of_support": "2026-06-22",
+   "last_supported_software": null,
+   "notice_published": "2021-03-24T06:15:52-07:00",
+   "title_raw": "FortiTokenMobile-LIC-20"
+  }
+ ]
+}

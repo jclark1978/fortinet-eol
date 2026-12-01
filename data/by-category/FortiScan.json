@@ -1,0 +1,66 @@
+{
+ "category": "FortiScan",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiScan-1000B",
+   "category": "FortiScan",
+   "end_of_order": "2010-12-13",
+   "last_service_extension": "2014-12-13",
+   "end_of_support": "2015-12-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiScan-1000B"
+  },
+  {
+   "model": "FortiScan-1000C",
+   "category": "FortiScan",
+   "end_of_order": "2011-07-17",
+   "last_service_extension": "2015-07-17",
+   "end_of_support": "2016-07-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiScan-1000C"
+  },
+  {
+   "model": "FortiScan-3000C",
+   "category": "FortiScan",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiScan-3000C"
+  },
+  {
+   "model": "FortiScan-3000C-G",
+   "category": "FortiScan",
+   "end_of_order": "2014-04-14",
+   "last_service_extension": "2018-04-14",
+   "end_of_support": "2019-04-14",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiScan-3000C-G"
+  },
+  {
+   "model": "FortiScan-3000D",
+   "category": "FortiScan",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiScan-3000D"
+  },
+  {
+   "model": "FortiScan-VM",
+   "category": "FortiScan",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiScan-VM"
+  }
+ ]
+}

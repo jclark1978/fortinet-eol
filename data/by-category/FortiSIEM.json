@@ -1,0 +1,66 @@
+{
+ "category": "FortiSIEM",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiSIEM-2000F",
+   "category": "FortiSIEM",
+   "end_of_order": "2024-06-29",
+   "last_service_extension": "2028-06-29",
+   "end_of_support": "2029-06-29",
+   "last_supported_software": null,
+   "notice_published": "2024-03-31T06:16:01-07:00",
+   "title_raw": "FortiSIEM-2000F"
+  },
+  {
+   "model": "FortiSIEM-2000G",
+   "category": "FortiSIEM",
+   "end_of_order": "2024-05-30",
+   "last_service_extension": "2028-05-30",
+   "end_of_support": "2029-05-30",
+   "last_supported_software": null,
+   "notice_published": "2024-03-01T06:15:11-08:00",
+   "title_raw": "FortiSIEM-2000G"
+  },
+  {
+   "model": "FortiSIEM-3500F",
+   "category": "FortiSIEM",
+   "end_of_order": "2020-11-30",
+   "last_service_extension": "2024-11-30",
+   "end_of_support": "2025-11-30",
+   "last_supported_software": null,
+   "notice_published": "2020-09-01T06:16:15-07:00",
+   "title_raw": "FortiSIEM-3500F"
+  },
+  {
+   "model": "FortiSIEM-3500G",
+   "category": "FortiSIEM",
+   "end_of_order": "2024-06-29",
+   "last_service_extension": "2028-06-29",
+   "end_of_support": "2029-06-29",
+   "last_supported_software": null,
+   "notice_published": "2024-03-31T06:16:02-07:00",
+   "title_raw": "FortiSIEM-3500G"
+  },
+  {
+   "model": "FortiSIEM-500F",
+   "category": "FortiSIEM",
+   "end_of_order": "2024-05-30",
+   "last_service_extension": "2028-05-30",
+   "end_of_support": "2029-05-30",
+   "last_supported_software": null,
+   "notice_published": "2024-03-01T06:15:18-08:00",
+   "title_raw": "FortiSIEM-500F"
+  },
+  {
+   "model": "FortiSIEM-AIO-2000-BASE",
+   "category": "FortiSIEM",
+   "end_of_order": "2026-12-27",
+   "last_service_extension": "2030-12-27",
+   "end_of_support": "2031-12-27",
+   "last_supported_software": null,
+   "notice_published": "2026-09-28T00:10:50-07:00",
+   "title_raw": "FortiSIEM-AIO-2000-BASE"
+  }
+ ]
+}

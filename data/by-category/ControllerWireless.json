@@ -1,0 +1,336 @@
+{
+ "category": "ControllerWireless",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "ANT-A08O-NM-2",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-02-01T06:15:25-08:00",
+   "title_raw": "ANT-A08O-NM-2"
+  },
+  {
+   "model": "ANT-BG08O-NM",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-02-01T06:15:26-08:00",
+   "title_raw": "ANT-BG08O-NM"
+  },
+  {
+   "model": "ANT-I2ABGN-0304-O",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-02-01T06:15:26-08:00",
+   "title_raw": "ANT-I2ABGN-0304-O"
+  },
+  {
+   "model": "ANT-O6ABGN-0606-O",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2025-07-15",
+   "end_of_support": "2026-07-15",
+   "last_supported_software": null,
+   "notice_published": "2021-04-16T06:15:09-07:00",
+   "title_raw": "ANT-O6ABGN-0606-O"
+  },
+  {
+   "model": "ANT-O6ABGN-0607-PT",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2025-10-31",
+   "end_of_support": "2026-10-31",
+   "last_supported_software": null,
+   "notice_published": "2021-08-02T06:15:11-07:00",
+   "title_raw": "ANT-O6ABGN-0607-PT"
+  },
+  {
+   "model": "AP-PWR02-XX",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-03-01",
+   "last_service_extension": "2029-03-01",
+   "end_of_support": "2030-03-01",
+   "last_supported_software": null,
+   "notice_published": "2024-12-01T06:15:21-08:00",
+   "title_raw": "AP-PWR02-XX"
+  },
+  {
+   "model": "AP122",
+   "category": "ControllerWireless",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:47-07:00",
+   "title_raw": "AP122"
+  },
+  {
+   "model": "AP822i(integrated antenna), AP822e (external)",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-03-04",
+   "last_service_extension": "2025-03-04",
+   "end_of_support": "2026-03-04",
+   "last_supported_software": null,
+   "notice_published": "2020-12-04T06:15:04-08:00",
+   "title_raw": "AP822i(integrated antenna), AP822e (external)"
+  },
+  {
+   "model": "AP832",
+   "category": "ControllerWireless",
+   "end_of_order": "2018-10-14",
+   "last_service_extension": "2022-10-14",
+   "end_of_support": "2023-10-14",
+   "last_supported_software": null,
+   "notice_published": "2020-01-10T10:53:30-08:00",
+   "title_raw": "AP832"
+  },
+  {
+   "model": "FAP-U221EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-09-02",
+   "last_service_extension": "2025-09-02",
+   "end_of_support": "2026-09-02",
+   "last_supported_software": null,
+   "notice_published": "2021-06-04T06:15:54-07:00",
+   "title_raw": "FAP-U221EV"
+  },
+  {
+   "model": "FAP-U223EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-09-02",
+   "last_service_extension": "2025-09-02",
+   "end_of_support": "2026-09-02",
+   "last_supported_software": null,
+   "notice_published": "2021-06-04T06:15:55-07:00",
+   "title_raw": "FAP-U223EV"
+  },
+  {
+   "model": "FAP-U24JEV",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-11-29",
+   "last_service_extension": "2026-11-29",
+   "end_of_support": "2027-11-29",
+   "last_supported_software": null,
+   "notice_published": "2022-08-31T06:15:46-07:00",
+   "title_raw": "FAP-U24JEV"
+  },
+  {
+   "model": "FAP-U421EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-02-01T06:15:28-08:00",
+   "title_raw": "FAP-U421EV"
+  },
+  {
+   "model": "FAP-U422EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2024-02-25",
+   "last_service_extension": "2028-02-25",
+   "end_of_support": "2029-02-25",
+   "last_supported_software": null,
+   "notice_published": "2023-11-27T06:16:01-08:00",
+   "title_raw": "FAP-U422EV"
+  },
+  {
+   "model": "FAP-U423EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-07-31",
+   "last_service_extension": "2026-07-31",
+   "end_of_support": "2027-07-31",
+   "last_supported_software": null,
+   "notice_published": "2022-05-02T06:15:12-07:00",
+   "title_raw": "FAP-U423EV"
+  },
+  {
+   "model": "FAP-U431F",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-10-24T16:33:43-07:00",
+   "title_raw": "FAP-U431F"
+  },
+  {
+   "model": "FortiAP-U231F",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-10-24T13:54:00-07:00",
+   "title_raw": "FortiAP-U231F"
+  },
+  {
+   "model": "FortiAP-U231G",
+   "category": "ControllerWireless",
+   "end_of_order": "2023-06-19",
+   "last_service_extension": "2027-06-19",
+   "end_of_support": "2028-06-19",
+   "last_supported_software": null,
+   "notice_published": "2023-04-05T09:16:42-07:00",
+   "title_raw": "FortiAP-U231G"
+  },
+  {
+   "model": "FortiAP-U234F",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-10-24T13:54:16-07:00",
+   "title_raw": "FortiAP-U234F"
+  },
+  {
+   "model": "FortiAP-U321EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-11-22",
+   "last_service_extension": "2026-11-22",
+   "end_of_support": "2027-11-22",
+   "last_supported_software": null,
+   "notice_published": "2022-08-24T06:15:46-07:00",
+   "title_raw": "FortiAP-U321EV"
+  },
+  {
+   "model": "FortiAP-U323EV",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-02-01T06:15:27-08:00",
+   "title_raw": "FortiAP-U323EV"
+  },
+  {
+   "model": "FortiAP-U431F-USG",
+   "category": "ControllerWireless",
+   "end_of_order": "2024-01-14",
+   "last_service_extension": "2028-01-14",
+   "end_of_support": "2029-01-14",
+   "last_supported_software": null,
+   "notice_published": "2023-10-16T06:15:18-07:00",
+   "title_raw": "FortiAP-U431F-USG"
+  },
+  {
+   "model": "FortiAP-U432F",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-10-24T16:33:53-07:00",
+   "title_raw": "FortiAP-U432F"
+  },
+  {
+   "model": "FortiAP-U432F-TAA",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-10-24T16:34:09-07:00",
+   "title_raw": "FortiAP-U432F-TAA"
+  },
+  {
+   "model": "FortiAP-U433F",
+   "category": "ControllerWireless",
+   "end_of_order": "2025-10-23",
+   "last_service_extension": "2029-10-23",
+   "end_of_support": "2030-10-23",
+   "last_supported_software": null,
+   "notice_published": "2025-10-24T16:34:21-07:00",
+   "title_raw": "FortiAP-U433F"
+  },
+  {
+   "model": "FortiWLC-1000D",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-05-18",
+   "last_service_extension": "2025-05-18",
+   "end_of_support": "2026-05-18",
+   "last_supported_software": null,
+   "notice_published": "2021-02-18T09:14:22-08:00",
+   "title_raw": "FortiWLC-1000D"
+  },
+  {
+   "model": "FortiWLC-200D",
+   "category": "ControllerWireless",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:49-07:00",
+   "title_raw": "FortiWLC-200D"
+  },
+  {
+   "model": "FortiWLC-3000D",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-05-18",
+   "last_service_extension": "2025-05-18",
+   "end_of_support": "2026-05-18",
+   "last_supported_software": null,
+   "notice_published": "2021-02-18T09:14:26-08:00",
+   "title_raw": "FortiWLC-3000D"
+  },
+  {
+   "model": "FortiWLC-500D",
+   "category": "ControllerWireless",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:50-07:00",
+   "title_raw": "FortiWLC-500D"
+  },
+  {
+   "model": "FortiWLC-50D",
+   "category": "ControllerWireless",
+   "end_of_order": "2020-11-01",
+   "last_service_extension": "2024-11-01",
+   "end_of_support": "2025-11-01",
+   "last_supported_software": null,
+   "notice_published": "2020-08-03T06:17:48-07:00",
+   "title_raw": "FortiWLC-50D"
+  },
+  {
+   "model": "FortiWLC-VM",
+   "category": "ControllerWireless",
+   "end_of_order": "2022-05-02",
+   "last_service_extension": "2026-05-02",
+   "end_of_support": "2027-05-02",
+   "last_supported_software": null,
+   "notice_published": "2022-02-01T06:15:24-08:00",
+   "title_raw": "FortiWLC-VM"
+  },
+  {
+   "model": "MC155-PS",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-06-03",
+   "last_service_extension": "2025-06-03",
+   "end_of_support": "2026-06-03",
+   "last_supported_software": null,
+   "notice_published": "2021-03-10T18:17:34-08:00",
+   "title_raw": "MC155-PS"
+  },
+  {
+   "model": "MC4200-PS",
+   "category": "ControllerWireless",
+   "end_of_order": "2021-06-03",
+   "last_service_extension": "2025-06-03",
+   "end_of_support": "2026-06-03",
+   "last_supported_software": null,
+   "notice_published": "2021-03-10T18:17:41-08:00",
+   "title_raw": "MC4200-PS"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "category": "FortiNDR",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiAI-3500F",
+   "category": "FortiNDR",
+   "end_of_order": "2023-05-23",
+   "last_service_extension": "2027-05-23",
+   "end_of_support": "2028-05-23",
+   "last_supported_software": null,
+   "notice_published": "2023-02-22T06:15:43-08:00",
+   "title_raw": "FortiAI-3500F"
+  },
+  {
+   "model": "FortiNDR-3500F-Gen3",
+   "category": "FortiNDR",
+   "end_of_order": "2025-01-30",
+   "last_service_extension": "2029-01-30",
+   "end_of_support": "2030-01-30",
+   "last_supported_software": null,
+   "notice_published": "2024-11-01T06:15:57-07:00",
+   "title_raw": "FortiNDR-3500F-Gen3"
+  }
+ ]
+}

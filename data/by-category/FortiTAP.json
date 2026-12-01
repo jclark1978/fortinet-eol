@@ -1,0 +1,156 @@
+{
+ "category": "FortiTAP",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiTAP-100YM",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-100YM"
+  },
+  {
+   "model": "FortiTAP-105M",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-105M"
+  },
+  {
+   "model": "FortiTAP-105S",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-105S"
+  },
+  {
+   "model": "FortiTAP-107M",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-107M"
+  },
+  {
+   "model": "FortiTAP-107S",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-107S"
+  },
+  {
+   "model": "FortiTAP-124A",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-124A"
+  },
+  {
+   "model": "FortiTAP-15M",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-15M"
+  },
+  {
+   "model": "FortiTAP-15S",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-15S"
+  },
+  {
+   "model": "FortiTAP-17M",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-17M"
+  },
+  {
+   "model": "FortiTAP-17S",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-17S"
+  },
+  {
+   "model": "FortiTAP-40YM",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-40YM"
+  },
+  {
+   "model": "FortiTAP-45M",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-45M"
+  },
+  {
+   "model": "FortiTAP-45S",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-45S"
+  },
+  {
+   "model": "FortiTAP-47M",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-47M"
+  },
+  {
+   "model": "FortiTAP-47S",
+   "category": "FortiTAP",
+   "end_of_order": "2016-07-01",
+   "last_service_extension": "2020-07-01",
+   "end_of_support": "2021-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiTAP-47S"
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "category": "FortiWeb",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiWeb Cloud",
+   "category": "FortiWeb",
+   "end_of_order": "2019-06-27",
+   "last_service_extension": "2019-06-27",
+   "end_of_support": "2020-06-27",
+   "last_supported_software": null,
+   "notice_published": "2019-04-03T14:58:02-07:00",
+   "title_raw": "FortiWeb Cloud"
+  },
+  {
+   "model": "FortiWeb-1000B",
+   "category": "FortiWeb",
+   "end_of_order": "2010-12-13",
+   "last_service_extension": "2014-12-13",
+   "end_of_support": "2015-12-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-1000B"
+  },
+  {
+   "model": "FortiWeb-1000C",
+   "category": "FortiWeb",
+   "end_of_order": "2013-11-20",
+   "last_service_extension": "2017-11-20",
+   "end_of_support": "2018-11-20",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-1000C"
+  },
+  {
+   "model": "FortiWeb-1000D",
+   "category": "FortiWeb",
+   "end_of_order": "2020-04-15",
+   "last_service_extension": "2024-04-15",
+   "end_of_support": "2025-04-15",
+   "last_supported_software": null,
+   "notice_published": "2020-01-16T06:17:24-08:00",
+   "title_raw": "FortiWeb-1000D"
+  },
+  {
+   "model": "FortiWeb-1000D-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2023-07-15",
+   "last_service_extension": "2027-07-15",
+   "end_of_support": "2028-07-15",
+   "last_supported_software": null,
+   "notice_published": "2023-04-16T06:15:24-07:00",
+   "title_raw": "FortiWeb-1000D-USG"
+  },
+  {
+   "model": "FortiWeb-1000E",
+   "category": "FortiWeb",
+   "end_of_order": "2023-07-06",
+   "last_service_extension": "2027-07-06",
+   "end_of_support": "2028-07-06",
+   "last_supported_software": null,
+   "notice_published": "2023-04-07T06:15:51-07:00",
+   "title_raw": "FortiWeb-1000E"
+  },
+  {
+   "model": "FortiWeb-100D",
+   "category": "FortiWeb",
+   "end_of_order": "2021-01-14",
+   "last_service_extension": "2025-01-14",
+   "end_of_support": "2026-01-14",
+   "last_supported_software": null,
+   "notice_published": "2020-10-16T06:15:15-07:00",
+   "title_raw": "FortiWeb-100D"
+  },
+  {
+   "model": "FortiWeb-100E",
+   "category": "FortiWeb",
+   "end_of_order": "2024-05-30",
+   "last_service_extension": "2028-05-30",
+   "end_of_support": "2029-05-30",
+   "last_supported_software": null,
+   "notice_published": "2024-03-01T06:15:12-08:00",
+   "title_raw": "FortiWeb-100E"
+  },
+  {
+   "model": "FortiWeb-2000E",
+   "category": "FortiWeb",
+   "end_of_order": "2022-01-13",
+   "last_service_extension": "2026-01-13",
+   "end_of_support": "2027-01-13",
+   "last_supported_software": null,
+   "notice_published": "2021-10-15T06:15:56-07:00",
+   "title_raw": "FortiWeb-2000E"
+  },
+  {
+   "model": "FortiWeb-2000E-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": null,
+   "notice_published": "2022-03-01T06:15:45-08:00",
+   "title_raw": "FortiWeb-2000E-USG"
+  },
+  {
+   "model": "FortiWeb-3000C",
+   "category": "FortiWeb",
+   "end_of_order": "2015-10-16",
+   "last_service_extension": "2019-10-16",
+   "end_of_support": "2020-10-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-3000C"
+  },
+  {
+   "model": "FortiWeb-3000C-FSX",
+   "category": "FortiWeb",
+   "end_of_order": "2015-10-16",
+   "last_service_extension": "2019-10-16",
+   "end_of_support": "2020-10-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-3000C-FSX"
+  },
+  {
+   "model": "FortiWeb-3000D",
+   "category": "FortiWeb",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:19:45-08:00",
+   "title_raw": "FortiWeb-3000D"
+  },
+  {
+   "model": "FortiWeb-3000D-FSX",
+   "category": "FortiWeb",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:19:53-08:00",
+   "title_raw": "FortiWeb-3000D-FSX"
+  },
+  {
+   "model": "FortiWeb-3000D-FSX-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:32-07:00",
+   "title_raw": "FortiWeb-3000D-FSX-USG"
+  },
+  {
+   "model": "FortiWeb-3000E",
+   "category": "FortiWeb",
+   "end_of_order": "2022-01-13",
+   "last_service_extension": "2026-01-13",
+   "end_of_support": "2027-01-13",
+   "last_supported_software": null,
+   "notice_published": "2021-10-15T06:15:57-07:00",
+   "title_raw": "FortiWeb-3000E"
+  },
+  {
+   "model": "FortiWeb-3000E-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": null,
+   "notice_published": "2022-03-01T06:15:46-08:00",
+   "title_raw": "FortiWeb-3000E-USG"
+  },
+  {
+   "model": "FortiWeb-3010E",
+   "category": "FortiWeb",
+   "end_of_order": "2021-06-29",
+   "last_service_extension": "2025-06-29",
+   "end_of_support": "2026-06-29",
+   "last_supported_software": null,
+   "notice_published": "2021-03-31T06:15:48-07:00",
+   "title_raw": "FortiWeb-3010E"
+  },
+  {
+   "model": "FortiWeb-4000C",
+   "category": "FortiWeb",
+   "end_of_order": "2013-07-25",
+   "last_service_extension": "2017-07-25",
+   "end_of_support": "2018-07-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-4000C"
+  },
+  {
+   "model": "FortiWeb-4000D",
+   "category": "FortiWeb",
+   "end_of_order": "2017-01-31",
+   "last_service_extension": "2021-01-31",
+   "end_of_support": "2022-01-31",
+   "last_supported_software": null,
+   "notice_published": "2020-08-07T11:48:48-07:00",
+   "title_raw": "FortiWeb-4000D"
+  },
+  {
+   "model": "FortiWeb-4000D-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:07-07:00",
+   "title_raw": "FortiWeb-4000D-USG"
+  },
+  {
+   "model": "FortiWeb-4000E",
+   "category": "FortiWeb",
+   "end_of_order": "2022-01-13",
+   "last_service_extension": "2026-01-13",
+   "end_of_support": "2027-01-13",
+   "last_supported_software": null,
+   "notice_published": "2021-10-15T06:15:57-07:00",
+   "title_raw": "FortiWeb-4000E"
+  },
+  {
+   "model": "FortiWeb-4000E-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": null,
+   "notice_published": "2022-03-01T06:15:46-08:00",
+   "title_raw": "FortiWeb-4000E-USG"
+  },
+  {
+   "model": "FortiWeb-400B",
+   "category": "FortiWeb",
+   "end_of_order": "2012-06-13",
+   "last_service_extension": "2016-06-13",
+   "end_of_support": "2017-06-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-400B"
+  },
+  {
+   "model": "FortiWeb-400C",
+   "category": "FortiWeb",
+   "end_of_order": "2016-07-16",
+   "last_service_extension": "2020-07-16",
+   "end_of_support": "2021-07-16",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiWeb-400C"
+  },
+  {
+   "model": "FortiWeb-400C-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:31-07:00",
+   "title_raw": "FortiWeb-400C-USG"
+  },
+  {
+   "model": "FortiWeb-400D",
+   "category": "FortiWeb",
+   "end_of_order": "2021-01-14",
+   "last_service_extension": "2025-01-14",
+   "end_of_support": "2026-01-14",
+   "last_supported_software": null,
+   "notice_published": "2020-10-16T06:15:16-07:00",
+   "title_raw": "FortiWeb-400D"
+  },
+  {
+   "model": "FortiWeb-400D-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2021-04-01",
+   "last_service_extension": "2025-04-01",
+   "end_of_support": "2026-04-01",
+   "last_supported_software": null,
+   "notice_published": "2021-01-01T06:15:03-08:00",
+   "title_raw": "FortiWeb-400D-USG"
+  },
+  {
+   "model": "FortiWeb-400E",
+   "category": "FortiWeb",
+   "end_of_order": "2024-09-28",
+   "last_service_extension": "2028-09-28",
+   "end_of_support": "2029-09-28",
+   "last_supported_software": null,
+   "notice_published": "2024-06-30T06:15:35-07:00",
+   "title_raw": "FortiWeb-400E"
+  },
+  {
+   "model": "FortiWeb-400E-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2025-01-13",
+   "last_service_extension": "2029-01-13",
+   "end_of_support": "2030-01-13",
+   "last_supported_software": null,
+   "notice_published": "2024-10-15T06:15:26-07:00",
+   "title_raw": "FortiWeb-400E-USG"
+  },
+  {
+   "model": "FortiWeb-600D",
+   "category": "FortiWeb",
+   "end_of_order": "2021-01-19",
+   "last_service_extension": "2025-01-19",
+   "end_of_support": "2026-01-19",
+   "last_supported_software": null,
+   "notice_published": "2020-10-21T06:15:29-07:00",
+   "title_raw": "FortiWeb-600D"
+  },
+  {
+   "model": "FortiWeb-600D-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": null,
+   "notice_published": "2022-03-01T06:15:44-08:00",
+   "title_raw": "FortiWeb-600D-USG"
+  },
+  {
+   "model": "FortiWeb-600E",
+   "category": "FortiWeb",
+   "end_of_order": "2024-12-29",
+   "last_service_extension": "2028-12-29",
+   "end_of_support": "2029-12-29",
+   "last_supported_software": null,
+   "notice_published": "2024-09-30T06:15:53-07:00",
+   "title_raw": "FortiWeb-600E"
+  },
+  {
+   "model": "FortiWeb-Manager-AWS",
+   "category": "FortiWeb",
+   "end_of_order": "2024-10-15",
+   "last_service_extension": "2028-10-15",
+   "end_of_support": "2029-10-15",
+   "last_supported_software": null,
+   "notice_published": "2024-07-17T06:15:13-07:00",
+   "title_raw": "FortiWeb-Manager-AWS"
+  },
+  {
+   "model": "FortiWeb-VM (Hypervisor-specific SKUs)",
+   "category": "FortiWeb",
+   "end_of_order": "2018-09-27",
+   "last_service_extension": "2022-09-27",
+   "end_of_support": "2023-09-27",
+   "last_supported_software": null,
+   "notice_published": "2018-06-29T06:15:04-07:00",
+   "title_raw": "FortiWeb-VM (Hypervisor-specific SKUs)"
+  },
+  {
+   "model": "FortiWeb-VM-USG",
+   "category": "FortiWeb",
+   "end_of_order": "2020-03-15",
+   "last_service_extension": "2024-03-15",
+   "end_of_support": "2025-03-15",
+   "last_supported_software": null,
+   "notice_published": "2019-12-16T06:16:00-08:00",
+   "title_raw": "FortiWeb-VM-USG"
+  }
+ ]
+}

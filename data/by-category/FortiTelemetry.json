@@ -1,0 +1,26 @@
+{
+ "category": "FortiTelemetry",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "AX-A1630-08T2X",
+   "category": "FortiTelemetry",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2031-01-14",
+   "end_of_support": "2032-01-14",
+   "last_supported_software": null,
+   "notice_published": "2026-10-16T00:10:18-07:00",
+   "title_raw": "AX-A1630-08T2X"
+  },
+  {
+   "model": "AX-A1630-08TL",
+   "category": "FortiTelemetry",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2031-01-14",
+   "end_of_support": "2032-01-14",
+   "last_supported_software": null,
+   "notice_published": "2026-10-16T00:10:19-07:00",
+   "title_raw": "AX-A1630-08TL"
+  }
+ ]
+}

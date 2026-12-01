@@ -1,0 +1,186 @@
+{
+ "category": "FortiSandbox",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiSandbox-1000D",
+   "category": "FortiSandbox",
+   "end_of_order": "2019-04-02",
+   "last_service_extension": "2023-04-02",
+   "end_of_support": "2024-04-02",
+   "last_supported_software": null,
+   "notice_published": "2019-01-02T06:15:45-08:00",
+   "title_raw": "FortiSandbox-1000D"
+  },
+  {
+   "model": "FortiSandbox-1000D-USG",
+   "category": "FortiSandbox",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:06-07:00",
+   "title_raw": "FortiSandbox-1000D-USG"
+  },
+  {
+   "model": "FortiSandbox-1000F",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-04-07",
+   "last_service_extension": "2028-04-07",
+   "end_of_support": "2029-04-07",
+   "last_supported_software": null,
+   "notice_published": "2024-01-08T06:15:36-08:00",
+   "title_raw": "FortiSandbox-1000F"
+  },
+  {
+   "model": "FortiSandbox-1000F-DC",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-05-05",
+   "last_service_extension": "2028-05-05",
+   "end_of_support": "2029-05-05",
+   "last_supported_software": null,
+   "notice_published": "2024-02-05T06:15:29-08:00",
+   "title_raw": "FortiSandbox-1000F-DC"
+  },
+  {
+   "model": "FortiSandbox-2000E",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-04-07",
+   "last_service_extension": "2028-04-07",
+   "end_of_support": "2029-04-07",
+   "last_supported_software": null,
+   "notice_published": "2024-01-08T06:15:37-08:00",
+   "title_raw": "FortiSandbox-2000E"
+  },
+  {
+   "model": "FortiSandbox-3000D",
+   "category": "FortiSandbox",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:16:21-08:00",
+   "title_raw": "FortiSandbox-3000D"
+  },
+  {
+   "model": "FortiSandbox-3000D-USG",
+   "category": "FortiSandbox",
+   "end_of_order": "2017-09-26",
+   "last_service_extension": "2021-09-26",
+   "end_of_support": "2022-09-26",
+   "last_supported_software": null,
+   "notice_published": "2017-06-28T06:15:32-07:00",
+   "title_raw": "FortiSandbox-3000D-USG"
+  },
+  {
+   "model": "FortiSandbox-3000E",
+   "category": "FortiSandbox",
+   "end_of_order": "2022-01-30",
+   "last_service_extension": "2026-01-30",
+   "end_of_support": "2027-01-30",
+   "last_supported_software": null,
+   "notice_published": "2021-11-03T11:48:45-07:00",
+   "title_raw": "FortiSandbox-3000E"
+  },
+  {
+   "model": "FortiSandbox-3000E-USG",
+   "category": "FortiSandbox",
+   "end_of_order": "2017-09-26",
+   "last_service_extension": "2021-09-26",
+   "end_of_support": "2022-09-26",
+   "last_supported_software": null,
+   "notice_published": "2017-06-28T06:15:33-07:00",
+   "title_raw": "FortiSandbox-3000E-USG"
+  },
+  {
+   "model": "FortiSandbox-3000F",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-10-05",
+   "last_service_extension": "2029-10-05",
+   "end_of_support": "2030-10-05",
+   "last_supported_software": null,
+   "notice_published": "2025-07-21T13:14:29-07:00",
+   "title_raw": "FortiSandbox-3000F"
+  },
+  {
+   "model": "FortiSandbox-3000F-USG",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-10-26",
+   "last_service_extension": "2029-10-26",
+   "end_of_support": "2030-10-26",
+   "last_supported_software": null,
+   "notice_published": "2025-07-28T00:10:31-07:00",
+   "title_raw": "FortiSandbox-3000F-USG"
+  },
+  {
+   "model": "FortiSandbox-3500D",
+   "category": "FortiSandbox",
+   "end_of_order": "2019-05-09",
+   "last_service_extension": "2023-05-09",
+   "end_of_support": "2024-05-09",
+   "last_supported_software": null,
+   "notice_published": "2019-02-08T06:14:58-08:00",
+   "title_raw": "FortiSandbox-3500D"
+  },
+  {
+   "model": "FortiSandbox-500F",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-04-07",
+   "last_service_extension": "2028-04-07",
+   "end_of_support": "2029-04-07",
+   "last_supported_software": null,
+   "notice_published": "2024-01-08T06:15:35-08:00",
+   "title_raw": "FortiSandbox-500F"
+  },
+  {
+   "model": "FortiSandbox-500F-TAA-FGDUS",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-05-30",
+   "last_service_extension": "2029-05-30",
+   "end_of_support": "2030-05-30",
+   "last_supported_software": null,
+   "notice_published": "2025-03-20T09:56:45-07:00",
+   "title_raw": "FortiSandbox-500F-TAA-FGDUS"
+  },
+  {
+   "model": "FortiSandbox-VM",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-10-05",
+   "last_service_extension": "2029-10-05",
+   "end_of_support": "2030-10-05",
+   "last_supported_software": null,
+   "notice_published": "2025-07-18T13:47:58-07:00",
+   "title_raw": "FortiSandbox-VM"
+  },
+  {
+   "model": "FortiSandbox-VM-USG",
+   "category": "FortiSandbox",
+   "end_of_order": "2017-09-26",
+   "last_service_extension": "2021-09-26",
+   "end_of_support": "2022-09-26",
+   "last_supported_software": null,
+   "notice_published": "2017-06-28T06:15:30-07:00",
+   "title_raw": "FortiSandbox-VM-USG"
+  },
+  {
+   "model": "FortiSandbox-VM64",
+   "category": "FortiSandbox",
+   "end_of_order": "2017-10-01",
+   "last_service_extension": "2021-10-01",
+   "end_of_support": "2022-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-07-03T06:15:28-07:00",
+   "title_raw": "FortiSandbox-VM64"
+  },
+  {
+   "model": "SandboxModule-3500D",
+   "category": "FortiSandbox",
+   "end_of_order": "2019-05-01",
+   "last_service_extension": "2023-05-01",
+   "end_of_support": "2024-05-01",
+   "last_supported_software": null,
+   "notice_published": "2019-01-31T06:15:01-08:00",
+   "title_raw": "SandboxModule-3500D"
+  }
+ ]
+}

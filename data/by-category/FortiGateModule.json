@@ -1,0 +1,256 @@
+{
+ "category": "FortiGateModule",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "ADM-FB8 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:05-07:00",
+   "title_raw": "ADM-FB8 Module"
+  },
+  {
+   "model": "ADM-FB8-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:27-07:00",
+   "title_raw": "ADM-FB8-G"
+  },
+  {
+   "model": "ADM-FE8 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:22:02-08:00",
+   "title_raw": "ADM-FE8 Module"
+  },
+  {
+   "model": "ADM-FE8-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:26-07:00",
+   "title_raw": "ADM-FE8-G"
+  },
+  {
+   "model": "ADM-XB2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:20:56-08:00",
+   "title_raw": "ADM-XB2 Module"
+  },
+  {
+   "model": "ADM-XB2-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:13-07:00",
+   "title_raw": "ADM-XB2-G"
+  },
+  {
+   "model": "ADM-XD4 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:07-07:00",
+   "title_raw": "ADM-XD4 Module"
+  },
+  {
+   "model": "ADM-XD4-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:29-07:00",
+   "title_raw": "ADM-XD4-G"
+  },
+  {
+   "model": "ADM-XE2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:21:45-08:00",
+   "title_raw": "ADM-XE2 Module"
+  },
+  {
+   "model": "ASM-CE4 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:22:07-08:00",
+   "title_raw": "ASM-CE4 Module"
+  },
+  {
+   "model": "ASM-CX4 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:20:49-08:00",
+   "title_raw": "ASM-CX4 Module"
+  },
+  {
+   "model": "ASM-CX4-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:14-07:00",
+   "title_raw": "ASM-CX4-G"
+  },
+  {
+   "model": "ASM-FX2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:21:55-08:00",
+   "title_raw": "ASM-FX2 Module"
+  },
+  {
+   "model": "ASM-FX2-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:15-07:00",
+   "title_raw": "ASM-FX2-G"
+  },
+  {
+   "model": "FMC-C20 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:21:30-08:00",
+   "title_raw": "FMC-C20 Module"
+  },
+  {
+   "model": "FMC-C20-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:17-07:00",
+   "title_raw": "FMC-C20-G"
+  },
+  {
+   "model": "FMC-F20 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2019-08-08",
+   "last_service_extension": "2023-08-08",
+   "end_of_support": "2024-08-08",
+   "last_supported_software": null,
+   "notice_published": "2019-05-10T06:16:18-07:00",
+   "title_raw": "FMC-F20 Module"
+  },
+  {
+   "model": "FMC-F20-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:23-07:00",
+   "title_raw": "FMC-F20-G"
+  },
+  {
+   "model": "FMC-XD2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:21:37-08:00",
+   "title_raw": "FMC-XD2 Module"
+  },
+  {
+   "model": "FMC-XG2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2019-08-08",
+   "last_service_extension": "2023-08-08",
+   "end_of_support": "2024-08-08",
+   "last_supported_software": null,
+   "notice_published": "2019-05-10T06:16:17-07:00",
+   "title_raw": "FMC-XG2 Module"
+  },
+  {
+   "model": "FMC-XG2-G",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:25-07:00",
+   "title_raw": "FMC-XG2-G"
+  },
+  {
+   "model": "FMC-XH0 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2019-08-08",
+   "last_service_extension": "2023-08-08",
+   "end_of_support": "2024-08-08",
+   "last_supported_software": null,
+   "notice_published": "2019-05-10T06:16:19-07:00",
+   "title_raw": "FMC-XH0 Module"
+  },
+  {
+   "model": "FSM-064 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2019-08-08",
+   "last_service_extension": "2023-08-08",
+   "end_of_support": "2024-08-08",
+   "last_supported_software": null,
+   "notice_published": "2019-05-14T13:55:00-07:00",
+   "title_raw": "FSM-064 Module"
+  },
+  {
+   "model": "RTM-XB2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:21:04-08:00",
+   "title_raw": "RTM-XB2 Module"
+  },
+  {
+   "model": "RTM-XD2 Module",
+   "category": "FortiGateModule",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:21:22-08:00",
+   "title_raw": "RTM-XD2 Module"
+  }
+ ]
+}

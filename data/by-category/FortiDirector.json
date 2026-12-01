@@ -1,0 +1,36 @@
+{
+ "category": "FortiDirector",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiDDoS Cloud Monitoring",
+   "category": "FortiDirector",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2017-04-15",
+   "end_of_support": "2017-08-15",
+   "last_supported_software": null,
+   "notice_published": "2017-03-17T06:15:04-07:00",
+   "title_raw": "FortiDDoS Cloud Monitoring"
+  },
+  {
+   "model": "FortiDirector",
+   "category": "FortiDirector",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2017-04-15",
+   "end_of_support": "2017-08-15",
+   "last_supported_software": null,
+   "notice_published": "2017-03-07T06:15:03-08:00",
+   "title_raw": "FortiDirector"
+  },
+  {
+   "model": "FortiDirector Monitoring Service",
+   "category": "FortiDirector",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2017-04-15",
+   "end_of_support": "2017-08-15",
+   "last_supported_software": null,
+   "notice_published": "2017-03-07T06:15:06-08:00",
+   "title_raw": "FortiDirector Monitoring Service"
+  }
+ ]
+}

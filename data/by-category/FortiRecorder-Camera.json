@@ -1,0 +1,326 @@
+{
+ "category": "FortiRecorder/Camera",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FCM-SD2-CPM",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2023-01-12",
+   "last_service_extension": "2027-01-12",
+   "end_of_support": "2028-01-12",
+   "last_supported_software": null,
+   "notice_published": "2022-10-14T06:15:42-07:00",
+   "title_raw": "FCM-SD2-CPM"
+  },
+  {
+   "model": "FCM-SD2-PDT",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2023-01-12",
+   "last_service_extension": "2027-01-12",
+   "end_of_support": "2028-01-12",
+   "last_supported_software": null,
+   "notice_published": "2022-10-14T06:15:43-07:00",
+   "title_raw": "FCM-SD2-PDT"
+  },
+  {
+   "model": "FCM-SD2-ST25",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2023-01-12",
+   "last_service_extension": "2027-01-12",
+   "end_of_support": "2028-01-12",
+   "last_supported_software": null,
+   "notice_published": "2022-10-14T06:15:44-07:00",
+   "title_raw": "FCM-SD2-ST25"
+  },
+  {
+   "model": "FCM-SD2-TDM",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2023-01-12",
+   "last_service_extension": "2027-01-12",
+   "end_of_support": "2028-01-12",
+   "last_supported_software": null,
+   "notice_published": "2022-10-14T06:15:45-07:00",
+   "title_raw": "FCM-SD2-TDM"
+  },
+  {
+   "model": "FortiCam-CB20",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-12-08",
+   "last_service_extension": "2023-12-08",
+   "end_of_support": "2024-12-08",
+   "last_supported_software": null,
+   "notice_published": "2019-09-09T06:19:14-07:00",
+   "title_raw": "FortiCam-CB20"
+  },
+  {
+   "model": "FortiCam-CD5-Mount-PCP",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2023-01-12",
+   "last_service_extension": "2027-01-12",
+   "end_of_support": "2028-01-12",
+   "last_supported_software": null,
+   "notice_published": "2022-10-14T06:15:47-07:00",
+   "title_raw": "FortiCam-CD5-Mount-PCP"
+  },
+  {
+   "model": "FortiCam-FD20",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-02-28",
+   "last_service_extension": "2023-02-28",
+   "end_of_support": "2024-02-28",
+   "last_supported_software": null,
+   "notice_published": "2018-11-30T06:15:27-08:00",
+   "title_raw": "FortiCam-FD20"
+  },
+  {
+   "model": "FortiCam-FD20B",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-12-08",
+   "last_service_extension": "2023-12-08",
+   "end_of_support": "2024-12-08",
+   "last_supported_software": null,
+   "notice_published": "2019-09-09T06:19:15-07:00",
+   "title_raw": "FortiCam-FD20B"
+  },
+  {
+   "model": "FortiCam-FD40",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-12-07",
+   "last_service_extension": "2024-12-07",
+   "end_of_support": "2025-12-07",
+   "last_supported_software": null,
+   "notice_published": "2020-09-08T06:17:02-07:00",
+   "title_raw": "FortiCam-FD40"
+  },
+  {
+   "model": "FortiCam-FD40-Mount-ICM",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-12-16",
+   "last_service_extension": "2024-12-16",
+   "end_of_support": "2025-12-16",
+   "last_supported_software": null,
+   "notice_published": "2020-09-17T06:18:03-07:00",
+   "title_raw": "FortiCam-FD40-Mount-ICM"
+  },
+  {
+   "model": "FortiCam-FD40-Mount-PCP",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-12-16",
+   "last_service_extension": "2024-12-16",
+   "end_of_support": "2025-12-16",
+   "last_supported_software": null,
+   "notice_published": "2020-09-17T06:18:04-07:00",
+   "title_raw": "FortiCam-FD40-Mount-PCP"
+  },
+  {
+   "model": "FortiCam-FD40-Mount-WMB",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-12-16",
+   "last_service_extension": "2024-12-16",
+   "end_of_support": "2025-12-16",
+   "last_supported_software": null,
+   "notice_published": "2020-09-17T06:18:04-07:00",
+   "title_raw": "FortiCam-FD40-Mount-WMB"
+  },
+  {
+   "model": "FortiCam-FE120",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-12-08",
+   "last_service_extension": "2023-12-08",
+   "end_of_support": "2024-12-08",
+   "last_supported_software": null,
+   "notice_published": "2019-09-09T06:19:16-07:00",
+   "title_raw": "FortiCam-FE120"
+  },
+  {
+   "model": "FortiCam-FE120-Mount-JBX",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-03-15",
+   "last_service_extension": "2024-03-15",
+   "end_of_support": "2025-03-15",
+   "last_supported_software": null,
+   "notice_published": "2019-12-16T06:15:58-08:00",
+   "title_raw": "FortiCam-FE120-Mount-JBX"
+  },
+  {
+   "model": "FortiCam-MB40",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2021-10-13",
+   "last_service_extension": "2025-10-13",
+   "end_of_support": "2026-10-13",
+   "last_supported_software": null,
+   "notice_published": "2021-07-15T06:15:17-07:00",
+   "title_raw": "FortiCam-MB40"
+  },
+  {
+   "model": "FortiCam-MD40",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-09-01",
+   "last_service_extension": "2023-09-01",
+   "end_of_support": "2024-09-01",
+   "last_supported_software": null,
+   "notice_published": "2019-06-03T06:18:54-07:00",
+   "title_raw": "FortiCam-MD40"
+  },
+  {
+   "model": "FortiCam-MD40-Mount-JBX",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-03-15",
+   "last_service_extension": "2024-03-15",
+   "end_of_support": "2025-03-15",
+   "last_supported_software": null,
+   "notice_published": "2019-12-16T06:15:59-08:00",
+   "title_raw": "FortiCam-MD40-Mount-JBX"
+  },
+  {
+   "model": "FortiCam-MD40-Mount-WMT",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-03-15",
+   "last_service_extension": "2024-03-15",
+   "end_of_support": "2025-03-15",
+   "last_supported_software": null,
+   "notice_published": "2019-12-16T06:15:59-08:00",
+   "title_raw": "FortiCam-MD40-Mount-WMT"
+  },
+  {
+   "model": "FortiCam-MD50",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-12-08",
+   "last_service_extension": "2023-12-08",
+   "end_of_support": "2024-12-08",
+   "last_supported_software": null,
+   "notice_published": "2019-09-09T06:19:15-07:00",
+   "title_raw": "FortiCam-MD50"
+  },
+  {
+   "model": "FortiCam-MD50B",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2022-03-01",
+   "last_service_extension": "2026-03-01",
+   "end_of_support": "2027-03-01",
+   "last_supported_software": null,
+   "notice_published": "2021-12-02T22:04:53-08:00",
+   "title_raw": "FortiCam-MD50B"
+  },
+  {
+   "model": "FortiCam-OB30",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-12-19",
+   "last_service_extension": "2023-12-19",
+   "end_of_support": "2024-12-19",
+   "last_supported_software": null,
+   "notice_published": "2019-09-20T06:15:20-07:00",
+   "title_raw": "FortiCam-OB30"
+  },
+  {
+   "model": "FortiCam-SD20",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-03-24",
+   "last_service_extension": "2023-03-24",
+   "end_of_support": "2024-03-24",
+   "last_supported_software": null,
+   "notice_published": "2018-12-24T06:15:40-08:00",
+   "title_raw": "FortiCam-SD20"
+  },
+  {
+   "model": "FortiCam-SD20B",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2022-08-28",
+   "last_service_extension": "2026-08-28",
+   "end_of_support": "2027-08-28",
+   "last_supported_software": null,
+   "notice_published": "2022-05-30T06:15:39-07:00",
+   "title_raw": "FortiCam-SD20B"
+  },
+  {
+   "model": "FortiCamera-CB50",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2022-11-24",
+   "last_service_extension": "2026-11-24",
+   "end_of_support": "2027-11-24",
+   "last_supported_software": null,
+   "notice_published": "2022-08-26T06:15:31-07:00",
+   "title_raw": "FortiCamera-CB50"
+  },
+  {
+   "model": "FortiCamera-FB50",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2025-12-30",
+   "last_service_extension": "2029-12-30",
+   "end_of_support": "2030-12-30",
+   "last_supported_software": null,
+   "notice_published": "2025-10-01T00:10:37-07:00",
+   "title_raw": "FortiCamera-FB50"
+  },
+  {
+   "model": "FortiCamera-PD50",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2022-04-24",
+   "last_service_extension": "2026-04-24",
+   "end_of_support": "2027-04-24",
+   "last_supported_software": null,
+   "notice_published": "2022-01-24T06:15:39-08:00",
+   "title_raw": "FortiCamera-PD50"
+  },
+  {
+   "model": "FortiCamera-PD50-Mount-WMT",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2023-01-12",
+   "last_service_extension": "2027-01-12",
+   "end_of_support": "2028-01-12",
+   "last_supported_software": null,
+   "notice_published": "2022-10-14T06:15:46-07:00",
+   "title_raw": "FortiCamera-PD50-Mount-WMT"
+  },
+  {
+   "model": "FortiRecorder-100D",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2022-08-02",
+   "last_service_extension": "2026-08-02",
+   "end_of_support": "2027-08-02",
+   "last_supported_software": null,
+   "notice_published": "2022-05-04T06:15:57-07:00",
+   "title_raw": "FortiRecorder-100D"
+  },
+  {
+   "model": "FortiRecorder-200D",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2021-06-14",
+   "last_service_extension": "2025-06-14",
+   "end_of_support": "2026-06-14",
+   "last_supported_software": null,
+   "notice_published": "2021-03-16T10:25:00-07:00",
+   "title_raw": "FortiRecorder-200D"
+  },
+  {
+   "model": "FortiRecorder-400D",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2019-10-30",
+   "last_service_extension": "2023-10-30",
+   "end_of_support": "2024-10-30",
+   "last_supported_software": null,
+   "notice_published": "2019-08-01T06:16:11-07:00",
+   "title_raw": "FortiRecorder-400D"
+  },
+  {
+   "model": "FortiRecorder-400F",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2027-01-28",
+   "last_service_extension": "2031-01-28",
+   "end_of_support": "2032-01-28",
+   "last_supported_software": null,
+   "notice_published": "2026-10-30T00:10:59-07:00",
+   "title_raw": "FortiRecorder-400F"
+  },
+  {
+   "model": "FortiRecorder-VM-USG",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2020-03-03",
+   "last_service_extension": "2024-03-03",
+   "end_of_support": "2025-03-03",
+   "last_supported_software": null,
+   "notice_published": "2019-12-04T06:15:26-08:00",
+   "title_raw": "FortiRecorder-VM-USG"
+  }
+ ]
+}

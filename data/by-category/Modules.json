@@ -1,0 +1,66 @@
+{
+ "category": "Modules",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "ASM-ET4 Module",
+   "category": "Modules",
+   "end_of_order": "2011-06-19",
+   "last_service_extension": "2015-06-19",
+   "end_of_support": "2016-06-19",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "ASM-ET4 Module"
+  },
+  {
+   "model": "ASM-FB4",
+   "category": "Modules",
+   "end_of_order": "2015-05-18",
+   "last_service_extension": "2019-05-18",
+   "end_of_support": "2020-05-18",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "ASM-FB4"
+  },
+  {
+   "model": "ASM-FB4-G",
+   "category": "Modules",
+   "end_of_order": "2015-05-18",
+   "last_service_extension": "2019-05-18",
+   "end_of_support": "2020-05-18",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "ASM-FB4-G"
+  },
+  {
+   "model": "ASM-FG-1 Module",
+   "category": "Modules",
+   "end_of_order": "2010-10-06",
+   "last_service_extension": "2014-10-06",
+   "end_of_support": "2015-10-06",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "ASM-FG-1 Module"
+  },
+  {
+   "model": "ASM-S08",
+   "category": "Modules",
+   "end_of_order": "2014-09-12",
+   "last_service_extension": "2018-09-12",
+   "end_of_support": "2019-09-12",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "ASM-S08"
+  },
+  {
+   "model": "ASM-SO8-G",
+   "category": "Modules",
+   "end_of_order": "2014-09-12",
+   "last_service_extension": "2018-09-12",
+   "end_of_support": "2019-09-12",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "ASM-SO8-G"
+  }
+ ]
+}

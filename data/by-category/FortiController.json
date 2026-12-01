@@ -1,0 +1,16 @@
+{
+ "category": "FortiController",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiController-5208",
+   "category": "FortiController",
+   "end_of_order": "2011-09-30",
+   "last_service_extension": "2015-09-30",
+   "end_of_support": "2016-09-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiController-5208"
+  }
+ ]
+}

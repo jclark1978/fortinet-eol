@@ -1,0 +1,16 @@
+{
+ "category": "FortiEdge",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiEdge-200F",
+   "category": "FortiEdge",
+   "end_of_order": "2022-10-19",
+   "last_service_extension": "2026-10-19",
+   "end_of_support": "2027-10-19",
+   "last_supported_software": null,
+   "notice_published": "2022-07-21T06:15:53-07:00",
+   "title_raw": "FortiEdge-200F"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "category": "FortiVoice",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "records": [
+  {
+   "model": "FortiVoice Enterprise VM",
+   "category": "FortiVoice",
+   "end_of_order": "2017-12-29",
+   "last_service_extension": "2021-12-29",
+   "end_of_support": "2022-12-29",
+   "last_supported_software": null,
+   "notice_published": "2017-09-30T06:15:07-07:00",
+   "title_raw": "FortiVoice Enterprise VM"
+  },
+  {
+   "model": "FortiVoice Enterprise VM-1000",
+   "category": "FortiVoice",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:37-07:00",
+   "title_raw": "FortiVoice Enterprise VM-1000"
+  },
+  {
+   "model": "FortiVoice Enterprise VM-3000",
+   "category": "FortiVoice",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:39-07:00",
+   "title_raw": "FortiVoice Enterprise VM-3000"
+  },
+  {
+   "model": "FortiVoice Enterprise VM-50",
+   "category": "FortiVoice",
+   "end_of_order": "2024-12-26",
+   "last_service_extension": "2028-12-26",
+   "end_of_support": "2029-12-26",
+   "last_supported_software": null,
+   "notice_published": "2024-09-27T06:15:09-07:00",
+   "title_raw": "FortiVoice Enterprise VM-50"
+  },
+  {
+   "model": "FortiVoice-100D8",
+   "category": "FortiVoice",
+   "end_of_order": "2017-07-02",
+   "last_service_extension": "2021-07-02",
+   "end_of_support": "2022-07-02",
+   "last_supported_software": null,
+   "notice_published": "2017-04-03T06:15:09-07:00",
+   "title_raw": "FortiVoice-100D8"
+  },
+  {
+   "model": "FortiVoice-100DT",
+   "category": "FortiVoice",
+   "end_of_order": "2017-07-02",
+   "last_service_extension": "2021-07-02",
+   "end_of_support": "2022-07-02",
+   "last_supported_software": null,
+   "notice_published": "2017-04-03T06:15:07-07:00",
+   "title_raw": "FortiVoice-100DT"
+  },
+  {
+   "model": "FortiVoice-100T",
+   "category": "FortiVoice",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:13:47-08:00",
+   "title_raw": "FortiVoice-100T"
+  },
+  {
+   "model": "FortiVoice-180D8",
+   "category": "FortiVoice",
+   "end_of_order": "2016-06-15",
+   "last_service_extension": "2020-06-15",
+   "end_of_support": "2021-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-180D8"
+  },
+  {
+   "model": "FortiVoice-180DT",
+   "category": "FortiVoice",
+   "end_of_order": "2016-06-15",
+   "last_service_extension": "2020-06-15",
+   "end_of_support": "2021-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-180DT"
+  },
+  {
+   "model": "FortiVoice-2000F",
+   "category": "FortiVoice",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiVoice-2000F"
+  },
+  {
+   "model": "FortiVoice-200D",
+   "category": "FortiVoice",
+   "end_of_order": "2016-06-15",
+   "last_service_extension": "2020-06-15",
+   "end_of_support": "2021-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-200D"
+  },
+  {
+   "model": "FortiVoice-200DT",
+   "category": "FortiVoice",
+   "end_of_order": "2016-06-15",
+   "last_service_extension": "2020-06-15",
+   "end_of_support": "2021-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-200DT"
+  },
+  {
+   "model": "FortiVoice-24",
+   "category": "FortiVoice",
+   "end_of_order": "2012-11-11",
+   "last_service_extension": "2016-11-11",
+   "end_of_support": "2017-11-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-24"
+  },
+  {
+   "model": "FortiVoice-300DT",
+   "category": "FortiVoice",
+   "end_of_order": "2016-06-15",
+   "last_service_extension": "2020-06-15",
+   "end_of_support": "2021-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-300DT"
+  },
+  {
+   "model": "FortiVoice-40",
+   "category": "FortiVoice",
+   "end_of_order": "2017-08-24",
+   "last_service_extension": "2021-08-24",
+   "end_of_support": "2022-08-24",
+   "last_supported_software": null,
+   "notice_published": "2017-05-26T06:16:21-07:00",
+   "title_raw": "FortiVoice-40"
+  },
+  {
+   "model": "FortiVoice-40D2",
+   "category": "FortiVoice",
+   "end_of_order": "2017-07-02",
+   "last_service_extension": "2021-07-02",
+   "end_of_support": "2022-07-02",
+   "last_supported_software": null,
+   "notice_published": "2017-04-03T06:15:04-07:00",
+   "title_raw": "FortiVoice-40D2"
+  },
+  {
+   "model": "FortiVoice-40S",
+   "category": "FortiVoice",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:13:39-08:00",
+   "title_raw": "FortiVoice-40S"
+  },
+  {
+   "model": "FortiVoice-48",
+   "category": "FortiVoice",
+   "end_of_order": "2012-11-11",
+   "last_service_extension": "2016-11-11",
+   "end_of_support": "2017-11-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-48"
+  },
+  {
+   "model": "FortiVoice-5000F",
+   "category": "FortiVoice",
+   "end_of_order": "2026-10-29",
+   "last_service_extension": "2030-10-29",
+   "end_of_support": "2031-10-29",
+   "last_supported_software": null,
+   "notice_published": "2026-07-31T00:10:37-07:00",
+   "title_raw": "FortiVoice-5000F"
+  },
+  {
+   "model": "FortiVoice-500DT2",
+   "category": "FortiVoice",
+   "end_of_order": "2016-06-15",
+   "last_service_extension": "2020-06-15",
+   "end_of_support": "2021-06-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-500DT2"
+  },
+  {
+   "model": "FortiVoice-70",
+   "category": "FortiVoice",
+   "end_of_order": "2017-08-24",
+   "last_service_extension": "2021-08-24",
+   "end_of_support": "2022-08-24",
+   "last_supported_software": null,
+   "notice_published": "2017-05-26T06:16:19-07:00",
+   "title_raw": "FortiVoice-70"
+  },
+  {
+   "model": "FortiVoice-70D4",
+   "category": "FortiVoice",
+   "end_of_order": "2017-07-02",
+   "last_service_extension": "2021-07-02",
+   "end_of_support": "2022-07-02",
+   "last_supported_software": null,
+   "notice_published": "2017-04-03T06:15:06-07:00",
+   "title_raw": "FortiVoice-70D4"
+  },
+  {
+   "model": "FortiVoice-84",
+   "category": "FortiVoice",
+   "end_of_order": "2012-11-11",
+   "last_service_extension": "2016-11-11",
+   "end_of_support": "2017-11-11",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiVoice-84"
+  },
+  {
+   "model": "FortiVoiceEnterpirse-1000E",
+   "category": "FortiVoice",
+   "end_of_order": "2019-09-23",
+   "last_service_extension": "2023-09-23",
+   "end_of_support": "2024-09-23",
+   "last_supported_software": null,
+   "notice_published": "2019-06-25T06:16:30-07:00",
+   "title_raw": "FortiVoiceEnterpirse-1000E"
+  },
+  {
+   "model": "FortiVoiceEnterprise-1000E-T",
+   "category": "FortiVoice",
+   "end_of_order": "2019-09-23",
+   "last_service_extension": "2023-09-23",
+   "end_of_support": "2024-09-23",
+   "last_supported_software": null,
+   "notice_published": "2019-06-25T06:16:30-07:00",
+   "title_raw": "FortiVoiceEnterprise-1000E-T"
+  },
+  {
+   "model": "FortiVoiceEnterprise-100E",
+   "category": "FortiVoice",
+   "end_of_order": "2022-08-16",
+   "last_service_extension": "2026-08-16",
+   "end_of_support": "2027-08-16",
+   "last_supported_software": null,
+   "notice_published": "2022-05-18T06:15:34-07:00",
+   "title_raw": "FortiVoiceEnterprise-100E"
+  },
+  {
+   "model": "FortiVoiceEnterprise-2000E-T2",
+   "category": "FortiVoice",
+   "end_of_order": "2019-09-23",
+   "last_service_extension": "2023-09-23",
+   "end_of_support": "2024-09-23",
+   "last_supported_software": null,
+   "notice_published": "2019-06-25T06:16:31-07:00",
+   "title_raw": "FortiVoiceEnterprise-2000E-T2"
+  },
+  {
+   "model": "FortiVoiceEnterprise-20E2",
+   "category": "FortiVoice",
+   "end_of_order": "2026-12-24",
+   "last_service_extension": "2030-12-24",
+   "end_of_support": "2031-12-24",
+   "last_supported_software": null,
+   "notice_published": "2026-09-25T00:10:24-07:00",
+   "title_raw": "FortiVoiceEnterprise-20E2"
+  },
+  {
+   "model": "FortiVoiceEnterprise-3000E",
+   "category": "FortiVoice",
+   "end_of_order": "2019-09-23",
+   "last_service_extension": "2023-09-23",
+   "end_of_support": "2024-09-23",
+   "last_supported_software": null,
+   "notice_published": "2019-06-25T06:16:32-07:00",
+   "title_raw": "FortiVoiceEnterprise-3000E"
+  },
+  {
+   "model": "FortiVoiceEnterprise-300E-T",
+   "category": "FortiVoice",
+   "end_of_order": "2024-08-30",
+   "last_service_extension": "2028-08-30",
+   "end_of_support": "2029-08-30",
+   "last_supported_software": null,
+   "notice_published": "2024-06-01T06:15:18-07:00",
+   "title_raw": "FortiVoiceEnterprise-300E-T"
+  },
+  {
+   "model": "FortiVoiceEnterprise-500E-T2",
+   "category": "FortiVoice",
+   "end_of_order": "2019-09-23",
+   "last_service_extension": "2023-09-23",
+   "end_of_support": "2024-09-23",
+   "last_supported_software": null,
+   "notice_published": "2019-06-25T06:16:29-07:00",
+   "title_raw": "FortiVoiceEnterprise-500E-T2"
+  },
+  {
+   "model": "FortiVoiceEnterprise-500E-T4",
+   "category": "FortiVoice",
+   "end_of_order": "2019-07-07",
+   "last_service_extension": "2023-07-07",
+   "end_of_support": "2024-07-07",
+   "last_supported_software": null,
+   "notice_published": "2019-04-08T06:18:23-07:00",
+   "title_raw": "FortiVoiceEnterprise-500E-T4"
+  },
+  {
+   "model": "FortiVoiceEnterprise-50E6",
+   "category": "FortiVoice",
+   "end_of_order": "2025-06-18",
+   "last_service_extension": "2029-06-18",
+   "end_of_support": "2030-06-18",
+   "last_supported_software": null,
+   "notice_published": "2025-03-20T00:11:04-07:00",
+   "title_raw": "FortiVoiceEnterprise-50E6"
+  },
+  {
+   "model": "FortiVoiceGateway-GO08",
+   "category": "FortiVoice",
+   "end_of_order": "2025-06-19",
+   "last_service_extension": "2029-06-19",
+   "end_of_support": "2030-06-19",
+   "last_supported_software": null,
+   "notice_published": "2025-03-21T00:11:00-07:00",
+   "title_raw": "FortiVoiceGateway-GO08"
+  }
+ ]
+}
