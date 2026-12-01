@@ -1,0 +1,493 @@
+{
+ "how_to_use": "Software lifecycle is per major.minor release (FortiOS 7.4, FortiManager 7.6), not per patch. Find the product and read its file. FortiGate firmware is 'FortiOS'; FortiSwitch firmware is 'FortiSwitchOS'; FortiClient is split by platform (Windows, Mac, Linux). If not found, search software/all.csv. Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "feed_last_build_date": "2026-11-27T04:56:51-08:00",
+ "record_count": 774,
+ "products": {
+  "AscenLink LinkOS": {
+   "count": 3,
+   "latest_version_listed": "7.2",
+   "file": "software/by-product/AscenLink-LinkOS.json"
+  },
+  "Coyote Point": {
+   "count": 6,
+   "latest_version_listed": "10.3",
+   "file": "software/by-product/Coyote-Point.json"
+  },
+  "enSilo": {
+   "count": 2,
+   "latest_version_listed": "3.1",
+   "file": "software/by-product/enSilo.json"
+  },
+  "enSilo Linux/MacOS Collector": {
+   "count": 2,
+   "latest_version_listed": "3.0",
+   "file": "software/by-product/enSilo-Linux-MacOS-Collector.json"
+  },
+  "enSilo Windows Collector": {
+   "count": 2,
+   "latest_version_listed": "3.1",
+   "file": "software/by-product/enSilo-Windows-Collector.json"
+  },
+  "FortiADC": {
+   "count": 27,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiADC.json"
+  },
+  "FortiADC Manager": {
+   "count": 10,
+   "latest_version_listed": "7.4",
+   "file": "software/by-product/FortiADC-Manager.json"
+  },
+  "FortiADC-E": {
+   "count": 7,
+   "latest_version_listed": "4.3",
+   "file": "software/by-product/FortiADC-E.json"
+  },
+  "FortiAIGate": {
+   "count": 1,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiAIGate.json"
+  },
+  "FortiAIOps": {
+   "count": 8,
+   "latest_version_listed": "3.6",
+   "file": "software/by-product/FortiAIOps.json"
+  },
+  "FortiAnalyzer": {
+   "count": 21,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiAnalyzer.json"
+  },
+  "FortiAnalyzer-BigData": {
+   "count": 5,
+   "latest_version_listed": "7.4",
+   "file": "software/by-product/FortiAnalyzer-BigData.json"
+  },
+  "FortiAP": {
+   "count": 13,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiAP.json"
+  },
+  "FortiAP-C": {
+   "count": 2,
+   "latest_version_listed": "5.4",
+   "file": "software/by-product/FortiAP-C.json"
+  },
+  "FortiAP-S": {
+   "count": 5,
+   "latest_version_listed": "6.4",
+   "file": "software/by-product/FortiAP-S.json"
+  },
+  "FortiAP-U": {
+   "count": 4,
+   "latest_version_listed": "7.0",
+   "file": "software/by-product/FortiAP-U.json"
+  },
+  "FortiAP-W2": {
+   "count": 8,
+   "latest_version_listed": "7.4",
+   "file": "software/by-product/FortiAP-W2.json"
+  },
+  "FortiAuthenticator": {
+   "count": 29,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiAuthenticator.json"
+  },
+  "FortiBalancer": {
+   "count": 6,
+   "latest_version_listed": "8.6",
+   "file": "software/by-product/FortiBalancer.json"
+  },
+  "FortiBridge": {
+   "count": 2,
+   "latest_version_listed": "3.1",
+   "file": "software/by-product/FortiBridge.json"
+  },
+  "FortiBridge-S": {
+   "count": 5,
+   "latest_version_listed": "4.4",
+   "file": "software/by-product/FortiBridge-S.json"
+  },
+  "FortiCache": {
+   "count": 10,
+   "latest_version_listed": "4.2",
+   "file": "software/by-product/FortiCache.json"
+  },
+  "FortiCamera": {
+   "count": 5,
+   "latest_version_listed": "2.2.0",
+   "file": "software/by-product/FortiCamera.json"
+  },
+  "FortiCarrier": {
+   "count": 6,
+   "latest_version_listed": "5.4",
+   "file": "software/by-product/FortiCarrier.json"
+  },
+  "FortiCenter": {
+   "count": 1,
+   "latest_version_listed": "8.1",
+   "file": "software/by-product/FortiCenter.json"
+  },
+  "FortiCentral": {
+   "count": 14,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiCentral.json"
+  },
+  "FortiClient (Linux)": {
+   "count": 7,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiClient-Linux.json"
+  },
+  "FortiClient (Mac)": {
+   "count": 12,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiClient-Mac.json"
+  },
+  "FortiClient (Windows)": {
+   "count": 20,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiClient-Windows.json"
+  },
+  "FortiClient Enterprise Management Server (EMS)": {
+   "count": 9,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiClient-Enterprise-Management-Server-EMS.json"
+  },
+  "FortiConnect": {
+   "count": 4,
+   "latest_version_listed": "17.0",
+   "file": "software/by-product/FortiConnect.json"
+  },
+  "FortiConverter": {
+   "count": 18,
+   "latest_version_listed": "7.0",
+   "file": "software/by-product/FortiConverter.json"
+  },
+  "FortiCore": {
+   "count": 6,
+   "latest_version_listed": "2.1",
+   "file": "software/by-product/FortiCore.json"
+  },
+  "FortiData": {
+   "count": 2,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiData.json"
+  },
+  "FortiDB": {
+   "count": 8,
+   "latest_version_listed": "5.1",
+   "file": "software/by-product/FortiDB.json"
+  },
+  "FortiDDoS-B/E": {
+   "count": 18,
+   "latest_version_listed": "5.7",
+   "file": "software/by-product/FortiDDoS-B-E.json"
+  },
+  "FortiDDoS-F": {
+   "count": 9,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiDDoS-F.json"
+  },
+  "FortiDeceptor": {
+   "count": 20,
+   "latest_version_listed": "6.3",
+   "file": "software/by-product/FortiDeceptor.json"
+  },
+  "FortiDevSec": {
+   "count": 1,
+   "latest_version_listed": "3.0",
+   "file": "software/by-product/FortiDevSec.json"
+  },
+  "FortiDNS": {
+   "count": 4,
+   "latest_version_listed": "1.3",
+   "file": "software/by-product/FortiDNS.json"
+  },
+  "FortiEdge": {
+   "count": 1,
+   "latest_version_listed": "6.2",
+   "file": "software/by-product/FortiEdge.json"
+  },
+  "FortiEDR": {
+   "count": 3,
+   "latest_version_listed": "6.0",
+   "file": "software/by-product/FortiEDR.json"
+  },
+  "FortiEDR Linux/MacOS Collector": {
+   "count": 1,
+   "latest_version_listed": "3.1",
+   "file": "software/by-product/FortiEDR-Linux-MacOS-Collector.json"
+  },
+  "FortiEDR Windows Collector": {
+   "count": 1,
+   "latest_version_listed": "4.0",
+   "file": "software/by-product/FortiEDR-Windows-Collector.json"
+  },
+  "FortiExplorer": {
+   "count": 12,
+   "latest_version_listed": "2.6",
+   "file": "software/by-product/FortiExplorer.json"
+  },
+  "FortiExtender": {
+   "count": 14,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiExtender.json"
+  },
+  "FortiFone": {
+   "count": 3,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiFone.json"
+  },
+  "FortiGate-One": {
+   "count": 2,
+   "latest_version_listed": "4.3",
+   "file": "software/by-product/FortiGate-One.json"
+  },
+  "FortiGuest": {
+   "count": 5,
+   "latest_version_listed": "2.2.0",
+   "file": "software/by-product/FortiGuest.json"
+  },
+  "FortiHSM": {
+   "count": 1,
+   "latest_version_listed": "7.0",
+   "file": "software/by-product/FortiHSM.json"
+  },
+  "FortiHypervisor": {
+   "count": 2,
+   "latest_version_listed": "1.1",
+   "file": "software/by-product/FortiHypervisor.json"
+  },
+  "FortiInsight": {
+   "count": 4,
+   "latest_version_listed": "7.0",
+   "file": "software/by-product/FortiInsight.json"
+  },
+  "FortiIsolator": {
+   "count": 8,
+   "latest_version_listed": "2.4",
+   "file": "software/by-product/FortiIsolator.json"
+  },
+  "FortiLog": {
+   "count": 1,
+   "latest_version_listed": "1.6",
+   "file": "software/by-product/FortiLog.json"
+  },
+  "FortiMail": {
+   "count": 24,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiMail.json"
+  },
+  "FortiManager": {
+   "count": 21,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiManager.json"
+  },
+  "FortiMobile (Symbian/Windows)": {
+   "count": 1,
+   "latest_version_listed": null,
+   "file": "software/by-product/FortiMobile-Symbian-Windows.json"
+  },
+  "FortiMoM": {
+   "count": 3,
+   "latest_version_listed": "1.2",
+   "file": "software/by-product/FortiMoM.json"
+  },
+  "FortiMonitor": {
+   "count": 8,
+   "latest_version_listed": "7.2",
+   "file": "software/by-product/FortiMonitor.json"
+  },
+  "FortiNAC": {
+   "count": 8,
+   "latest_version_listed": "9.4",
+   "file": "software/by-product/FortiNAC.json"
+  },
+  "FortiNAC-F": {
+   "count": 3,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiNAC-F.json"
+  },
+  "FortiNDR": {
+   "count": 10,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiNDR.json"
+  },
+  "FortiOS": {
+   "count": 21,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiOS.json"
+  },
+  "FortiPAM": {
+   "count": 11,
+   "latest_version_listed": "7.0",
+   "file": "software/by-product/FortiPAM.json"
+  },
+  "FortiPlanner": {
+   "count": 7,
+   "latest_version_listed": "2.6",
+   "file": "software/by-product/FortiPlanner.json"
+  },
+  "FortiPolicy": {
+   "count": 1,
+   "latest_version_listed": "7.2",
+   "file": "software/by-product/FortiPolicy.json"
+  },
+  "FortiPortal (Formerly FortiPrivateCloud)": {
+   "count": 14,
+   "latest_version_listed": "7.4",
+   "file": "software/by-product/FortiPortal-Formerly-FortiPrivateCloud.json"
+  },
+  "FortiPresence": {
+   "count": 5,
+   "latest_version_listed": "3.0",
+   "file": "software/by-product/FortiPresence.json"
+  },
+  "FortiPrivateCloud": {
+   "count": 5,
+   "latest_version_listed": "2.5",
+   "file": "software/by-product/FortiPrivateCloud.json"
+  },
+  "FortiProxy": {
+   "count": 8,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiProxy.json"
+  },
+  "FortiRecorder": {
+   "count": 18,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiRecorder.json"
+  },
+  "FortiSandbox": {
+   "count": 17,
+   "latest_version_listed": "5.2",
+   "file": "software/by-product/FortiSandbox.json"
+  },
+  "FortiScan": {
+   "count": 8,
+   "latest_version_listed": "5.1",
+   "file": "software/by-product/FortiScan.json"
+  },
+  "FortiSIEM": {
+   "count": 21,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiSIEM.json"
+  },
+  "FortiSOAR": {
+   "count": 8,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiSOAR.json"
+  },
+  "FortiSRA": {
+   "count": 3,
+   "latest_version_listed": "1.6",
+   "file": "software/by-product/FortiSRA.json"
+  },
+  "FortiSwitch": {
+   "count": 2,
+   "latest_version_listed": "5.2",
+   "file": "software/by-product/FortiSwitch.json"
+  },
+  "FortiSwitch Fabric Manager": {
+   "count": 1,
+   "latest_version_listed": null,
+   "file": "software/by-product/FortiSwitch-Fabric-Manager.json"
+  },
+  "FortiSwitch Manager": {
+   "count": 2,
+   "latest_version_listed": "7.2",
+   "file": "software/by-product/FortiSwitch-Manager.json"
+  },
+  "FortiSwitchATCA": {
+   "count": 6,
+   "latest_version_listed": "5.2",
+   "file": "software/by-product/FortiSwitchATCA.json"
+  },
+  "FortiSwitchAX": {
+   "count": 6,
+   "latest_version_listed": "12.2",
+   "file": "software/by-product/FortiSwitchAX.json"
+  },
+  "FortiSwitchAXChassis": {
+   "count": 2,
+   "latest_version_listed": "1.1",
+   "file": "software/by-product/FortiSwitchAXChassis.json"
+  },
+  "FortiSwitchAXFixed": {
+   "count": 1,
+   "latest_version_listed": "1.0",
+   "file": "software/by-product/FortiSwitchAXFixed.json"
+  },
+  "FortiSwitchEFX": {
+   "count": 1,
+   "latest_version_listed": "4.2",
+   "file": "software/by-product/FortiSwitchEFX.json"
+  },
+  "FortiSwitchNMS": {
+   "count": 1,
+   "latest_version_listed": "1.13",
+   "file": "software/by-product/FortiSwitchNMS.json"
+  },
+  "FortiSwitchOS": {
+   "count": 16,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiSwitchOS.json"
+  },
+  "FortiTester": {
+   "count": 25,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiTester.json"
+  },
+  "FortiVoice CMS": {
+   "count": 1,
+   "latest_version_listed": "1.0",
+   "file": "software/by-product/FortiVoice-CMS.json"
+  },
+  "FortiVoice SMB": {
+   "count": 3,
+   "latest_version_listed": "5.2",
+   "file": "software/by-product/FortiVoice-SMB.json"
+  },
+  "FortiVoiceOS": {
+   "count": 13,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiVoiceOS.json"
+  },
+  "FortiWAN": {
+   "count": 8,
+   "latest_version_listed": "5.2",
+   "file": "software/by-product/FortiWAN.json"
+  },
+  "FortiWANManager": {
+   "count": 4,
+   "latest_version_listed": "4.5",
+   "file": "software/by-product/FortiWANManager.json"
+  },
+  "FortiWeb": {
+   "count": 28,
+   "latest_version_listed": "8.0",
+   "file": "software/by-product/FortiWeb.json"
+  },
+  "FortiWeb Manager": {
+   "count": 12,
+   "latest_version_listed": "7.6",
+   "file": "software/by-product/FortiWeb-Manager.json"
+  },
+  "FortiWLC-SD": {
+   "count": 10,
+   "latest_version_listed": "8.6",
+   "file": "software/by-product/FortiWLC-SD.json"
+  },
+  "FortiWLM": {
+   "count": 6,
+   "latest_version_listed": "8.6",
+   "file": "software/by-product/FortiWLM.json"
+  },
+  "IPLocks": {
+   "count": 1,
+   "latest_version_listed": "6.1",
+   "file": "software/by-product/IPLocks.json"
+  }
+ }
+}

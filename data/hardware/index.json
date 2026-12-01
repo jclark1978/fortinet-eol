@@ -1,0 +1,496 @@
+{
+ "how_to_use": "Check 'filed_elsewhere' first: it lists models whose name doesn't match the family Fortinet filed them under (FortiSwitch-5203B is filed under FortiGate). Otherwise find the family and read only its file. FortiGate is split by model number: pick the tier containing the model's number (FortiGate-60F -> 60 -> entry-level); FortiWiFi and FortiGate-Rugged are in the FortiGate tiers. If still not found, search hardware/all.csv. Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "feed_last_build_date": "2026-11-25T11:08:00-08:00",
+ "record_count": 1492,
+ "families": {
+  "Accessory": {
+   "count": 72,
+   "files": {
+    "all": "hardware/by-category/Accessory.json"
+   }
+  },
+  "Ascenlink": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/Ascenlink.json"
+   }
+  },
+  "ControllerWireless": {
+   "count": 33,
+   "files": {
+    "all": "hardware/by-category/ControllerWireless.json"
+   }
+  },
+  "Coyote Point": {
+   "count": 17,
+   "files": {
+    "all": "hardware/by-category/Coyote-Point.json"
+   }
+  },
+  "FortiADC": {
+   "count": 36,
+   "files": {
+    "all": "hardware/by-category/FortiADC.json"
+   }
+  },
+  "FortiAI": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiAI.json"
+   }
+  },
+  "FortiAP": {
+   "count": 72,
+   "files": {
+    "all": "hardware/by-category/FortiAP.json"
+   }
+  },
+  "FortiAP-HD": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiAP-HD.json"
+   }
+  },
+  "FortiAnalyzer": {
+   "count": 70,
+   "files": {
+    "all": "hardware/by-category/FortiAnalyzer.json"
+   }
+  },
+  "FortiAnalyzerBigData": {
+   "count": 7,
+   "files": {
+    "all": "hardware/by-category/FortiAnalyzerBigData.json"
+   }
+  },
+  "FortiAuthenticator": {
+   "count": 17,
+   "files": {
+    "all": "hardware/by-category/FortiAuthenticator.json"
+   }
+  },
+  "FortiBalancer": {
+   "count": 4,
+   "files": {
+    "all": "hardware/by-category/FortiBalancer.json"
+   }
+  },
+  "FortiBridge": {
+   "count": 19,
+   "files": {
+    "all": "hardware/by-category/FortiBridge.json"
+   }
+  },
+  "FortiCART": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiCART.json"
+   }
+  },
+  "FortiCASB-Legacy": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiCASB-Legacy.json"
+   }
+  },
+  "FortiCache": {
+   "count": 14,
+   "files": {
+    "all": "hardware/by-category/FortiCache.json"
+   }
+  },
+  "FortiCam": {
+   "count": 4,
+   "files": {
+    "all": "hardware/by-category/FortiCam.json"
+   }
+  },
+  "FortiCarrier": {
+   "count": 13,
+   "files": {
+    "all": "hardware/by-category/FortiCarrier.json"
+   }
+  },
+  "FortiChassis": {
+   "count": 29,
+   "files": {
+    "all": "hardware/by-category/FortiChassis.json"
+   }
+  },
+  "FortiClient": {
+   "count": 6,
+   "files": {
+    "all": "hardware/by-category/FortiClient.json"
+   }
+  },
+  "FortiController": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiController.json"
+   }
+  },
+  "FortiCore": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/FortiCore.json"
+   }
+  },
+  "FortiDB": {
+   "count": 8,
+   "files": {
+    "all": "hardware/by-category/FortiDB.json"
+   }
+  },
+  "FortiDDoS": {
+   "count": 18,
+   "files": {
+    "all": "hardware/by-category/FortiDDoS.json"
+   }
+  },
+  "FortiDDoS-F": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiDDoS-F.json"
+   }
+  },
+  "FortiDNS": {
+   "count": 5,
+   "files": {
+    "all": "hardware/by-category/FortiDNS.json"
+   }
+  },
+  "FortiDeceptor": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/FortiDeceptor.json"
+   }
+  },
+  "FortiDirector": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/FortiDirector.json"
+   }
+  },
+  "FortiEdge": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiEdge.json"
+   }
+  },
+  "FortiExtender": {
+   "count": 17,
+   "files": {
+    "all": "hardware/by-category/FortiExtender.json"
+   }
+  },
+  "FortiFone": {
+   "count": 31,
+   "files": {
+    "all": "hardware/by-category/FortiFone.json"
+   }
+  },
+  "FortiGate": {
+   "count": 509,
+   "files": {
+    "entry-level (model numbers 1-99, e.g. 40F, 60F, 90G)": "hardware/by-category/FortiGate/entry-level.json",
+    "mid-range (model numbers 100-999, e.g. 100F, 200G, 600F)": "hardware/by-category/FortiGate/mid-range.json",
+    "high-end (model numbers 1000+, e.g. 1000F, 3700F, 5001E blades)": "hardware/by-category/FortiGate/high-end.json",
+    "other (no model number: VM, cloud and miscellaneous)": "hardware/by-category/FortiGate/other.json"
+   }
+  },
+  "FortiGate-ONE": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiGate-ONE.json"
+   }
+  },
+  "FortiGateModule": {
+   "count": 25,
+   "files": {
+    "all": "hardware/by-category/FortiGateModule.json"
+   }
+  },
+  "FortiGateVoice": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/FortiGateVoice.json"
+   }
+  },
+  "FortiHypervisor": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/FortiHypervisor.json"
+   }
+  },
+  "FortiInsight": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiInsight.json"
+   }
+  },
+  "FortiIsolator": {
+   "count": 2,
+   "files": {
+    "all": "hardware/by-category/FortiIsolator.json"
+   }
+  },
+  "FortiLog": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiLog.json"
+   }
+  },
+  "FortiMail": {
+   "count": 37,
+   "files": {
+    "all": "hardware/by-category/FortiMail.json"
+   }
+  },
+  "FortiManager": {
+   "count": 45,
+   "files": {
+    "all": "hardware/by-category/FortiManager.json"
+   }
+  },
+  "FortiNAC": {
+   "count": 18,
+   "files": {
+    "all": "hardware/by-category/FortiNAC.json"
+   }
+  },
+  "FortiNDR": {
+   "count": 2,
+   "files": {
+    "all": "hardware/by-category/FortiNDR.json"
+   }
+  },
+  "FortiPolicy": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiPolicy.json"
+   }
+  },
+  "FortiPortal": {
+   "count": 2,
+   "files": {
+    "all": "hardware/by-category/FortiPortal.json"
+   }
+  },
+  "FortiPresence": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiPresence.json"
+   }
+  },
+  "FortiProxy": {
+   "count": 7,
+   "files": {
+    "all": "hardware/by-category/FortiProxy.json"
+   }
+  },
+  "FortiRecorder/Camera": {
+   "count": 32,
+   "files": {
+    "all": "hardware/by-category/FortiRecorder-Camera.json"
+   }
+  },
+  "FortiSIEM": {
+   "count": 6,
+   "files": {
+    "all": "hardware/by-category/FortiSIEM.json"
+   }
+  },
+  "FortiSRA": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-category/FortiSRA.json"
+   }
+  },
+  "FortiSandbox": {
+   "count": 18,
+   "files": {
+    "all": "hardware/by-category/FortiSandbox.json"
+   }
+  },
+  "FortiScan": {
+   "count": 6,
+   "files": {
+    "all": "hardware/by-category/FortiScan.json"
+   }
+  },
+  "FortiSwitch": {
+   "count": 66,
+   "files": {
+    "all": "hardware/by-category/FortiSwitch.json"
+   }
+  },
+  "FortiSwitch-AX": {
+   "count": 4,
+   "files": {
+    "all": "hardware/by-category/FortiSwitch-AX.json"
+   }
+  },
+  "FortiSwitch5000": {
+   "count": 8,
+   "files": {
+    "all": "hardware/by-category/FortiSwitch5000.json"
+   }
+  },
+  "FortiTAP": {
+   "count": 15,
+   "files": {
+    "all": "hardware/by-category/FortiTAP.json"
+   }
+  },
+  "FortiTelemetry": {
+   "count": 2,
+   "files": {
+    "all": "hardware/by-category/FortiTelemetry.json"
+   }
+  },
+  "FortiTester": {
+   "count": 17,
+   "files": {
+    "all": "hardware/by-category/FortiTester.json"
+   }
+  },
+  "FortiToken": {
+   "count": 11,
+   "files": {
+    "all": "hardware/by-category/FortiToken.json"
+   }
+  },
+  "FortiVoice": {
+   "count": 34,
+   "files": {
+    "all": "hardware/by-category/FortiVoice.json"
+   }
+  },
+  "FortiWAN": {
+   "count": 9,
+   "files": {
+    "all": "hardware/by-category/FortiWAN.json"
+   }
+  },
+  "FortiWLM": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-category/FortiWLM.json"
+   }
+  },
+  "FortiWeb": {
+   "count": 36,
+   "files": {
+    "all": "hardware/by-category/FortiWeb.json"
+   }
+  },
+  "FortiWiFiVoice": {
+   "count": 2,
+   "files": {
+    "all": "hardware/by-category/FortiWiFiVoice.json"
+   }
+  },
+  "LicensesAndServices": {
+   "count": 10,
+   "files": {
+    "all": "hardware/by-category/LicensesAndServices.json"
+   }
+  },
+  "Meru": {
+   "count": 37,
+   "files": {
+    "all": "hardware/by-category/Meru.json"
+   }
+  },
+  "Modules": {
+   "count": 6,
+   "files": {
+    "all": "hardware/by-category/Modules.json"
+   }
+  }
+ },
+ "filed_elsewhere": {
+  "FortiAI-3500F": "hardware/by-category/FortiNDR.json",
+  "FortiAnalyzer Management License": "hardware/by-category/LicensesAndServices.json",
+  "FortiAntenna-614R": "hardware/by-category/FortiAP.json",
+  "FortiAntenna-664R": "hardware/by-category/FortiAP.json",
+  "FortiAP-U231F": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U231G": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U234F": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U321EV": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U323EV": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U431F-USG": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U432F": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U432F-TAA": "hardware/by-category/ControllerWireless.json",
+  "FortiAP-U433F": "hardware/by-category/ControllerWireless.json",
+  "FortiCam-CB20": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-CD5-Mount-PCP": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FD20": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FD20B": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FD40": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FD40-Mount-ICM": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FD40-Mount-PCP": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FD40-Mount-WMB": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FE120": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-FE120-Mount-JBX": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-MB40": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-MD40": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-MD40-Mount-JBX": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-MD40-Mount-WMT": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-MD50": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-MD50B": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-OB30": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-SD20": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCam-SD20B": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCamera-CB50": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCamera-FB50": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCamera-PD50": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCamera-PD50-Mount-WMT": "hardware/by-category/FortiRecorder-Camera.json",
+  "FortiCare 360": "hardware/by-category/LicensesAndServices.json",
+  "FortiConnect": "hardware/by-category/LicensesAndServices.json",
+  "FortiController-5103B": "hardware/by-category/FortiSwitch5000.json",
+  "FortiController-5103B-G": "hardware/by-category/FortiSwitch5000.json",
+  "FortiController-5902D": "hardware/by-category/FortiGate/high-end.json",
+  "FortiController-5903C": "hardware/by-category/FortiSwitch5000.json",
+  "FortiController-5913C": "hardware/by-category/FortiSwitch5000.json",
+  "FortiDDoS Cloud Monitoring": "hardware/by-category/FortiDirector.json",
+  "FortiDeceptor Windows Combined Add On for EOL": "hardware/by-category/LicensesAndServices.json",
+  "FortiEndpoint-NFR": "hardware/by-category/FortiClient.json",
+  "FortiGate 5053 Power converter tray": "hardware/by-category/FortiChassis.json",
+  "FortiGate 5053B Power converter tray": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5020": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5020-Fan-Tray": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5020-Fan-Tray-G": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5020-G": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5020-Power-Supply": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5020AC": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5050-Shelf-Manager-G": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5060": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5060-DC-G": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5140-Accessories": "hardware/by-category/Accessory.json",
+  "FortiGate-5140-Shelf-Manager-G": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5140B Chassis": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5140SM": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5144C-DC": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5144C-DC-NEBS": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5144C-HW-Bundle": "hardware/by-category/FortiChassis.json",
+  "FortiGate-5K-Rear-Slot-Filler-Panel": "hardware/by-category/FortiChassis.json",
+  "FortiGuard Threat Intelligence Service": "hardware/by-category/LicensesAndServices.json",
+  "FortiMonitor-3000D": "hardware/by-category/FortiAnalyzerBigData.json",
+  "FortiOS-VM": "hardware/by-category/FortiGate/other.json",
+  "FortiPenTest VM version": "hardware/by-category/LicensesAndServices.json",
+  "FortiPhone-C70": "hardware/by-category/FortiFone.json",
+  "FortiPhone-M70": "hardware/by-category/FortiFone.json",
+  "FortiPlanner": "hardware/by-category/FortiAP.json",
+  "FortiPresence": "hardware/by-category/FortiAP.json",
+  "FortiRPS-100": "hardware/by-category/Accessory.json",
+  "FortiSwitch-5203B": "hardware/by-category/FortiGate/high-end.json",
+  "FortiWLC-1000D": "hardware/by-category/ControllerWireless.json",
+  "FortiWLC-200D": "hardware/by-category/ControllerWireless.json",
+  "FortiWLC-3000D": "hardware/by-category/ControllerWireless.json",
+  "FortiWLC-500D": "hardware/by-category/ControllerWireless.json",
+  "FortiWLC-50D": "hardware/by-category/ControllerWireless.json",
+  "FortiWLC-VM": "hardware/by-category/ControllerWireless.json"
+ }
+}

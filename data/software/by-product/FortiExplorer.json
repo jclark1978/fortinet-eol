@@ -1,0 +1,114 @@
+{
+ "product": "FortiExplorer",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiExplorer",
+   "version": "1.3",
+   "release": "2011-11-30",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-11-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 1.3"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "1.4",
+   "release": "2012-01-11",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-01-11",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 1.4"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "1.6",
+   "release": "2012-03-19",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-03-19",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 1.6"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "1.7",
+   "release": "2012-05-18",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-05-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 1.7"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "1.8",
+   "release": "2012-06-25",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-06-25",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 1.8"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "1.9",
+   "release": "2012-10-01",
+   "end_of_engineering_support": "2015-10-01",
+   "end_of_support": "2017-04-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 1.9"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "2.0",
+   "release": "2012-11-02",
+   "end_of_engineering_support": "2015-11-02",
+   "end_of_support": "2017-05-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 2.0"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "2.1",
+   "release": "2012-12-21",
+   "end_of_engineering_support": "2015-12-21",
+   "end_of_support": "2017-06-21",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 2.1"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "2.2",
+   "release": "2013-03-28",
+   "end_of_engineering_support": "2016-03-28",
+   "end_of_support": "2017-09-28",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 2.2"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "2.4",
+   "release": "2014-06-16",
+   "end_of_engineering_support": "2017-06-16",
+   "end_of_support": "2018-12-16",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 2.4"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "2.5",
+   "release": "2014-10-14",
+   "end_of_engineering_support": "2017-10-14",
+   "end_of_support": "2019-04-14",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 2.5"
+  },
+  {
+   "product": "FortiExplorer",
+   "version": "2.6",
+   "release": "2015-11-05",
+   "end_of_engineering_support": "2018-11-05",
+   "end_of_support": "2020-05-05",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExplorer 2.6"
+  }
+ ]
+}

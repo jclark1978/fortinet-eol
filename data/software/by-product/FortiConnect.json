@@ -1,0 +1,42 @@
+{
+ "product": "FortiConnect",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiConnect",
+   "version": "16.7",
+   "release": "2016-09-07",
+   "end_of_engineering_support": "2019-09-07",
+   "end_of_support": "2021-03-07",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConnect 16.7"
+  },
+  {
+   "product": "FortiConnect",
+   "version": "16.8",
+   "release": "2017-05-05",
+   "end_of_engineering_support": "2020-05-05",
+   "end_of_support": "2021-11-05",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConnect 16.8"
+  },
+  {
+   "product": "FortiConnect",
+   "version": "16.9",
+   "release": "2018-04-18",
+   "end_of_engineering_support": "2021-04-18",
+   "end_of_support": "2022-10-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConnect 16.9"
+  },
+  {
+   "product": "FortiConnect",
+   "version": "17.0",
+   "release": "2020-06-24",
+   "end_of_engineering_support": "2023-06-24",
+   "end_of_support": "2024-12-24",
+   "notice_published": "2020-10-28T07:23:53-07:00",
+   "title": "FortiConnect 17.0"
+  }
+ ]
+}

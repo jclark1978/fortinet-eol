@@ -1,0 +1,132 @@
+{
+ "product": "FortiPortal (Formerly FortiPrivateCloud)",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "3.0",
+   "release": "2016-08-30",
+   "end_of_engineering_support": "2019-08-30",
+   "end_of_support": "2021-02-28",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 3.0"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "3.1",
+   "release": "2016-10-03",
+   "end_of_engineering_support": "2019-10-03",
+   "end_of_support": "2021-04-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 3.1"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "3.2",
+   "release": "2016-12-22",
+   "end_of_engineering_support": "2019-12-22",
+   "end_of_support": "2021-06-22",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 3.2"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "4.0",
+   "release": "2017-03-31",
+   "end_of_engineering_support": "2020-03-31",
+   "end_of_support": "2021-09-30",
+   "notice_published": "2020-04-15T08:32:58-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 4.0"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "4.1",
+   "release": "2017-09-18",
+   "end_of_engineering_support": "2020-09-18",
+   "end_of_support": "2022-03-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 4.1"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "4.2",
+   "release": "2017-12-27",
+   "end_of_engineering_support": "2020-12-27",
+   "end_of_support": "2022-06-27",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 4.2"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "5.0",
+   "release": "2018-06-01",
+   "end_of_engineering_support": "2021-06-01",
+   "end_of_support": "2022-12-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 5.0"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "5.1",
+   "release": "2018-10-03",
+   "end_of_engineering_support": "2021-10-03",
+   "end_of_support": "2023-04-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 5.1"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "5.2",
+   "release": "2019-03-01",
+   "end_of_engineering_support": "2022-03-01",
+   "end_of_support": "2023-09-01",
+   "notice_published": "2019-04-30T08:31:08-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 5.2"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "5.3",
+   "release": "2019-10-10",
+   "end_of_engineering_support": "2022-10-10",
+   "end_of_support": "2024-04-10",
+   "notice_published": "2019-10-15T08:04:43-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 5.3"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "6.0",
+   "release": "2020-07-02",
+   "end_of_engineering_support": "2023-07-02",
+   "end_of_support": "2025-01-02",
+   "notice_published": "2020-07-06T07:09:21-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 6.0"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "7.0",
+   "release": "2022-07-04",
+   "end_of_engineering_support": "2025-07-04",
+   "end_of_support": "2027-01-04",
+   "notice_published": "2022-07-05T06:42:00-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 7.0"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "7.2",
+   "release": "2023-06-12",
+   "end_of_engineering_support": "2026-06-12",
+   "end_of_support": "2027-12-12",
+   "notice_published": "2024-10-01T05:10:19-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 7.2"
+  },
+  {
+   "product": "FortiPortal (Formerly FortiPrivateCloud)",
+   "version": "7.4",
+   "release": "2024-06-12",
+   "end_of_engineering_support": "2027-06-12",
+   "end_of_support": "2028-12-12",
+   "notice_published": "2024-10-01T05:08:48-07:00",
+   "title": "FortiPortal (Formerly FortiPrivateCloud) 7.4"
+  }
+ ]
+}

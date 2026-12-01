@@ -1,0 +1,96 @@
+{
+ "product": "FortiWLC-SD",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiWLC-SD",
+   "version": "6.0",
+   "release": "2013-06-30",
+   "end_of_engineering_support": "2018-03-31",
+   "end_of_support": "2018-09-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 6.0"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "6.1",
+   "release": null,
+   "end_of_engineering_support": "2018-03-31",
+   "end_of_support": "2018-09-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 6.1"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "7.0",
+   "release": "2015-08-31",
+   "end_of_engineering_support": "2020-03-31",
+   "end_of_support": "2020-09-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 7.0"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.0",
+   "release": "2016-09-06",
+   "end_of_engineering_support": "2019-09-06",
+   "end_of_support": "2021-03-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 8.0"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.1",
+   "release": "2016-11-06",
+   "end_of_engineering_support": "2019-11-06",
+   "end_of_support": "2021-05-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 8.1"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.2",
+   "release": "2016-09-23",
+   "end_of_engineering_support": "2019-09-23",
+   "end_of_support": "2021-03-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 8.2"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.3",
+   "release": "2017-04-04",
+   "end_of_engineering_support": "2020-04-04",
+   "end_of_support": "2021-10-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 8.3"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.4",
+   "release": "2018-03-12",
+   "end_of_engineering_support": "2021-03-12",
+   "end_of_support": "2022-09-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 8.4"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.5",
+   "release": "2018-12-05",
+   "end_of_engineering_support": "2021-12-05",
+   "end_of_support": "2023-06-05",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWLC-SD 8.5"
+  },
+  {
+   "product": "FortiWLC-SD",
+   "version": "8.6",
+   "release": "2021-01-06",
+   "end_of_engineering_support": "2024-01-06",
+   "end_of_support": "2025-07-06",
+   "notice_published": "2021-01-12T12:50:19-08:00",
+   "title": "FortiWLC-SD 8.6"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "product": "FortiScan",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiScan",
+   "version": "3.0",
+   "release": "2009-05-28",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-05-28",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiScan 3.0"
+  },
+  {
+   "product": "FortiScan",
+   "version": "3.1",
+   "release": "2009-09-28",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-03-28",
+   "notice_published": "2021-07-23T08:13:42-07:00",
+   "title": "FortiScan 3.1"
+  },
+  {
+   "product": "FortiScan",
+   "version": "4.0",
+   "release": "2010-07-07",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-07-07",
+   "notice_published": "2021-07-23T08:14:02-07:00",
+   "title": "FortiScan 4.0"
+  },
+  {
+   "product": "FortiScan",
+   "version": "4.1",
+   "release": "2010-10-05",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-10-05",
+   "notice_published": "2021-07-23T08:15:14-07:00",
+   "title": "FortiScan 4.1"
+  },
+  {
+   "product": "FortiScan",
+   "version": "4.2",
+   "release": "2012-06-30",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-06-30",
+   "notice_published": "2021-07-23T08:15:23-07:00",
+   "title": "FortiScan 4.2"
+  },
+  {
+   "product": "FortiScan",
+   "version": "4.3",
+   "release": "2012-04-10",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-04-10",
+   "notice_published": "2021-07-23T08:15:33-07:00",
+   "title": "FortiScan 4.3"
+  },
+  {
+   "product": "FortiScan",
+   "version": "5.0",
+   "release": "2013-02-19",
+   "end_of_engineering_support": "2016-02-19",
+   "end_of_support": "2017-08-19",
+   "notice_published": "2021-07-23T08:15:42-07:00",
+   "title": "FortiScan 5.0"
+  },
+  {
+   "product": "FortiScan",
+   "version": "5.1",
+   "release": "2013-08-14",
+   "end_of_engineering_support": "2016-08-14",
+   "end_of_support": "2018-02-14",
+   "notice_published": "2021-07-23T08:15:51-07:00",
+   "title": "FortiScan 5.1"
+  }
+ ]
+}

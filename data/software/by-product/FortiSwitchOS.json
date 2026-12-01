@@ -1,0 +1,150 @@
+{
+ "product": "FortiSwitchOS",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSwitchOS",
+   "version": "1.0",
+   "release": "2011-12-29",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-12-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSwitchOS 1.0"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "2.0",
+   "release": "2013-04-22",
+   "end_of_engineering_support": "2016-04-22",
+   "end_of_support": "2017-10-22",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSwitchOS 2.0"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "3.0",
+   "release": "2014-09-15",
+   "end_of_engineering_support": "2017-09-15",
+   "end_of_support": "2019-03-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSwitchOS 3.0"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "3.2",
+   "release": "2015-02-17",
+   "end_of_engineering_support": "2018-02-17",
+   "end_of_support": "2019-08-17",
+   "notice_published": "2020-04-15T08:30:07-07:00",
+   "title": "FortiSwitchOS 3.2"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "3.3",
+   "release": "2015-07-22",
+   "end_of_engineering_support": "2018-07-22",
+   "end_of_support": "2020-01-22",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSwitchOS 3.3"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "3.4",
+   "release": "2016-03-15",
+   "end_of_engineering_support": "2019-03-15",
+   "end_of_support": "2020-09-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSwitchOS 3.4"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "3.5",
+   "release": "2016-09-13",
+   "end_of_engineering_support": "2019-09-13",
+   "end_of_support": "2021-03-13",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSwitchOS 3.5"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "3.6",
+   "release": "2017-06-06",
+   "end_of_engineering_support": "2020-06-06",
+   "end_of_support": "2021-12-06",
+   "notice_published": "2020-04-15T08:31:08-07:00",
+   "title": "FortiSwitchOS 3.6"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "6.0",
+   "release": "2018-05-31",
+   "end_of_engineering_support": "2021-05-31",
+   "end_of_support": "2022-11-30",
+   "notice_published": "2020-04-15T08:33:31-07:00",
+   "title": "FortiSwitchOS 6.0"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "6.2",
+   "release": "2019-04-16",
+   "end_of_engineering_support": "2022-04-16",
+   "end_of_support": "2023-10-16",
+   "notice_published": "2019-04-30T10:29:40-07:00",
+   "title": "FortiSwitchOS 6.2"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "6.4",
+   "release": "2020-04-02",
+   "end_of_engineering_support": "2023-04-02",
+   "end_of_support": "2024-10-02",
+   "notice_published": "2020-04-03T05:20:02-07:00",
+   "title": "FortiSwitchOS 6.4"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "7.0",
+   "release": "2021-04-15",
+   "end_of_engineering_support": "2024-04-15",
+   "end_of_support": "2025-10-15",
+   "notice_published": "2021-04-16T07:48:37-07:00",
+   "title": "FortiSwitchOS 7.0"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "7.2",
+   "release": "2022-04-13",
+   "end_of_engineering_support": "2025-04-13",
+   "end_of_support": "2026-10-13",
+   "notice_published": "2022-04-14T10:36:16-07:00",
+   "title": "FortiSwitchOS 7.2"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "7.4",
+   "release": "2023-06-02",
+   "end_of_engineering_support": "2026-06-02",
+   "end_of_support": "2027-12-02",
+   "notice_published": "2023-09-08T12:28:54-07:00",
+   "title": "FortiSwitchOS 7.4"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "7.6",
+   "release": "2024-08-13",
+   "end_of_engineering_support": "2027-08-13",
+   "end_of_support": "2029-02-13",
+   "notice_published": "2024-08-13T04:40:20-07:00",
+   "title": "FortiSwitchOS 7.6"
+  },
+  {
+   "product": "FortiSwitchOS",
+   "version": "8.0",
+   "release": "2026-05-15",
+   "end_of_engineering_support": "2029-05-15",
+   "end_of_support": "2030-11-15",
+   "notice_published": "2026-05-19T06:35:09-07:00",
+   "title": "FortiSwitchOS 8.0"
+  }
+ ]
+}

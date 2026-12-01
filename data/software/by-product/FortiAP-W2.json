@@ -1,0 +1,78 @@
+{
+ "product": "FortiAP-W2",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiAP-W2",
+   "version": "5.4",
+   "release": "2017-01-13",
+   "end_of_engineering_support": "2020-01-13",
+   "end_of_support": "2021-07-13",
+   "notice_published": "2022-04-29T05:13:44-07:00",
+   "title": "FortiAP-W2 5.4"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "5.6",
+   "release": "2017-04-21",
+   "end_of_engineering_support": "2020-04-21",
+   "end_of_support": "2021-10-21",
+   "notice_published": "2022-04-29T05:14:46-07:00",
+   "title": "FortiAP-W2 5.6"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "6.0",
+   "release": "2018-05-16",
+   "end_of_engineering_support": "2021-05-16",
+   "end_of_support": "2022-11-16",
+   "notice_published": "2022-04-29T05:16:31-07:00",
+   "title": "FortiAP-W2 6.0"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "6.2",
+   "release": "2019-04-23",
+   "end_of_engineering_support": "2022-04-23",
+   "end_of_support": "2023-10-23",
+   "notice_published": "2022-04-29T05:16:51-07:00",
+   "title": "FortiAP-W2 6.2"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "6.4",
+   "release": "2020-04-14",
+   "end_of_engineering_support": "2023-04-14",
+   "end_of_support": "2026-06-14",
+   "notice_published": "2023-10-04T10:34:45-07:00",
+   "title": "FortiAP-W2 6.4"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "7.0",
+   "release": "2021-04-27",
+   "end_of_engineering_support": "2024-04-27",
+   "end_of_support": "2025-10-27",
+   "notice_published": "2022-04-29T05:11:57-07:00",
+   "title": "FortiAP-W2 7.0"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "7.2",
+   "release": "2022-04-28",
+   "end_of_engineering_support": "2025-04-28",
+   "end_of_support": "2026-10-28",
+   "notice_published": "2022-04-29T05:12:34-07:00",
+   "title": "FortiAP-W2 7.2"
+  },
+  {
+   "product": "FortiAP-W2",
+   "version": "7.4",
+   "release": "2023-06-08",
+   "end_of_engineering_support": "2026-06-08",
+   "end_of_support": "2027-12-08",
+   "notice_published": "2024-09-05T06:39:05-07:00",
+   "title": "FortiAP-W2 7.4"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "product": "FortiGate-One",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiGate-One",
+   "version": "4.2",
+   "release": "2010-05-06",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-05-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiGate-One 4.2"
+  },
+  {
+   "product": "FortiGate-One",
+   "version": "4.3",
+   "release": "2011-11-10",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-11-10",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiGate-One 4.3"
+  }
+ ]
+}

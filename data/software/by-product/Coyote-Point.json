@@ -1,0 +1,60 @@
+{
+ "product": "Coyote Point",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "Coyote Point",
+   "version": "8.5",
+   "release": "2009-06-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-06-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "Coyote Point 8.5"
+  },
+  {
+   "product": "Coyote Point",
+   "version": "8.6",
+   "release": "2010-09-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-09-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "Coyote Point 8.6"
+  },
+  {
+   "product": "Coyote Point",
+   "version": "10.0",
+   "release": "2011-02-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-02-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "Coyote Point 10.0"
+  },
+  {
+   "product": "Coyote Point",
+   "version": "10.1",
+   "release": "2013-05-01",
+   "end_of_engineering_support": "2016-05-01",
+   "end_of_support": "2017-11-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "Coyote Point 10.1"
+  },
+  {
+   "product": "Coyote Point",
+   "version": "10.2",
+   "release": "2013-11-01",
+   "end_of_engineering_support": "2016-11-01",
+   "end_of_support": "2018-05-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "Coyote Point 10.2"
+  },
+  {
+   "product": "Coyote Point",
+   "version": "10.3",
+   "release": "2014-11-10",
+   "end_of_engineering_support": "2017-11-10",
+   "end_of_support": "2019-05-10",
+   "notice_published": "2020-11-05T06:25:47-08:00",
+   "title": "Coyote Point 10.3"
+  }
+ ]
+}

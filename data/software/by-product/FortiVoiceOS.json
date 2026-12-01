@@ -1,0 +1,123 @@
+{
+ "product": "FortiVoiceOS",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiVoiceOS",
+   "version": "2.0",
+   "release": "2013-02-06",
+   "end_of_engineering_support": "2016-02-06",
+   "end_of_support": "2017-08-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoiceOS 2.0"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "2.1",
+   "release": "2013-02-06",
+   "end_of_engineering_support": "2016-02-06",
+   "end_of_support": "2017-08-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoiceOS 2.1"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "2.2",
+   "release": "2013-10-18",
+   "end_of_engineering_support": "2016-10-18",
+   "end_of_support": "2018-04-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoiceOS 2.2"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "3.0",
+   "release": "2014-03-11",
+   "end_of_engineering_support": "2017-03-11",
+   "end_of_support": "2018-09-11",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoiceOS 3.0"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "4.0",
+   "release": "2015-02-13",
+   "end_of_engineering_support": "2018-02-13",
+   "end_of_support": "2019-08-13",
+   "notice_published": "2020-11-05T06:44:57-08:00",
+   "title": "FortiVoiceOS 4.0"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "5.0",
+   "release": "2015-08-18",
+   "end_of_engineering_support": "2018-08-18",
+   "end_of_support": "2020-02-18",
+   "notice_published": "2020-11-05T06:46:18-08:00",
+   "title": "FortiVoiceOS 5.0"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "5.3",
+   "release": "2016-07-13",
+   "end_of_engineering_support": "2019-07-13",
+   "end_of_support": "2021-01-13",
+   "notice_published": "2020-11-05T06:46:35-08:00",
+   "title": "FortiVoiceOS 5.3"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "6.0",
+   "release": "2019-08-08",
+   "end_of_engineering_support": "2022-08-08",
+   "end_of_support": "2024-02-08",
+   "notice_published": "2020-11-05T06:47:17-08:00",
+   "title": "FortiVoiceOS 6.0"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "6.4",
+   "release": "2020-09-10",
+   "end_of_engineering_support": "2023-09-10",
+   "end_of_support": "2025-03-10",
+   "notice_published": "2020-11-05T06:48:40-08:00",
+   "title": "FortiVoiceOS 6.4"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "7.0",
+   "release": "2023-07-27",
+   "end_of_engineering_support": "2026-07-27",
+   "end_of_support": "2028-01-27",
+   "notice_published": "2024-01-02T12:13:37-08:00",
+   "title": "FortiVoiceOS 7.0"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "7.2",
+   "release": "2024-12-19",
+   "end_of_engineering_support": "2027-12-19",
+   "end_of_support": "2029-06-19",
+   "notice_published": "2024-12-20T08:13:03-08:00",
+   "title": "FortiVoiceOS 7.2"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "7.4",
+   "release": "2025-12-18",
+   "end_of_engineering_support": "2028-12-18",
+   "end_of_support": "2030-06-18",
+   "notice_published": "2026-10-13T13:14:51-07:00",
+   "title": "FortiVoiceOS 7.4"
+  },
+  {
+   "product": "FortiVoiceOS",
+   "version": "8.0",
+   "release": "2026-07-06",
+   "end_of_engineering_support": "2029-07-06",
+   "end_of_support": "2031-01-06",
+   "notice_published": "2026-07-06T12:29:34-07:00",
+   "title": "FortiVoiceOS 8.0"
+  }
+ ]
+}

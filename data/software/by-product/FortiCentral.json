@@ -1,0 +1,132 @@
+{
+ "product": "FortiCentral",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiCentral",
+   "version": "1.0",
+   "release": "2014-11-28",
+   "end_of_engineering_support": "2017-11-28",
+   "end_of_support": "2019-05-28",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.0"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.1",
+   "release": "2015-03-02",
+   "end_of_engineering_support": "2018-03-02",
+   "end_of_support": "2019-09-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.1"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.2",
+   "release": "2015-07-06",
+   "end_of_engineering_support": "2018-07-06",
+   "end_of_support": "2020-01-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.2"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.3",
+   "release": "2016-02-17",
+   "end_of_engineering_support": "2019-02-17",
+   "end_of_support": "2020-08-17",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.3"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.4",
+   "release": "2016-06-09",
+   "end_of_engineering_support": "2019-06-09",
+   "end_of_support": "2020-12-09",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.4"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.5",
+   "release": "2016-12-21",
+   "end_of_engineering_support": "2019-12-21",
+   "end_of_support": "2021-06-21",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.5"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.6",
+   "release": "2017-04-21",
+   "end_of_engineering_support": "2020-04-21",
+   "end_of_support": "2021-10-21",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.6"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.7",
+   "release": "2018-02-09",
+   "end_of_engineering_support": "2021-02-09",
+   "end_of_support": "2022-08-09",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCentral 1.7"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.8",
+   "release": "2019-01-30",
+   "end_of_engineering_support": "2022-01-30",
+   "end_of_support": "2023-07-30",
+   "notice_published": "2019-06-18T11:13:47-07:00",
+   "title": "FortiCentral 1.8"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "1.9",
+   "release": "2019-05-31",
+   "end_of_engineering_support": "2022-05-31",
+   "end_of_support": "2023-11-30",
+   "notice_published": "2019-06-18T11:14:38-07:00",
+   "title": "FortiCentral 1.9"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "6.0",
+   "release": "2020-03-12",
+   "end_of_engineering_support": "2023-03-12",
+   "end_of_support": "2024-09-12",
+   "notice_published": "2020-03-13T06:07:39-07:00",
+   "title": "FortiCentral 6.0"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "6.4",
+   "release": "2021-07-26",
+   "end_of_engineering_support": "2024-07-26",
+   "end_of_support": "2026-01-26",
+   "notice_published": "2021-07-27T05:27:01-07:00",
+   "title": "FortiCentral 6.4"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "7.4",
+   "release": "2026-04-23",
+   "end_of_engineering_support": "2029-04-23",
+   "end_of_support": "2030-10-23",
+   "notice_published": "2026-04-23T12:09:02-07:00",
+   "title": "FortiCentral 7.4"
+  },
+  {
+   "product": "FortiCentral",
+   "version": "7.6",
+   "release": "2026-11-26",
+   "end_of_engineering_support": "2029-11-26",
+   "end_of_support": "2031-05-26",
+   "notice_published": "2026-11-27T04:56:51-08:00",
+   "title": "FortiCentral 7.6"
+  }
+ ]
+}

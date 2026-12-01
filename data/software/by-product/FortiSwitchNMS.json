@@ -1,0 +1,15 @@
+{
+ "product": "FortiSwitchNMS",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSwitchNMS",
+   "version": "1.13",
+   "release": "2025-08-28",
+   "end_of_engineering_support": "2028-08-28",
+   "end_of_support": "2030-02-28",
+   "notice_published": "2026-10-13T22:21:12-07:00",
+   "title": "FortiSwitchNMS 1.13"
+  }
+ ]
+}

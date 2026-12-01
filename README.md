@@ -1,67 +1,78 @@
 # fortinet-eol
 
-Fortinet hardware end-of-life dates, parsed from Fortinet's official
-[Product Lifecycle (Hardware) RSS feed](https://support.fortinet.com/rss/Hardware.xml)
-into clean JSON and CSV. A GitHub Action refreshes it every Monday and commits only
-when Fortinet's data changes.
+Fortinet product lifecycle dates for hardware, software and services, parsed from
+Fortinet's official RSS feeds into clean JSON and CSV. A GitHub Action refreshes all
+three every Monday and commits only when Fortinet's data changes.
 
-## Files
+| Dataset | Source feed | What it covers | Dates |
+|---|---|---|---|
+| `hardware` | [Hardware.xml](https://support.fortinet.com/rss/Hardware.xml) | Appliances, models, accessories, transceivers (about 1,500) | End of Order, Last Service Extension, End of Support, Last Supported Software |
+| `software` | [Software.xml](https://support.fortinet.com/rss/Software.xml) | OS and application releases by major.minor version: FortiOS 7.4, FortiManager 7.6, FortiSwitchOS 7.2 (about 770) | Release, End of Engineering Support, End of Support |
+| `services` | [Services.xml](https://support.fortinet.com/rss/Services.xml) | Subscriptions, bundles, licenses, cloud and professional services (about 160) | End of Order, Last Service Extension, End of Support |
 
-| File | What it is |
-|---|---|
-| `data/hardware_eol.json` | Every model (about 1,500), plus feed metadata |
-| `data/hardware_eol.csv` | Same rows for Excel or Sheets |
-| `data/categories.json` | Start here: every product family, its record count and which file(s) to read |
-| `data/by-category/<Family>.json` | One small file per family (FortiSwitch, FortiAP, FortiAnalyzer, ...) |
-| `data/by-category/FortiGate/*.json` | FortiGate is split by model number: `entry-level` (1-99), `mid-range` (100-999), `high-end` (1000+), `other` (VM, no number) |
-| `scripts/parse_eol.py` | The parser (Python standard library only) |
+## Layout
+
+```
+data/
+  index.json                         start here: the three datasets and their index files
+  hardware/
+    index.json                       families, files, and filed_elsewhere
+    by-category/<Family>.json        one file per family (FortiSwitch, FortiAP, ...)
+    by-category/FortiGate/<tier>.json  entry-level (1-99), mid-range (100-999), high-end (1000+), other (VM)
+    all.json, all.csv                every hardware record
+  software/
+    index.json                       products, latest version listed, files
+    by-product/<Product>.json        every version of one product (FortiOS.json, FortiManager.json, ...)
+    all.json, all.csv
+  services/
+    index.json
+    services.json                    every service record (one small file)
+    all.json, all.csv
+scripts/parse_eol.py                 the parser (Python standard library only)
+```
 
 ## Record fields
 
-| Field | Meaning |
-|---|---|
-| `model` | Model or SKU, cleaned (extra spaces and `#1` revision suffixes removed) |
-| `category` | Fortinet's product family label |
-| `end_of_order` | Last day to order (EOO), `YYYY-MM-DD` |
-| `last_service_extension` | Last day to buy or extend a support contract |
-| `end_of_support` | End of support (EOS), `YYYY-MM-DD` |
-| `last_supported_software` | Last supported OS version when Fortinet lists one, else `null` |
-| `notice_published` | When Fortinet published the notice (ISO 8601) |
-| `title_raw` | The title exactly as it appears in the feed |
+**Hardware**: `model`, `category`, `end_of_order`, `last_service_extension`,
+`end_of_support`, `last_supported_software`, `notice_published`, `title_raw`
 
-Missing values (`N/A` in the feed) are `null` in JSON and empty in CSV.
+**Software**: `product`, `version` (major.minor), `release`, `end_of_engineering_support`,
+`end_of_support`, `notice_published`, `title`
+
+**Services**: `name`, `category`, `end_of_order`, `last_service_extension`,
+`end_of_support`, `notice_published`, `title_raw`
+
+Dates are `YYYY-MM-DD`. Missing values (`N/A` in the feed) are `null` in JSON and empty in CSV.
 
 ## Notes for AI agents
 
-- Don't load `hardware_eol.json` whole. Read `data/categories.json` (about 13 KB),
-  find the family, and open only the file it lists.
-- Check `filed_elsewhere` in `categories.json` first. Fortinet files some models
-  under a family their name doesn't suggest (FortiSwitch-5203B is under FortiGate,
-  FortiAP-U models under ControllerWireless). It maps each of those models to its file.
-- If a model still isn't found, search `hardware_eol.csv` before saying it isn't
-  listed. With a shell: `curl -fsSL <raw URL>/hardware_eol.csv | grep -i "<model>"`.
-- Any family too big for one read (over 40K characters, currently only FortiGate) is
-  split by model number. Pick the tier that contains the model's number: FortiGate-60F
-  is 60, so `entry-level`. FortiWiFi and FortiGate-Rugged models are in the FortiGate tiers.
-- Raw URLs: `https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/<file>`
-- Model names follow Fortinet's naming, e.g. `FortiGate-100F`, `FortiSwitch-1048E`,
-  `FortiAP-231F`. Variants such as `-USG`, `-LENC`, `-DC` are separate records.
-- Status is not stored. Compare the dates to today: on or after `end_of_order` means
-  end of sale; on or after `end_of_support` means unsupported.
-- If a model isn't anywhere in the data, it isn't in Fortinet's lifecycle feed. Don't
-  conclude it's orderable; confirm on the Fortinet Support portal.
-- When Fortinet reissues a notice for a model, the newest notice is kept.
+- Raw URLs: `https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/<path>`
+- Read `data/index.json`, then the dataset's `index.json`, then only the one file it
+  points to. Don't load `all.json` for a lookup.
+- **Hardware:** check `filed_elsewhere` in `hardware/index.json` first. Fortinet files some
+  models under a family their name doesn't suggest (FortiSwitch-5203B is under FortiGate).
+  FortiWiFi and FortiGate-Rugged models are in the FortiGate tier files.
+- **Software:** lifecycle is per major.minor release, not per patch. FortiOS 7.4.8 follows
+  the FortiOS 7.4 dates. FortiGate firmware is `FortiOS`, FortiSwitch firmware is
+  `FortiSwitchOS`, and FortiClient is split by platform.
+- **Services:** names are free text, so read `services/services.json` and search by keyword.
+- **Not found:** search the dataset's `all.csv` before saying an item isn't listed.
+  With a shell: `curl -fsSL <raw URL>/hardware/all.csv | grep -i "<term>"`.
+  If it's still missing, it isn't in Fortinet's feed. Don't conclude anything about its
+  status; confirm on the Fortinet Support portal.
+- Status isn't stored. Compare the dates to today's date.
+- When Fortinet reissues a notice, the newest one is kept.
 
 ## Schedule
 
-`.github/workflows/update-eol.yml` runs every Monday at 10:17 UTC and can be started
-by hand from the Actions tab (**Run workflow**). Each run writes a summary of new,
-changed and removed models to the run page and to the commit message. If the feed
-returns fewer than 500 records, the run fails without touching the data.
+`.github/workflows/update-eol.yml` runs every Monday at 10:17 UTC and can be started by
+hand from the Actions tab (**Run workflow**). Each run lists new, changed and removed
+items per dataset on the run page and in the commit message. If any feed returns far
+fewer records than expected, the run fails without touching the data.
 
 ## Run locally
 
 ```bash
-python3 scripts/parse_eol.py                       # fetch the live feed
-python3 scripts/parse_eol.py --input Hardware.xml  # parse a saved copy
+python3 scripts/parse_eol.py                        # fetch all three feeds
+python3 scripts/parse_eol.py --input-dir saved/     # parse Hardware.xml, Software.xml, Services.xml from a folder
 ```

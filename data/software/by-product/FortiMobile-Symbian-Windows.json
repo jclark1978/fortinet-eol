@@ -1,0 +1,15 @@
+{
+ "product": "FortiMobile (Symbian/Windows)",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiMobile (Symbian/Windows)",
+   "version": null,
+   "release": null,
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-12-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMobile (Symbian/Windows)"
+  }
+ ]
+}

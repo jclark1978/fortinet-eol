@@ -1,0 +1,42 @@
+{
+ "product": "FortiInsight",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiInsight",
+   "version": "6.2",
+   "release": "2020-09-14",
+   "end_of_engineering_support": "2023-09-14",
+   "end_of_support": "2025-03-14",
+   "notice_published": "2021-02-05T01:14:23-08:00",
+   "title": "FortiInsight 6.2"
+  },
+  {
+   "product": "FortiInsight",
+   "version": "6.4",
+   "release": "2021-02-04",
+   "end_of_engineering_support": "2024-02-04",
+   "end_of_support": "2025-08-04",
+   "notice_published": "2022-05-25T01:16:06-07:00",
+   "title": "FortiInsight 6.4"
+  },
+  {
+   "product": "FortiInsight",
+   "version": "6.6",
+   "release": "2021-04-05",
+   "end_of_engineering_support": "2024-04-05",
+   "end_of_support": "2025-10-05",
+   "notice_published": "2022-05-25T01:15:42-07:00",
+   "title": "FortiInsight 6.6"
+  },
+  {
+   "product": "FortiInsight",
+   "version": "7.0",
+   "release": "2021-10-26",
+   "end_of_engineering_support": "2024-10-26",
+   "end_of_support": "2026-04-26",
+   "notice_published": "2022-05-25T01:15:28-07:00",
+   "title": "FortiInsight 7.0"
+  }
+ ]
+}

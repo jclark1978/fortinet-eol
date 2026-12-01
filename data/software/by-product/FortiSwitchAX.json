@@ -1,0 +1,60 @@
+{
+ "product": "FortiSwitchAX",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSwitchAX",
+   "version": "2.3",
+   "release": "2023-08-01",
+   "end_of_engineering_support": "2026-08-01",
+   "end_of_support": "2028-02-01",
+   "notice_published": "2026-01-30T05:23:02-08:00",
+   "title": "FortiSwitchAX 2.3"
+  },
+  {
+   "product": "FortiSwitchAX",
+   "version": "2.5",
+   "release": "2024-05-22",
+   "end_of_engineering_support": "2027-05-22",
+   "end_of_support": "2028-11-22",
+   "notice_published": "2026-01-30T05:24:42-08:00",
+   "title": "FortiSwitchAX 2.5"
+  },
+  {
+   "product": "FortiSwitchAX",
+   "version": "2.7",
+   "release": "2025-09-30",
+   "end_of_engineering_support": "2028-09-30",
+   "end_of_support": "2030-03-30",
+   "notice_published": "2026-02-24T11:21:46-08:00",
+   "title": "FortiSwitchAX 2.7"
+  },
+  {
+   "product": "FortiSwitchAX",
+   "version": "2.8",
+   "release": "2026-01-22",
+   "end_of_engineering_support": "2029-01-22",
+   "end_of_support": "2030-07-22",
+   "notice_published": "2026-02-24T11:22:09-08:00",
+   "title": "FortiSwitchAX 2.8"
+  },
+  {
+   "product": "FortiSwitchAX",
+   "version": "12.1",
+   "release": "2023-08-01",
+   "end_of_engineering_support": "2026-08-01",
+   "end_of_support": "2028-02-01",
+   "notice_published": "2026-01-30T05:22:48-08:00",
+   "title": "FortiSwitchAX 12.1"
+  },
+  {
+   "product": "FortiSwitchAX",
+   "version": "12.2",
+   "release": "2025-09-30",
+   "end_of_engineering_support": "2028-09-30",
+   "end_of_support": "2030-03-30",
+   "notice_published": "2026-02-24T11:22:58-08:00",
+   "title": "FortiSwitchAX 12.2"
+  }
+ ]
+}

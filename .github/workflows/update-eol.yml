@@ -1,4 +1,4 @@
-name: Update Fortinet hardware EOL data
+name: Update Fortinet lifecycle data
 
 on:
   schedule:
@@ -29,12 +29,12 @@ jobs:
       - name: Commit if data changed
         run: |
           {
-            echo "## Fortinet hardware EOL update"
+            echo "## Fortinet lifecycle update"
             echo
             cat "$RUNNER_TEMP/changes.md"
           } >> "$GITHUB_STEP_SUMMARY"
 
-          git add data
+          git add -A data
           if git diff --cached --quiet; then
             echo "No changes in the feed this week." | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
@@ -43,7 +43,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           {
-            echo "Update hardware EOL data ($(date -u +%Y-%m-%d))"
+            echo "Update Fortinet lifecycle data ($(date -u +%Y-%m-%d))"
             echo
             head -c 60000 "$RUNNER_TEMP/changes.md"
           } > "$RUNNER_TEMP/msg.txt"

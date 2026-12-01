@@ -1,0 +1,195 @@
+{
+ "product": "FortiAnalyzer",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiAnalyzer",
+   "version": "3.3",
+   "release": "2006-10-02",
+   "end_of_engineering_support": null,
+   "end_of_support": "2009-10-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 3.3"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "3.4",
+   "release": "2007-01-12",
+   "end_of_engineering_support": null,
+   "end_of_support": "2010-01-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 3.4"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "3.5",
+   "release": "2007-07-12",
+   "end_of_engineering_support": null,
+   "end_of_support": "2010-07-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 3.5"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "3.6",
+   "release": "2008-02-04",
+   "end_of_engineering_support": null,
+   "end_of_support": "2011-02-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 3.6"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "3.7",
+   "release": "2008-08-06",
+   "end_of_engineering_support": null,
+   "end_of_support": "2011-08-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 3.7"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "4.0",
+   "release": "2009-02-25",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-02-25",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 4.0"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "4.1",
+   "release": "2009-08-24",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-08-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 4.1"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "4.2",
+   "release": "2010-04-07",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-04-07",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 4.2"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "4.3",
+   "release": "2011-06-30",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-06-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 4.3"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "5.0",
+   "release": "2012-11-01",
+   "end_of_engineering_support": "2015-11-01",
+   "end_of_support": "2017-05-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 5.0"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "5.2",
+   "release": "2014-09-04",
+   "end_of_engineering_support": "2017-09-04",
+   "end_of_support": "2019-03-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 5.2"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "5.4",
+   "release": "2016-02-17",
+   "end_of_engineering_support": "2019-02-17",
+   "end_of_support": "2020-08-17",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 5.4"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "5.6",
+   "release": "2017-07-27",
+   "end_of_engineering_support": "2020-07-27",
+   "end_of_support": "2022-01-27",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 5.6"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "6.0",
+   "release": "2018-04-18",
+   "end_of_engineering_support": "2021-04-18",
+   "end_of_support": "2022-10-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAnalyzer 6.0"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "6.2",
+   "release": "2019-04-11",
+   "end_of_engineering_support": "2022-04-11",
+   "end_of_support": "2023-10-11",
+   "notice_published": "2019-04-30T10:26:46-07:00",
+   "title": "FortiAnalyzer 6.2"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "6.4",
+   "release": "2020-04-09",
+   "end_of_engineering_support": "2023-04-09",
+   "end_of_support": "2024-10-09",
+   "notice_published": "2024-12-16T06:55:16-08:00",
+   "title": "FortiAnalyzer 6.4"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "7.0",
+   "release": "2021-04-22",
+   "end_of_engineering_support": "2024-04-22",
+   "end_of_support": "2025-10-22",
+   "notice_published": "2021-04-23T08:54:59-07:00",
+   "title": "FortiAnalyzer 7.0"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "7.2",
+   "release": "2022-04-11",
+   "end_of_engineering_support": "2025-04-11",
+   "end_of_support": "2026-10-11",
+   "notice_published": "2024-12-16T06:55:33-08:00",
+   "title": "FortiAnalyzer 7.2"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "7.4",
+   "release": "2023-05-15",
+   "end_of_engineering_support": "2027-05-15",
+   "end_of_support": "2028-11-15",
+   "notice_published": "2026-03-27T11:40:02-07:00",
+   "title": "FortiAnalyzer 7.4"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "7.6",
+   "release": "2024-07-29",
+   "end_of_engineering_support": "2028-07-29",
+   "end_of_support": "2030-01-29",
+   "notice_published": "2026-06-10T14:59:36-07:00",
+   "title": "FortiAnalyzer 7.6"
+  },
+  {
+   "product": "FortiAnalyzer",
+   "version": "8.0",
+   "release": "2026-04-21",
+   "end_of_engineering_support": "2029-04-21",
+   "end_of_support": "2030-10-21",
+   "notice_published": "2026-04-21T11:06:26-07:00",
+   "title": "FortiAnalyzer 8.0"
+  }
+ ]
+}

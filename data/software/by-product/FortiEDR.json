@@ -1,0 +1,33 @@
+{
+ "product": "FortiEDR",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiEDR",
+   "version": "4.0",
+   "release": "2019-11-01",
+   "end_of_engineering_support": "2022-11-01",
+   "end_of_support": "2024-05-01",
+   "notice_published": "2020-07-28T07:32:43-07:00",
+   "title": "FortiEDR 4.0"
+  },
+  {
+   "product": "FortiEDR",
+   "version": "5.0",
+   "release": "2020-11-01",
+   "end_of_engineering_support": "2023-11-01",
+   "end_of_support": "2025-05-01",
+   "notice_published": "2022-08-12T10:20:49-07:00",
+   "title": "FortiEDR 5.0"
+  },
+  {
+   "product": "FortiEDR",
+   "version": "6.0",
+   "release": "2023-05-31",
+   "end_of_engineering_support": "2026-05-31",
+   "end_of_support": "2027-11-30",
+   "notice_published": "2023-06-02T07:38:38-07:00",
+   "title": "FortiEDR 6.0"
+  }
+ ]
+}

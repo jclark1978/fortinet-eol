@@ -1,0 +1,231 @@
+{
+ "product": "FortiTester",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiTester",
+   "version": "2.4",
+   "release": "2015-08-21",
+   "end_of_engineering_support": "2018-08-21",
+   "end_of_support": "2020-02-21",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 2.4"
+  },
+  {
+   "product": "FortiTester",
+   "version": "2.5",
+   "release": "2016-03-15",
+   "end_of_engineering_support": "2019-03-15",
+   "end_of_support": "2020-09-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 2.5"
+  },
+  {
+   "product": "FortiTester",
+   "version": "2.6",
+   "release": "2016-06-29",
+   "end_of_engineering_support": "2019-06-29",
+   "end_of_support": "2020-12-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 2.6"
+  },
+  {
+   "product": "FortiTester",
+   "version": "2.7",
+   "release": "2016-09-02",
+   "end_of_engineering_support": "2019-09-02",
+   "end_of_support": "2021-03-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 2.7"
+  },
+  {
+   "product": "FortiTester",
+   "version": "2.8",
+   "release": "2016-12-22",
+   "end_of_engineering_support": "2019-12-22",
+   "end_of_support": "2021-06-22",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 2.8"
+  },
+  {
+   "product": "FortiTester",
+   "version": "2.9",
+   "release": "2017-03-17",
+   "end_of_engineering_support": "2020-03-17",
+   "end_of_support": "2021-09-17",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 2.9"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.0",
+   "release": "2017-06-26",
+   "end_of_engineering_support": "2020-06-26",
+   "end_of_support": "2021-12-26",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 3.0"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.1",
+   "release": "2017-09-15",
+   "end_of_engineering_support": "2020-09-15",
+   "end_of_support": "2022-03-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 3.1"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.2",
+   "release": "2018-01-04",
+   "end_of_engineering_support": "2021-01-04",
+   "end_of_support": "2022-07-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 3.2"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.3",
+   "release": "2018-05-15",
+   "end_of_engineering_support": "2021-05-15",
+   "end_of_support": "2022-11-15",
+   "notice_published": "2020-04-15T08:31:32-07:00",
+   "title": "FortiTester 3.3"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.4",
+   "release": "2018-11-13",
+   "end_of_engineering_support": "2021-11-13",
+   "end_of_support": "2023-05-13",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiTester 3.4"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.5",
+   "release": "2019-04-16",
+   "end_of_engineering_support": "2022-04-16",
+   "end_of_support": "2023-10-16",
+   "notice_published": "2020-10-28T07:20:49-07:00",
+   "title": "FortiTester 3.5"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.6",
+   "release": "2019-07-16",
+   "end_of_engineering_support": "2022-07-16",
+   "end_of_support": "2024-01-16",
+   "notice_published": "2020-10-28T07:21:09-07:00",
+   "title": "FortiTester 3.6"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.7",
+   "release": "2019-12-10",
+   "end_of_engineering_support": "2022-12-10",
+   "end_of_support": "2024-06-10",
+   "notice_published": "2020-10-28T07:21:29-07:00",
+   "title": "FortiTester 3.7"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.8",
+   "release": "2020-02-12",
+   "end_of_engineering_support": "2023-02-12",
+   "end_of_support": "2024-08-12",
+   "notice_published": "2020-10-28T07:21:51-07:00",
+   "title": "FortiTester 3.8"
+  },
+  {
+   "product": "FortiTester",
+   "version": "3.9",
+   "release": "2020-05-18",
+   "end_of_engineering_support": "2023-05-18",
+   "end_of_support": "2024-11-18",
+   "notice_published": "2020-10-28T07:22:15-07:00",
+   "title": "FortiTester 3.9"
+  },
+  {
+   "product": "FortiTester",
+   "version": "4.0",
+   "release": "2020-08-20",
+   "end_of_engineering_support": "2023-08-20",
+   "end_of_support": "2025-02-20",
+   "notice_published": "2020-10-28T07:22:31-07:00",
+   "title": "FortiTester 4.0"
+  },
+  {
+   "product": "FortiTester",
+   "version": "4.1",
+   "release": "2020-11-24",
+   "end_of_engineering_support": "2023-11-24",
+   "end_of_support": "2025-05-24",
+   "notice_published": "2020-11-25T01:20:24-08:00",
+   "title": "FortiTester 4.1"
+  },
+  {
+   "product": "FortiTester",
+   "version": "4.2",
+   "release": "2021-04-26",
+   "end_of_engineering_support": "2024-04-26",
+   "end_of_support": "2025-10-26",
+   "notice_published": "2021-04-27T01:13:43-07:00",
+   "title": "FortiTester 4.2"
+  },
+  {
+   "product": "FortiTester",
+   "version": "7.0",
+   "release": "2021-08-13",
+   "end_of_engineering_support": "2024-08-13",
+   "end_of_support": "2026-02-13",
+   "notice_published": "2021-08-16T06:54:21-07:00",
+   "title": "FortiTester 7.0"
+  },
+  {
+   "product": "FortiTester",
+   "version": "7.1",
+   "release": "2021-12-21",
+   "end_of_engineering_support": "2024-12-21",
+   "end_of_support": "2026-06-21",
+   "notice_published": "2022-01-04T08:48:02-08:00",
+   "title": "FortiTester 7.1"
+  },
+  {
+   "product": "FortiTester",
+   "version": "7.2",
+   "release": "2022-09-01",
+   "end_of_engineering_support": "2025-09-01",
+   "end_of_support": "2027-03-01",
+   "notice_published": "2022-09-02T08:36:40-07:00",
+   "title": "FortiTester 7.2"
+  },
+  {
+   "product": "FortiTester",
+   "version": "7.3",
+   "release": "2023-07-04",
+   "end_of_engineering_support": "2026-07-04",
+   "end_of_support": "2028-01-04",
+   "notice_published": "2023-07-04T12:00:15-07:00",
+   "title": "FortiTester 7.3"
+  },
+  {
+   "product": "FortiTester",
+   "version": "7.4",
+   "release": "2024-03-04",
+   "end_of_engineering_support": "2027-03-04",
+   "end_of_support": "2028-09-04",
+   "notice_published": "2024-03-04T11:41:54-08:00",
+   "title": "FortiTester 7.4"
+  },
+  {
+   "product": "FortiTester",
+   "version": "7.6",
+   "release": "2025-09-15",
+   "end_of_engineering_support": "2028-09-15",
+   "end_of_support": "2030-03-15",
+   "notice_published": "2025-09-15T11:05:29-07:00",
+   "title": "FortiTester 7.6"
+  }
+ ]
+}

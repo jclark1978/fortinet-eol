@@ -1,0 +1,158 @@
+name,category,end_of_order,last_service_extension,end_of_support,notice_published,title_raw
+Linksys HomeWork SKU,cFOS,2025-10-29,2025-10-29,2026-10-29,2025-07-31T00:10:56-07:00,Linksys HomeWork SKU
+Meru-Licenses,ControllerWireless,2020-04-14,2020-04-14,2021-04-14,2020-01-20T16:28:39-08:00,Meru-Licenses
+FortiGSLB CLoud,FortiADC,2025-03-31,2025-03-31,2026-03-31,2024-12-31T06:15:54-08:00,FortiGSLB CLoud
+FortiCloud Premium License,FortiCare,2025-10-05,2025-10-05,2026-10-05,2025-07-18T13:47:58-07:00,FortiCloud Premium License
+FortiFlex_Points,FortiCare,2027-01-29,2027-01-29,2028-01-29,2026-10-31T00:10:05-07:00,FortiFlex_Points
+FortiCASB,FortiCASB,2026-11-01,2026-11-01,2026-11-01,2026-09-08T16:54:44-07:00,FortiCASB
+FortiCASB_Legacy,FortiCASB,2020-01-29,2020-01-29,2021-01-29,2026-09-08T16:54:52-07:00,FortiCASB_Legacy
+FortiCASB_SaaS_Protection,FortiCASB,2026-12-13,2026-12-13,2027-12-13,2026-09-14T00:10:18-07:00,FortiCASB_SaaS_Protection
+FortiClient,FortiClient,2021-05-13,2021-05-13,2022-05-13,2023-06-06T17:34:57-07:00,FortiClient
+FortiClient License (on-prem ems) (25/500/10000),FortiClient,2022-08-09,2022-08-09,2023-08-09,2022-05-11T15:07:19-07:00,FortiClient License (on-prem ems) (25/500/10000)
+FortiClient License Bundle,FortiClient,2023-10-12,2023-10-12,2024-10-12,2023-07-14T06:15:49-07:00,FortiClient License Bundle
+FortiClient-25,FortiClient,2021-10-21,2021-10-21,2022-10-21,2021-07-23T06:15:51-07:00,FortiClient-25
+FortiClient-User-Pack-License,FortiClient,2023-04-23,2023-04-23,2024-04-23,2023-01-23T06:15:24-08:00,FortiClient-User-Pack-License
+FortiTrust - ZTNA,FortiClient,2026-02-01,2026-02-01,2027-02-01,2025-11-03T00:11:01-08:00,FortiTrust - ZTNA
+FortiCloud Multi-Tenancy Account,FortiCloud,2024-12-19,2024-12-19,2025-12-19,2024-09-20T06:15:44-07:00,FortiCloud Multi-Tenancy Account
+FortiEdge-FAP-Transition-to-FortiManagement,FortiCloud,2026-12-06,2026-12-06,2027-12-06,2026-09-07T00:10:27-07:00,FortiEdge-FAP-Transition-to-FortiManagement
+FortiDATA-VM,FortiDATA,2026-07-30,2026-07-30,2027-07-30,2026-07-16T15:31:01-07:00,FortiDATA-VM
+FortiDeceptor-MGMT,FortiDeceptor,2023-04-01,2023-04-01,2024-04-01,2023-01-01T06:15:13-08:00,FortiDeceptor-MGMT
+FortiDevice_Cloud,FortiDevice,2026-08-30,2026-08-30,2027-08-30,2026-07-17T13:34:50-07:00,FortiDevice_Cloud
+FortiDevSec,FortiDevSec,2025-06-28,2025-06-28,2026-06-28,2025-03-30T00:10:48-07:00,FortiDevSec
+FortiDevSec SaaS,FortiDevSec,2025-09-25,2025-09-25,2026-09-25,2025-06-27T00:10:44-07:00,FortiDevSec SaaS
+FortiEDR License Bundles,FortiEDR,2023-04-02,2023-04-02,2024-04-02,2023-01-02T06:15:08-08:00,FortiEDR License Bundles
+FortiEDR-Repository-Storage,FortiEDR,2024-09-08,2024-09-08,2025-09-08,2025-04-11T11:34:18-07:00,FortiEDR-Repository-Storage
+FortiExtender Cloud License,FortiExtender,2026-12-06,2026-12-06,2027-12-06,2026-09-07T00:10:27-07:00,FortiExtender Cloud License
+FortiFlex Prepaid Points SKUs,FortiGate,2025-09-29,2025-09-29,2026-09-29,2026-01-15T12:53:40-08:00,FortiFlex Prepaid Points SKUs
+FortiGate-1100E-USG,FortiGate,2026-09-13,2026-09-13,2027-09-13,2026-06-15T00:10:45-07:00,FortiGate-1100E-USG
+FortiGate-Cloud-IOC-Legacy,FortiGate,2026-03-01,2026-03-01,2027-03-01,2025-12-01T00:10:53-08:00,FortiGate-Cloud-IOC-Legacy
+Hyperscale Firewall License,FortiGate,2022-11-24,2022-11-24,2023-11-24,2022-08-26T06:15:30-07:00,Hyperscale Firewall License
+Hyperscale Firewall License for FG180XF and FG260XKF,FortiGate,2022-11-24,2022-11-24,2023-11-24,2022-08-26T06:15:30-07:00,Hyperscale Firewall License for FG180XF and FG260XKF
+FortiGate CNF (Cloud Native Firewall as a Service) BYOL,FortiGateCNF,2026-06-22,2026-06-22,2027-06-22,2026-03-30T10:04:47-07:00,FortiGate CNF (Cloud Native Firewall as a Service) BYOL
+FortiGuest,FortiGuest,2025-12-31,2025-12-31,2026-12-31,2026-06-29T13:53:07-07:00,FortiGuest
+FortiInsight Core,FortiInsight,2022-04-04,2022-04-04,2023-04-04,2022-01-04T06:15:50-08:00,FortiInsight Core
+FortiUEBA,FortiInsight,2022-04-04,2022-04-04,2023-04-04,2022-05-26T09:52:03-07:00,FortiUEBA
+FortiMail AI Image Classification - re-bundle and remove unused SKUs,FortiMail,2026-02-01,2026-02-01,2027-02-01,2025-11-03T00:11:01-08:00,FortiMail AI Image Classification - re-bundle and remove unused SKUs
+FortiMail Cloud Advanced features bundle with Cloud API,FortiMail,2026-02-01,2026-02-01,2027-02-01,2025-11-03T00:11:01-08:00,FortiMail Cloud Advanced features bundle with Cloud API
+FortiMail-Cloud-VM,FortiMail,2026-02-01,2026-02-01,2027-02-01,2025-11-03T00:11:01-08:00,FortiMail-Cloud-VM
+FortiManager-as-a-Service-Update,FortiManager,2026-07-29,2026-07-29,2027-07-29,2026-04-30T00:10:59-07:00,FortiManager-as-a-Service-Update
+Micro-FortiGuard Server for FortiClient,FortiManager,2020-04-19,2020-04-19,2021-04-19,2023-07-31T08:42:53-07:00,Micro-FortiGuard Server for FortiClient
+FortiMonitor-10,FortiMonitor,2021-10-31,2021-10-31,2022-10-31,2021-08-02T06:15:15-07:00,FortiMonitor-10
+FortiMonitor-10k,FortiMonitor,2021-10-31,2021-10-31,2022-10-31,2021-08-02T06:15:19-07:00,FortiMonitor-10k
+FortiMonitor-2000,FortiMonitor,2021-10-31,2021-10-31,2022-10-31,2021-08-02T06:15:18-07:00,FortiMonitor-2000
+FortiMonitor-25,FortiMonitor,2021-10-31,2021-10-31,2022-10-31,2021-08-02T06:15:16-07:00,FortiMonitor-25
+FortiMonitor-500,FortiMonitor,2021-10-31,2021-10-31,2022-10-31,2021-08-02T06:15:17-07:00,FortiMonitor-500
+FortiNAC Base License 10K,FortiNAC,2024-05-30,2024-05-30,2025-05-30,2024-03-01T06:15:16-08:00,FortiNAC Base License 10K
+FortiNAC Professional Services - Contract Based,FortiNAC,2021-04-15,2021-04-15,2022-04-15,2021-01-15T06:15:04-08:00,FortiNAC Professional Services - Contract Based
+FortiNAC-Perpetual-Licensing-100,FortiNAC,2024-05-30,2024-05-30,2025-05-30,2024-03-01T06:15:17-08:00,FortiNAC-Perpetual-Licensing-100
+FortiNAC-Subscription-SKUs,FortiNAC,2024-05-30,2024-05-30,2025-05-30,2024-03-01T06:15:15-08:00,FortiNAC-Subscription-SKUs
+FortiNAC-Subscriptions-EOO,FortiNAC,2024-08-08,2024-08-08,2025-08-08,2024-05-10T06:15:37-07:00,FortiNAC-Subscriptions-EOO
+FortiNDR Cloud SaaS Throughput,FortiNDRCloud,2026-12-14,2026-12-14,2027-12-14,2026-09-15T00:10:08-07:00,FortiNDR Cloud SaaS Throughput
+FortiNDR_Security_Automation_Service,FortiNDRCloud,2026-12-14,2026-12-14,2027-12-14,2026-09-15T00:10:08-07:00,FortiNDR_Security_Automation_Service
+FortiNDRCloud-3rdParty-LogIngestion,FortiNDRCloud,2025-12-16,2025-12-16,2026-12-16,2025-09-17T00:10:34-07:00,FortiNDRCloud-3rdParty-LogIngestion
+FortiNDRCloud-3rdParty-LogIngestion EPS to GB/day,FortiNDRCloud,2026-12-14,2026-12-14,2027-12-14,2026-09-15T00:10:08-07:00,FortiNDRCloud-3rdParty-LogIngestion EPS to GB/day
+FortiNDRCloud-SaaS,FortiNDRCloud,2025-06-11,2025-06-11,2026-06-11,2025-03-13T00:10:45-07:00,FortiNDRCloud-SaaS
+FortiRecorder-CLM,FortiRecorder/Camera,2026-07-29,2026-07-29,2027-07-29,2026-04-30T00:10:59-07:00,FortiRecorder-CLM
+Consolidated BYOL SKUs,FortiSandbox,2024-12-30,2024-12-30,2025-12-30,2024-10-01T06:15:49-07:00,Consolidated BYOL SKUs
+FortiSandbox Office 2019 License,FortiSandbox,2024-04-07,2024-04-07,2025-04-07,2024-01-08T06:15:38-08:00,FortiSandbox Office 2019 License
+FortiSandbox Upgrade License - No Office,FortiSandbox,2024-12-30,2024-12-30,2025-12-30,2024-10-01T06:15:48-07:00,FortiSandbox Upgrade License - No Office
+FortiSandbox Win11 License,FortiSandbox,2024-03-30,2024-03-30,2025-03-30,2023-12-31T06:15:56-08:00,FortiSandbox Win11 License
+FortiSandbox Windows Cloud VM,FortiSandbox,2025-10-05,2025-10-05,2026-10-05,2025-07-23T15:34:19-07:00,FortiSandbox Windows Cloud VM
+FortiSandbox-3000F-UPG,FortiSandbox,2024-05-05,2024-05-05,2025-05-05,2024-02-05T06:15:30-08:00,FortiSandbox-3000F-UPG
+FortiSandbox-MacOS,FortiSandbox,2025-10-05,2025-10-05,2026-10-05,2025-07-23T15:33:56-07:00,FortiSandbox-MacOS
+FortiSandbox-UniversalVM,FortiSandbox,2025-11-02,2025-11-02,2026-11-02,2025-08-04T00:10:06-07:00,FortiSandbox-UniversalVM
+FortiSandbox-Upg-Lic-NoOffice2,FortiSandbox,2024-12-30,2024-12-30,2025-12-30,2024-10-01T06:15:47-07:00,FortiSandbox-Upg-Lic-NoOffice2
+FortiSandbox-Win11-v2,FortiSandbox,2025-11-02,2025-11-02,2026-11-02,2025-08-04T00:10:06-07:00,FortiSandbox-Win11-v2
+FortiSandbox-Win7-License,FortiSandbox,2024-12-30,2024-12-30,2025-12-30,2024-10-31T11:50:18-07:00,FortiSandbox-Win7-License
+FortiSandbox_MS_Office_License,FortiSandbox,2023-01-03,2023-01-03,2024-01-03,2022-10-27T19:36:56-07:00,FortiSandbox_MS_Office_License
+FortiSandbox_Subscriptions,FortiSandbox,2021-11-15,2021-11-15,2022-11-15,2021-08-17T18:24:23-07:00,FortiSandbox_Subscriptions
+Hardware Bundle with Licensed VMs,FortiSandbox,2025-11-02,2025-11-02,2026-11-02,2025-08-04T00:10:06-07:00,Hardware Bundle with Licensed VMs
+FortiSASE,FortiSASE,2021-04-20,2021-04-20,2022-04-20,2021-02-12T17:09:06-08:00,FortiSASE
+FortiSASE OPAQ (Original SKUs),FortiSASE,2022-06-30,2022-06-30,2022-10-31,2022-04-01T06:15:58-07:00,FortiSASE OPAQ (Original SKUs)
+FortiSASE SIA - User-based License,FortiSASE,2022-09-12,2022-09-12,2023-09-12,2022-06-29T18:44:52-07:00,FortiSASE SIA - User-based License
+FortiSASE SPA License,FortiSASE,2026-04-07,2026-04-07,2027-04-07,2026-01-22T16:56:12-08:00,FortiSASE SPA License
+FortiSASE-Bandwidth-License,FortiSASE,2025-05-29,2025-05-29,2026-05-29,2025-03-12T16:13:46-07:00,FortiSASE-Bandwidth-License
+FortiSASE-NFR-User-License,FortiSASE,2025-06-29,2025-06-29,2026-06-29,2025-03-31T00:10:36-07:00,FortiSASE-NFR-User-License
+FortiSASE-SSPM-Addon,FortiSASE,2026-12-06,2026-12-06,2027-12-06,2026-09-07T00:10:27-07:00,FortiSASE-SSPM-Addon
+FortiSASE-User-Pack-License,FortiSASE,2023-04-02,2023-04-02,2024-04-02,2023-01-02T06:15:09-08:00,FortiSASE-User-Pack-License
+FortiSIEM PaaS,FortiSIEM,2025-03-02,2025-03-02,2026-03-02,2024-12-02T06:15:09-08:00,FortiSIEM PaaS
+FortiSOAR,FortiSOAR,2021-05-18,2021-05-18,2022-05-18,2025-06-10T14:10:19-07:00,FortiSOAR
+FortiSwitchManager,FortiSwitch,2026-10-29,2027-03-29,2027-10-29,2026-11-25T11:08:00-08:00,FortiSwitchManager
+AX-P2530-22AU,FortiSwitch-AX,2027-01-25,2027-01-25,2028-01-25,2026-10-27T00:10:29-07:00,AX-P2530-22AU
+AX-P1610-01P,FortiTelemetry,2027-01-14,2027-01-14,2028-01-14,2026-10-16T00:10:19-07:00,AX-P1610-01P
+FortiAuthenticator Cloud EOL,FortiToken,2026-09-30,2026-09-30,2027-09-30,2026-11-09T10:07:56-08:00,FortiAuthenticator Cloud EOL
+FortiToken Cloud SMS,FortiToken,2025-08-25,2025-08-25,2026-08-25,2025-05-27T00:10:18-07:00,FortiToken Cloud SMS
+FortiToken-Cloud Pack Based SKUs,FortiToken,2025-08-25,2025-08-25,2026-08-25,2025-05-27T00:10:18-07:00,FortiToken-Cloud Pack Based SKUs
+FortiVoice UC,FortiVoice,2026-07-22,2026-07-22,2027-07-22,2026-04-23T00:10:54-07:00,FortiVoice UC
+FortiVoice-Enhanced-Call-Center,FortiVoice,2026-07-22,2026-07-22,2027-07-22,2026-04-23T00:10:54-07:00,FortiVoice-Enhanced-Call-Center
+FortiAppSec Cloud,FortiWeb,2026-09-10,2026-09-10,2027-09-10,2026-06-12T00:10:52-07:00,FortiAppSec Cloud #1
+FortiAppSec_Cloud,FortiWeb,2025-07-03,2025-07-03,2026-07-03,2025-04-04T00:10:49-07:00,FortiAppSec_Cloud
+FortiGuard Advanced Bot Protection Service,FortiWeb,2025-03-31,2025-03-31,2026-03-31,2024-12-31T06:15:55-08:00,FortiGuard Advanced Bot Protection Service
+FortiGuard_Advanced_Bot_Protection_Service_HW,FortiWeb,2026-07-30,2026-07-30,2027-07-30,2026-05-01T00:10:51-07:00,FortiGuard_Advanced_Bot_Protection_Service_HW
+FortiWeb Cloud Vulnerability Scanning,FortiWeb,2025-03-31,2025-03-31,2026-03-31,2024-12-31T06:15:55-08:00,FortiWeb Cloud Vulnerability Scanning
+FortiWeb Private Cloud,FortiWeb,2026-09-13,2026-09-13,2027-09-13,2026-06-15T00:10:45-07:00,FortiWeb Private Cloud
+FortiWeb-Advanced-Bundle,FortiWeb,2022-09-11,2022-09-11,2023-09-11,2022-06-13T06:15:33-07:00,FortiWeb-Advanced-Bundle
+FortiWeb-Cloud-WAF-as-a-Service,FortiWeb,2025-03-31,2025-03-31,2026-03-31,2025-06-03T15:33:11-07:00,FortiWeb-Cloud-WAF-as-a-Service
+FortiWeb-FortiAI-Subscription,FortiWeb,2026-10-30,2026-10-30,2027-10-30,2026-08-01T00:10:26-07:00,FortiWeb-FortiAI-Subscription
+FortiWeb-VM-S-Series-Enterprise,FortiWeb,2024-06-30,2024-06-30,2025-06-30,2024-04-01T06:15:56-07:00,FortiWeb-VM-S-Series-Enterprise
+Lacework_FortiCNAPP_Code_Security,Lacework FortiCNAPP,2026-04-13,2026-04-13,2027-04-13,2026-01-15T16:11:31-08:00,Lacework_FortiCNAPP_Code_Security
+360 Bundle,LicensesAndServices,2022-01-30,2022-01-30,2023-01-30,2021-11-01T06:15:12-07:00,360 Bundle
+ADOM Subscription License,LicensesAndServices,2026-04-30,2026-04-30,2027-04-30,2026-01-30T00:10:36-08:00,ADOM Subscription License
+Advanced Bundle,LicensesAndServices,2024-04-02,2024-04-02,2025-04-02,2024-01-03T06:15:13-08:00,Advanced Bundle
+Advanced Services Technical Support,LicensesAndServices,2026-11-30,2026-11-30,2027-11-30,2026-10-27T13:58:28-07:00,Advanced Services Technical Support
+EOL-FortiGuard-IOC-FAZ-Appliances,LicensesAndServices,2023-06-30,2023-06-30,2024-06-30,2023-04-01T06:15:19-07:00,EOL-FortiGuard-IOC-FAZ-Appliances
+FMG Cloud A-la-carte SKU,LicensesAndServices,2022-07-14,2022-07-14,2023-07-14,2022-04-15T06:15:34-07:00,FMG Cloud A-la-carte SKU
+FNDN-license-update,LicensesAndServices,2023-10-10,2023-10-10,2024-10-10,2023-07-12T06:15:05-07:00,FNDN-license-update
+FortiADC_Advanced_Bundle,LicensesAndServices,2024-03-07,2024-03-07,2025-03-07,2023-12-08T06:15:16-08:00,FortiADC_Advanced_Bundle
+FortiAIOps,LicensesAndServices,2023-09-03,2027-09-03,2028-09-03,2023-06-05T06:15:36-07:00,FortiAIOps
+FortiAnalyzer 7.0 Bundle Updates,LicensesAndServices,2021-07-14,2021-07-14,2022-07-14,2021-04-15T06:15:12-07:00,FortiAnalyzer 7.0 Bundle Updates
+FortiAnalyzer VM Outbreak Alerts Service,LicensesAndServices,2023-06-30,2023-06-30,2024-06-30,2023-04-01T06:15:18-07:00,FortiAnalyzer VM Outbreak Alerts Service
+FortiCamera Cloud,LicensesAndServices,2026-07-30,2026-07-30,2027-07-30,2026-05-01T00:10:51-07:00,FortiCamera Cloud
+FortiClient EMS License - 100 Clients,LicensesAndServices,2020-06-28,2020-06-28,2021-06-28,2023-04-17T10:15:57-07:00,FortiClient EMS License - 100 Clients
+FortiDAST,LicensesAndServices,2025-09-30,2025-09-30,2026-09-30,2025-11-21T11:21:13-08:00,FortiDAST
+FortiDeceptor AddOns Custom VM,LicensesAndServices,2021-10-29,2021-10-29,2022-10-29,2021-07-31T06:15:34-07:00,FortiDeceptor AddOns Custom VM
+FortiDeceptor-AddOn-CustomVPN,LicensesAndServices,2021-10-29,2021-10-29,2022-10-29,2021-07-31T06:15:32-07:00,FortiDeceptor-AddOn-CustomVPN
+FortiEdge-FortiSwitch-Transition-to-FortiManagement,LicensesAndServices,2026-12-06,2026-12-06,2027-12-06,2026-09-07T00:10:27-07:00,FortiEdge-FortiSwitch-Transition-to-FortiManagement
+FortiExtender Cloud Management Subscription,LicensesAndServices,2022-11-30,2022-11-30,2023-11-30,2022-09-01T06:15:38-07:00,FortiExtender Cloud Management Subscription
+FortiFlex,LicensesAndServices,2023-12-29,2023-12-29,2024-12-29,2023-09-30T06:15:54-07:00,FortiFlex
+FortiGate Cloud Advanced Subscription,LicensesAndServices,2026-04-07,2026-04-07,2027-04-07,2026-01-07T00:10:03-08:00,FortiGate Cloud Advanced Subscription
+FortiGate Enterprise Bundles,LicensesAndServices,2024-02-04,2024-02-04,2025-02-04,2023-11-06T06:15:50-08:00,FortiGate Enterprise Bundles
+FortiGate SDWAN & SASE Service Updates,LicensesAndServices,2026-04-07,2026-04-07,2027-04-07,2026-01-07T00:10:03-08:00,FortiGate SDWAN & SASE Service Updates
+FortiGate-Cloud,LicensesAndServices,2026-12-06,2026-12-06,2027-12-06,2026-09-07T00:10:27-07:00,FortiGate-Cloud #1
+FortiGuard Attack Surface Security Rating Service,LicensesAndServices,2026-04-07,2026-04-07,2027-04-07,2026-01-07T00:10:03-08:00,FortiGuard Attack Surface Security Rating Service
+FortiGuard EDR Incident Response Hours,LicensesAndServices,2023-05-01,2023-05-01,2024-05-01,2023-01-31T06:15:43-08:00,FortiGuard EDR Incident Response Hours
+FortiIPAM Service,LicensesAndServices,2021-05-13,2021-05-13,2022-05-13,2021-02-12T06:15:06-08:00,FortiIPAM Service
+FortiManager Best Practice Service,LicensesAndServices,2023-04-30,2023-04-30,2024-04-30,2023-06-16T13:56:09-07:00,FortiManager Best Practice Service
+FortiManager FortiCare Support plus BPS,LicensesAndServices,2023-04-30,2023-04-30,2024-04-30,2023-06-15T18:14:58-07:00,FortiManager FortiCare Support plus BPS
+FortiManager Secure DNS License,LicensesAndServices,2020-04-21,2020-04-21,2021-04-21,2020-01-22T06:15:19-08:00,FortiManager Secure DNS License
+FortiOS7 Bundle Changes (EOL),LicensesAndServices,2021-11-09,2021-11-09,2022-11-09,2021-08-11T10:16:27-07:00,FortiOS7 Bundle Changes (EOL)
+FortiProxy Client Browser Isolation,LicensesAndServices,2026-04-28,2026-04-28,2027-04-28,2026-01-28T00:10:47-08:00,FortiProxy Client Browser Isolation
+FortiRecorder AI Database,LicensesAndServices,2026-06-28,2026-06-28,2027-06-28,2026-03-30T00:10:23-07:00,FortiRecorder AI Database
+FortiRecorder AI Database VM,LicensesAndServices,2026-06-28,2026-06-28,2027-06-28,2026-07-17T10:57:52-07:00,FortiRecorder AI Database VM
+FortiSwitch Cloud Management License,LicensesAndServices,2021-07-15,2021-07-15,2022-07-15,2021-04-16T06:15:14-07:00,FortiSwitch Cloud Management License
+FortiTester_Premium_Service,LicensesAndServices,2023-05-23,2023-05-23,2024-05-23,2023-02-22T06:15:40-08:00,FortiTester_Premium_Service
+FortiTester_Regular_Service,LicensesAndServices,2020-12-30,2020-12-30,2021-12-30,2020-10-01T06:16:08-07:00,FortiTester_Regular_Service
+FortiWLM_AP_Licenses,LicensesAndServices,2024-08-04,2024-08-04,2025-08-04,2024-05-06T06:15:11-07:00,FortiWLM_AP_Licenses
+InfoSec Training & Awareness Service,LicensesAndServices,2026-01-27,2026-01-27,2027-01-27,2025-10-29T00:10:42-07:00,InfoSec Training & Awareness Service
+IoT Detection Service,LicensesAndServices,2023-10-31,2023-10-31,2024-10-31,2023-08-02T06:15:08-07:00,IoT Detection Service
+Managed-FortiGate-Service-LanEdge-AddOn,LicensesAndServices,2025-09-28,2025-09-28,2026-09-28,2025-06-30T00:10:09-07:00,Managed-FortiGate-Service-LanEdge-AddOn
+Overlay Controller VPN Service,LicensesAndServices,2022-05-26,2022-05-26,2023-05-26,2022-03-03T18:19:47-08:00,Overlay Controller VPN Service
+SDWAN Orchestrator (EOL),LicensesAndServices,2022-01-30,2022-01-30,2023-01-30,2021-11-01T06:15:15-07:00,SDWAN Orchestrator (EOL)
+SMB Bundle,LicensesAndServices,2023-06-29,2023-06-29,2024-06-29,2023-03-31T06:15:23-07:00,SMB Bundle
+SWG Protection,LicensesAndServices,2022-10-30,2022-10-30,2023-10-30,2022-08-01T06:15:48-07:00,SWG Protection
+Developer_and_QA_Resource_Service,ProfessionalServices,2022-06-12,2022-06-12,2023-06-12,2022-03-14T06:15:34-07:00,Developer_and_QA_Resource_Service
+FortiClient and EMS Professional Service,ProfessionalServices,2022-02-15,2022-02-15,2023-02-15,2021-11-17T06:15:43-08:00,FortiClient and EMS Professional Service
+FortiClientEDRJumpStart,ProfessionalServices,2021-05-18,2021-05-18,2022-05-18,2021-02-18T09:14:15-08:00,FortiClientEDRJumpStart
+FortiEDR Professional Service,ProfessionalServices,2022-02-15,2022-02-15,2023-02-15,2021-11-17T06:15:42-08:00,FortiEDR Professional Service
+FortiGate Chassis Enablement Service,ProfessionalServices,2022-10-30,2022-10-30,2023-10-30,2022-08-01T06:15:45-07:00,FortiGate Chassis Enablement Service
+FortiGuard_Professional_Services,ProfessionalServices,2022-06-12,2022-06-12,2023-06-12,2022-03-14T06:15:31-07:00,FortiGuard_Professional_Services
+FortiManager and FortiAnalyzer Professional Service,ProfessionalServices,2022-02-15,2022-02-15,2023-02-15,2021-11-17T06:15:41-08:00,FortiManager and FortiAnalyzer Professional Service
+Fortinet Developer Service,ProfessionalServices,2022-06-12,2022-06-12,2023-06-12,2022-03-14T06:15:32-07:00,Fortinet Developer Service
+FortiSOAR Professional Service,ProfessionalServices,2022-02-15,2022-02-15,2023-02-15,2021-11-17T06:15:42-08:00,FortiSOAR Professional Service
+Resource_Service,ProfessionalServices,2022-06-12,2022-06-12,2023-06-12,2022-03-14T06:15:30-07:00,Resource_Service
+Security_Assessment_Service,ProfessionalServices,2026-03-03,2026-03-03,2027-03-03,2025-12-03T00:11:02-08:00,Security_Assessment_Service
+Remote FortiDDoS Security Profile Analysis Service,Remote FortiDDoS Security Profile Analysis,2020-04-01,2020-04-01,2020-04-01,2020-02-18T00:00:00-08:00,Remote FortiDDoS Security Profile Analysis Service
+FCX-Registration,Training,2026-04-28,2026-04-28,2027-04-28,2026-01-28T00:10:47-08:00,FCX-Registration
+SAT_Seat_Based_SKUs,Training,2026-01-27,2026-01-27,2027-01-27,2025-10-29T00:10:42-07:00,SAT_Seat_Based_SKUs
+Training_2024,Training,2026-01-06,2026-01-06,2027-01-06,2025-10-08T00:10:43-07:00,Training_2024 #1
+Zonefox,Zonefox,2019-06-30,2019-06-30,2021-12-31,2020-02-07T10:15:00-08:00,Zonefox

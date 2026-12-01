@@ -1,0 +1,132 @@
+{
+ "product": "FortiExtender",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiExtender",
+   "version": "1.0",
+   "release": "2014-06-27",
+   "end_of_engineering_support": "2017-06-27",
+   "end_of_support": "2018-12-27",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExtender 1.0"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "2.0",
+   "release": "2014-11-18",
+   "end_of_engineering_support": "2017-11-18",
+   "end_of_support": "2019-05-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExtender 2.0"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "3.0",
+   "release": "2016-03-24",
+   "end_of_engineering_support": "2019-03-24",
+   "end_of_support": "2020-09-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExtender 3.0"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "3.1",
+   "release": "2017-02-03",
+   "end_of_engineering_support": "2020-02-03",
+   "end_of_support": "2021-08-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExtender 3.1"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "3.2",
+   "release": "2017-11-16",
+   "end_of_engineering_support": "2020-11-16",
+   "end_of_support": "2022-05-16",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExtender 3.2"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "3.3",
+   "release": "2018-05-02",
+   "end_of_engineering_support": "2021-05-02",
+   "end_of_support": "2022-11-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiExtender 3.3"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "4.0",
+   "release": "2019-02-13",
+   "end_of_engineering_support": "2022-02-13",
+   "end_of_support": "2023-08-13",
+   "notice_published": "2019-04-30T10:21:50-07:00",
+   "title": "FortiExtender 4.0"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "4.1",
+   "release": "2019-06-12",
+   "end_of_engineering_support": "2022-06-12",
+   "end_of_support": "2023-12-12",
+   "notice_published": "2019-06-13T06:11:09-07:00",
+   "title": "FortiExtender 4.1"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "4.2",
+   "release": "2020-04-27",
+   "end_of_engineering_support": "2023-04-27",
+   "end_of_support": "2024-10-27",
+   "notice_published": "2020-04-28T06:52:58-07:00",
+   "title": "FortiExtender 4.2"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "7.0",
+   "release": "2021-04-27",
+   "end_of_engineering_support": "2024-04-27",
+   "end_of_support": "2025-10-27",
+   "notice_published": "2021-04-28T03:59:03-07:00",
+   "title": "FortiExtender 7.0"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "7.2",
+   "release": "2022-04-12",
+   "end_of_engineering_support": "2025-04-12",
+   "end_of_support": "2026-10-12",
+   "notice_published": "2022-04-13T08:43:02-07:00",
+   "title": "FortiExtender 7.2"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "7.4",
+   "release": "2023-04-17",
+   "end_of_engineering_support": "2026-04-17",
+   "end_of_support": "2027-10-17",
+   "notice_published": "2023-04-17T12:46:51-07:00",
+   "title": "FortiExtender 7.4"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "7.6",
+   "release": "2024-08-13",
+   "end_of_engineering_support": "2027-08-13",
+   "end_of_support": "2029-02-13",
+   "notice_published": "2024-08-13T12:37:27-07:00",
+   "title": "FortiExtender 7.6"
+  },
+  {
+   "product": "FortiExtender",
+   "version": "8.0",
+   "release": "2026-06-22",
+   "end_of_engineering_support": "2029-06-22",
+   "end_of_support": "2030-12-22",
+   "notice_published": "2026-06-23T04:57:20-07:00",
+   "title": "FortiExtender 8.0"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "product": "FortiIsolator",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiIsolator",
+   "version": "1.0",
+   "release": "2018-10-05",
+   "end_of_engineering_support": "2021-10-05",
+   "end_of_support": "2023-04-05",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiIsolator 1.0"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "1.1",
+   "release": "2019-03-13",
+   "end_of_engineering_support": "2022-03-13",
+   "end_of_support": "2023-09-13",
+   "notice_published": "2022-05-25T01:22:59-07:00",
+   "title": "FortiIsolator 1.1"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "1.2",
+   "release": "2020-06-03",
+   "end_of_engineering_support": "2023-06-03",
+   "end_of_support": "2024-12-03",
+   "notice_published": "2022-05-25T01:23:18-07:00",
+   "title": "FortiIsolator 1.2"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "2.0",
+   "release": "2020-01-03",
+   "end_of_engineering_support": "2023-01-03",
+   "end_of_support": "2024-07-03",
+   "notice_published": "2022-05-25T01:23:41-07:00",
+   "title": "FortiIsolator 2.0"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "2.1",
+   "release": "2020-05-06",
+   "end_of_engineering_support": "2023-05-06",
+   "end_of_support": "2024-11-06",
+   "notice_published": "2022-05-25T01:23:58-07:00",
+   "title": "FortiIsolator 2.1"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "2.2",
+   "release": "2021-02-02",
+   "end_of_engineering_support": "2024-02-02",
+   "end_of_support": "2025-08-02",
+   "notice_published": "2021-02-03T02:41:09-08:00",
+   "title": "FortiIsolator 2.2"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "2.3",
+   "release": "2021-04-20",
+   "end_of_engineering_support": "2024-04-20",
+   "end_of_support": "2025-10-20",
+   "notice_published": "2021-04-26T10:17:14-07:00",
+   "title": "FortiIsolator 2.3"
+  },
+  {
+   "product": "FortiIsolator",
+   "version": "2.4",
+   "release": "2022-04-04",
+   "end_of_engineering_support": "2025-04-04",
+   "end_of_support": "2026-10-04",
+   "notice_published": "2022-04-05T06:25:48-07:00",
+   "title": "FortiIsolator 2.4"
+  }
+ ]
+}

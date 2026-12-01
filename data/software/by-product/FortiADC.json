@@ -1,0 +1,249 @@
+{
+ "product": "FortiADC",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiADC",
+   "version": "2.1",
+   "release": "2013-05-08",
+   "end_of_engineering_support": "2016-05-08",
+   "end_of_support": "2017-11-08",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC 2.1"
+  },
+  {
+   "product": "FortiADC",
+   "version": "3.0",
+   "release": "2013-07-19",
+   "end_of_engineering_support": "2016-07-19",
+   "end_of_support": "2018-01-19",
+   "notice_published": "2020-11-05T06:52:40-08:00",
+   "title": "FortiADC 3.0"
+  },
+  {
+   "product": "FortiADC",
+   "version": "3.1",
+   "release": "2013-12-05",
+   "end_of_engineering_support": "2016-12-05",
+   "end_of_support": "2018-06-05",
+   "notice_published": "2020-11-05T06:51:23-08:00",
+   "title": "FortiADC 3.1"
+  },
+  {
+   "product": "FortiADC",
+   "version": "3.2",
+   "release": "2014-01-31",
+   "end_of_engineering_support": "2017-01-31",
+   "end_of_support": "2018-07-31",
+   "notice_published": "2020-11-05T06:51:13-08:00",
+   "title": "FortiADC 3.2"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.0",
+   "release": "2014-04-03",
+   "end_of_engineering_support": "2017-04-03",
+   "end_of_support": "2018-10-03",
+   "notice_published": "2020-11-05T06:53:01-08:00",
+   "title": "FortiADC 4.0"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.1",
+   "release": "2014-06-09",
+   "end_of_engineering_support": "2017-06-09",
+   "end_of_support": "2018-12-09",
+   "notice_published": "2020-11-05T06:53:13-08:00",
+   "title": "FortiADC 4.1"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.2",
+   "release": "2015-01-22",
+   "end_of_engineering_support": "2018-01-22",
+   "end_of_support": "2019-07-22",
+   "notice_published": "2020-11-05T06:53:22-08:00",
+   "title": "FortiADC 4.2"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.3",
+   "release": "2015-07-31",
+   "end_of_engineering_support": "2018-07-31",
+   "end_of_support": "2020-01-31",
+   "notice_published": "2020-11-05T06:53:34-08:00",
+   "title": "FortiADC 4.3"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.4",
+   "release": "2016-01-16",
+   "end_of_engineering_support": "2019-01-16",
+   "end_of_support": "2020-07-16",
+   "notice_published": "2020-11-05T06:53:47-08:00",
+   "title": "FortiADC 4.4"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.5",
+   "release": "2016-04-16",
+   "end_of_engineering_support": "2019-04-16",
+   "end_of_support": "2020-10-16",
+   "notice_published": "2020-11-05T06:53:55-08:00",
+   "title": "FortiADC 4.5"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.6",
+   "release": "2016-09-21",
+   "end_of_engineering_support": "2019-09-21",
+   "end_of_support": "2021-03-21",
+   "notice_published": "2020-11-05T06:54:05-08:00",
+   "title": "FortiADC 4.6"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.7",
+   "release": "2017-01-23",
+   "end_of_engineering_support": "2020-01-23",
+   "end_of_support": "2021-07-23",
+   "notice_published": "2020-11-05T06:54:13-08:00",
+   "title": "FortiADC 4.7"
+  },
+  {
+   "product": "FortiADC",
+   "version": "4.8",
+   "release": "2017-06-15",
+   "end_of_engineering_support": "2020-06-15",
+   "end_of_support": "2021-12-15",
+   "notice_published": "2020-11-05T06:54:28-08:00",
+   "title": "FortiADC 4.8"
+  },
+  {
+   "product": "FortiADC",
+   "version": "5.0",
+   "release": "2018-02-01",
+   "end_of_engineering_support": "2021-02-01",
+   "end_of_support": "2022-08-01",
+   "notice_published": "2020-11-05T06:52:04-08:00",
+   "title": "FortiADC 5.0"
+  },
+  {
+   "product": "FortiADC",
+   "version": "5.1",
+   "release": "2018-07-09",
+   "end_of_engineering_support": "2021-07-09",
+   "end_of_support": "2023-01-09",
+   "notice_published": "2020-11-05T06:51:52-08:00",
+   "title": "FortiADC 5.1"
+  },
+  {
+   "product": "FortiADC",
+   "version": "5.2",
+   "release": "2018-12-29",
+   "end_of_engineering_support": "2021-12-29",
+   "end_of_support": "2023-06-29",
+   "notice_published": "2020-11-05T06:50:16-08:00",
+   "title": "FortiADC 5.2"
+  },
+  {
+   "product": "FortiADC",
+   "version": "5.3",
+   "release": "2019-07-15",
+   "end_of_engineering_support": "2022-07-15",
+   "end_of_support": "2024-01-15",
+   "notice_published": "2020-11-05T06:49:51-08:00",
+   "title": "FortiADC 5.3"
+  },
+  {
+   "product": "FortiADC",
+   "version": "5.4",
+   "release": "2020-02-04",
+   "end_of_engineering_support": "2023-02-04",
+   "end_of_support": "2024-08-04",
+   "notice_published": "2022-08-31T05:18:00-07:00",
+   "title": "FortiADC 5.4"
+  },
+  {
+   "product": "FortiADC",
+   "version": "6.0",
+   "release": "2020-07-27",
+   "end_of_engineering_support": "2023-07-27",
+   "end_of_support": "2025-01-27",
+   "notice_published": "2022-08-31T05:19:01-07:00",
+   "title": "FortiADC 6.0"
+  },
+  {
+   "product": "FortiADC",
+   "version": "6.1",
+   "release": "2020-12-30",
+   "end_of_engineering_support": "2023-12-30",
+   "end_of_support": "2025-06-30",
+   "notice_published": "2022-08-31T05:19:16-07:00",
+   "title": "FortiADC 6.1"
+  },
+  {
+   "product": "FortiADC",
+   "version": "6.2",
+   "release": "2021-08-04",
+   "end_of_engineering_support": "2024-08-04",
+   "end_of_support": "2026-02-04",
+   "notice_published": "2022-08-31T05:19:26-07:00",
+   "title": "FortiADC 6.2"
+  },
+  {
+   "product": "FortiADC",
+   "version": "7.0",
+   "release": "2022-02-01",
+   "end_of_engineering_support": "2025-02-01",
+   "end_of_support": "2026-08-01",
+   "notice_published": "2022-08-31T05:19:38-07:00",
+   "title": "FortiADC 7.0"
+  },
+  {
+   "product": "FortiADC",
+   "version": "7.1",
+   "release": "2022-08-01",
+   "end_of_engineering_support": "2025-08-01",
+   "end_of_support": "2027-02-01",
+   "notice_published": "2022-08-31T05:19:50-07:00",
+   "title": "FortiADC 7.1"
+  },
+  {
+   "product": "FortiADC",
+   "version": "7.2",
+   "release": "2023-02-03",
+   "end_of_engineering_support": "2026-02-03",
+   "end_of_support": "2027-08-03",
+   "notice_published": "2023-02-06T11:36:52-08:00",
+   "title": "FortiADC 7.2"
+  },
+  {
+   "product": "FortiADC",
+   "version": "7.4",
+   "release": "2023-07-10",
+   "end_of_engineering_support": "2026-07-10",
+   "end_of_support": "2028-01-10",
+   "notice_published": "2023-07-10T13:17:20-07:00",
+   "title": "FortiADC 7.4"
+  },
+  {
+   "product": "FortiADC",
+   "version": "7.6",
+   "release": "2024-07-17",
+   "end_of_engineering_support": "2027-07-17",
+   "end_of_support": "2029-01-17",
+   "notice_published": "2024-07-18T06:33:41-07:00",
+   "title": "FortiADC 7.6"
+  },
+  {
+   "product": "FortiADC",
+   "version": "8.0",
+   "release": "2025-05-20",
+   "end_of_engineering_support": "2028-05-20",
+   "end_of_support": "2029-11-20",
+   "notice_published": "2025-05-20T12:47:27-07:00",
+   "title": "FortiADC 8.0"
+  }
+ ]
+}

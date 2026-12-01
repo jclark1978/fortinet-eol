@@ -1,0 +1,51 @@
+{
+ "product": "FortiCamera",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiCamera",
+   "version": "1.0",
+   "release": "2021-05-28",
+   "end_of_engineering_support": "2024-05-28",
+   "end_of_support": "2025-11-28",
+   "notice_published": "2022-12-21T05:34:19-08:00",
+   "title": "FortiCamera 1.0"
+  },
+  {
+   "product": "FortiCamera",
+   "version": "1.1",
+   "release": "2022-12-20",
+   "end_of_engineering_support": "2025-12-20",
+   "end_of_support": "2027-06-20",
+   "notice_published": "2022-12-21T05:34:44-08:00",
+   "title": "FortiCamera 1.1"
+  },
+  {
+   "product": "FortiCamera",
+   "version": "2.0",
+   "release": "2024-05-07",
+   "end_of_engineering_support": "2027-05-07",
+   "end_of_support": "2028-11-07",
+   "notice_published": "2024-05-07T12:15:20-07:00",
+   "title": "FortiCamera 2.0"
+  },
+  {
+   "product": "FortiCamera",
+   "version": "2.1",
+   "release": "2024-07-26",
+   "end_of_engineering_support": "2027-07-26",
+   "end_of_support": "2029-01-26",
+   "notice_published": "2024-08-01T05:27:30-07:00",
+   "title": "FortiCamera 2.1"
+  },
+  {
+   "product": "FortiCamera",
+   "version": "2.2.0",
+   "release": "2025-06-24",
+   "end_of_engineering_support": "2028-06-24",
+   "end_of_support": "2029-12-24",
+   "notice_published": "2025-06-24T10:57:45-07:00",
+   "title": "FortiCamera 2.2.0"
+  }
+ ]
+}

@@ -1,0 +1,1423 @@
+{
+ "meta": {
+  "source": "https://support.fortinet.com/rss/Services.xml",
+  "feed_title": "Fortinet Product Lifecycle (Services)",
+  "feed_last_build_date": "2026-11-25T11:08:00-08:00",
+  "record_count": 157
+ },
+ "records": [
+  {
+   "name": "Linksys HomeWork SKU",
+   "category": "cFOS",
+   "end_of_order": "2025-10-29",
+   "last_service_extension": "2025-10-29",
+   "end_of_support": "2026-10-29",
+   "notice_published": "2025-07-31T00:10:56-07:00",
+   "title_raw": "Linksys HomeWork SKU"
+  },
+  {
+   "name": "Meru-Licenses",
+   "category": "ControllerWireless",
+   "end_of_order": "2020-04-14",
+   "last_service_extension": "2020-04-14",
+   "end_of_support": "2021-04-14",
+   "notice_published": "2020-01-20T16:28:39-08:00",
+   "title_raw": "Meru-Licenses"
+  },
+  {
+   "name": "FortiGSLB CLoud",
+   "category": "FortiADC",
+   "end_of_order": "2025-03-31",
+   "last_service_extension": "2025-03-31",
+   "end_of_support": "2026-03-31",
+   "notice_published": "2024-12-31T06:15:54-08:00",
+   "title_raw": "FortiGSLB CLoud"
+  },
+  {
+   "name": "FortiCloud Premium License",
+   "category": "FortiCare",
+   "end_of_order": "2025-10-05",
+   "last_service_extension": "2025-10-05",
+   "end_of_support": "2026-10-05",
+   "notice_published": "2025-07-18T13:47:58-07:00",
+   "title_raw": "FortiCloud Premium License"
+  },
+  {
+   "name": "FortiFlex_Points",
+   "category": "FortiCare",
+   "end_of_order": "2027-01-29",
+   "last_service_extension": "2027-01-29",
+   "end_of_support": "2028-01-29",
+   "notice_published": "2026-10-31T00:10:05-07:00",
+   "title_raw": "FortiFlex_Points"
+  },
+  {
+   "name": "FortiCASB",
+   "category": "FortiCASB",
+   "end_of_order": "2026-11-01",
+   "last_service_extension": "2026-11-01",
+   "end_of_support": "2026-11-01",
+   "notice_published": "2026-09-08T16:54:44-07:00",
+   "title_raw": "FortiCASB"
+  },
+  {
+   "name": "FortiCASB_Legacy",
+   "category": "FortiCASB",
+   "end_of_order": "2020-01-29",
+   "last_service_extension": "2020-01-29",
+   "end_of_support": "2021-01-29",
+   "notice_published": "2026-09-08T16:54:52-07:00",
+   "title_raw": "FortiCASB_Legacy"
+  },
+  {
+   "name": "FortiCASB_SaaS_Protection",
+   "category": "FortiCASB",
+   "end_of_order": "2026-12-13",
+   "last_service_extension": "2026-12-13",
+   "end_of_support": "2027-12-13",
+   "notice_published": "2026-09-14T00:10:18-07:00",
+   "title_raw": "FortiCASB_SaaS_Protection"
+  },
+  {
+   "name": "FortiClient",
+   "category": "FortiClient",
+   "end_of_order": "2021-05-13",
+   "last_service_extension": "2021-05-13",
+   "end_of_support": "2022-05-13",
+   "notice_published": "2023-06-06T17:34:57-07:00",
+   "title_raw": "FortiClient"
+  },
+  {
+   "name": "FortiClient License (on-prem ems) (25/500/10000)",
+   "category": "FortiClient",
+   "end_of_order": "2022-08-09",
+   "last_service_extension": "2022-08-09",
+   "end_of_support": "2023-08-09",
+   "notice_published": "2022-05-11T15:07:19-07:00",
+   "title_raw": "FortiClient License (on-prem ems) (25/500/10000)"
+  },
+  {
+   "name": "FortiClient License Bundle",
+   "category": "FortiClient",
+   "end_of_order": "2023-10-12",
+   "last_service_extension": "2023-10-12",
+   "end_of_support": "2024-10-12",
+   "notice_published": "2023-07-14T06:15:49-07:00",
+   "title_raw": "FortiClient License Bundle"
+  },
+  {
+   "name": "FortiClient-25",
+   "category": "FortiClient",
+   "end_of_order": "2021-10-21",
+   "last_service_extension": "2021-10-21",
+   "end_of_support": "2022-10-21",
+   "notice_published": "2021-07-23T06:15:51-07:00",
+   "title_raw": "FortiClient-25"
+  },
+  {
+   "name": "FortiClient-User-Pack-License",
+   "category": "FortiClient",
+   "end_of_order": "2023-04-23",
+   "last_service_extension": "2023-04-23",
+   "end_of_support": "2024-04-23",
+   "notice_published": "2023-01-23T06:15:24-08:00",
+   "title_raw": "FortiClient-User-Pack-License"
+  },
+  {
+   "name": "FortiTrust - ZTNA",
+   "category": "FortiClient",
+   "end_of_order": "2026-02-01",
+   "last_service_extension": "2026-02-01",
+   "end_of_support": "2027-02-01",
+   "notice_published": "2025-11-03T00:11:01-08:00",
+   "title_raw": "FortiTrust - ZTNA"
+  },
+  {
+   "name": "FortiCloud Multi-Tenancy Account",
+   "category": "FortiCloud",
+   "end_of_order": "2024-12-19",
+   "last_service_extension": "2024-12-19",
+   "end_of_support": "2025-12-19",
+   "notice_published": "2024-09-20T06:15:44-07:00",
+   "title_raw": "FortiCloud Multi-Tenancy Account"
+  },
+  {
+   "name": "FortiEdge-FAP-Transition-to-FortiManagement",
+   "category": "FortiCloud",
+   "end_of_order": "2026-12-06",
+   "last_service_extension": "2026-12-06",
+   "end_of_support": "2027-12-06",
+   "notice_published": "2026-09-07T00:10:27-07:00",
+   "title_raw": "FortiEdge-FAP-Transition-to-FortiManagement"
+  },
+  {
+   "name": "FortiDATA-VM",
+   "category": "FortiDATA",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2026-07-30",
+   "end_of_support": "2027-07-30",
+   "notice_published": "2026-07-16T15:31:01-07:00",
+   "title_raw": "FortiDATA-VM"
+  },
+  {
+   "name": "FortiDeceptor-MGMT",
+   "category": "FortiDeceptor",
+   "end_of_order": "2023-04-01",
+   "last_service_extension": "2023-04-01",
+   "end_of_support": "2024-04-01",
+   "notice_published": "2023-01-01T06:15:13-08:00",
+   "title_raw": "FortiDeceptor-MGMT"
+  },
+  {
+   "name": "FortiDevice_Cloud",
+   "category": "FortiDevice",
+   "end_of_order": "2026-08-30",
+   "last_service_extension": "2026-08-30",
+   "end_of_support": "2027-08-30",
+   "notice_published": "2026-07-17T13:34:50-07:00",
+   "title_raw": "FortiDevice_Cloud"
+  },
+  {
+   "name": "FortiDevSec",
+   "category": "FortiDevSec",
+   "end_of_order": "2025-06-28",
+   "last_service_extension": "2025-06-28",
+   "end_of_support": "2026-06-28",
+   "notice_published": "2025-03-30T00:10:48-07:00",
+   "title_raw": "FortiDevSec"
+  },
+  {
+   "name": "FortiDevSec SaaS",
+   "category": "FortiDevSec",
+   "end_of_order": "2025-09-25",
+   "last_service_extension": "2025-09-25",
+   "end_of_support": "2026-09-25",
+   "notice_published": "2025-06-27T00:10:44-07:00",
+   "title_raw": "FortiDevSec SaaS"
+  },
+  {
+   "name": "FortiEDR License Bundles",
+   "category": "FortiEDR",
+   "end_of_order": "2023-04-02",
+   "last_service_extension": "2023-04-02",
+   "end_of_support": "2024-04-02",
+   "notice_published": "2023-01-02T06:15:08-08:00",
+   "title_raw": "FortiEDR License Bundles"
+  },
+  {
+   "name": "FortiEDR-Repository-Storage",
+   "category": "FortiEDR",
+   "end_of_order": "2024-09-08",
+   "last_service_extension": "2024-09-08",
+   "end_of_support": "2025-09-08",
+   "notice_published": "2025-04-11T11:34:18-07:00",
+   "title_raw": "FortiEDR-Repository-Storage"
+  },
+  {
+   "name": "FortiExtender Cloud License",
+   "category": "FortiExtender",
+   "end_of_order": "2026-12-06",
+   "last_service_extension": "2026-12-06",
+   "end_of_support": "2027-12-06",
+   "notice_published": "2026-09-07T00:10:27-07:00",
+   "title_raw": "FortiExtender Cloud License"
+  },
+  {
+   "name": "FortiFlex Prepaid Points SKUs",
+   "category": "FortiGate",
+   "end_of_order": "2025-09-29",
+   "last_service_extension": "2025-09-29",
+   "end_of_support": "2026-09-29",
+   "notice_published": "2026-01-15T12:53:40-08:00",
+   "title_raw": "FortiFlex Prepaid Points SKUs"
+  },
+  {
+   "name": "FortiGate-1100E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2026-09-13",
+   "end_of_support": "2027-09-13",
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiGate-1100E-USG"
+  },
+  {
+   "name": "FortiGate-Cloud-IOC-Legacy",
+   "category": "FortiGate",
+   "end_of_order": "2026-03-01",
+   "last_service_extension": "2026-03-01",
+   "end_of_support": "2027-03-01",
+   "notice_published": "2025-12-01T00:10:53-08:00",
+   "title_raw": "FortiGate-Cloud-IOC-Legacy"
+  },
+  {
+   "name": "Hyperscale Firewall License",
+   "category": "FortiGate",
+   "end_of_order": "2022-11-24",
+   "last_service_extension": "2022-11-24",
+   "end_of_support": "2023-11-24",
+   "notice_published": "2022-08-26T06:15:30-07:00",
+   "title_raw": "Hyperscale Firewall License"
+  },
+  {
+   "name": "Hyperscale Firewall License for FG180XF and FG260XKF",
+   "category": "FortiGate",
+   "end_of_order": "2022-11-24",
+   "last_service_extension": "2022-11-24",
+   "end_of_support": "2023-11-24",
+   "notice_published": "2022-08-26T06:15:30-07:00",
+   "title_raw": "Hyperscale Firewall License for FG180XF and FG260XKF"
+  },
+  {
+   "name": "FortiGate CNF (Cloud Native Firewall as a Service) BYOL",
+   "category": "FortiGateCNF",
+   "end_of_order": "2026-06-22",
+   "last_service_extension": "2026-06-22",
+   "end_of_support": "2027-06-22",
+   "notice_published": "2026-03-30T10:04:47-07:00",
+   "title_raw": "FortiGate CNF (Cloud Native Firewall as a Service) BYOL"
+  },
+  {
+   "name": "FortiGuest",
+   "category": "FortiGuest",
+   "end_of_order": "2025-12-31",
+   "last_service_extension": "2025-12-31",
+   "end_of_support": "2026-12-31",
+   "notice_published": "2026-06-29T13:53:07-07:00",
+   "title_raw": "FortiGuest"
+  },
+  {
+   "name": "FortiInsight Core",
+   "category": "FortiInsight",
+   "end_of_order": "2022-04-04",
+   "last_service_extension": "2022-04-04",
+   "end_of_support": "2023-04-04",
+   "notice_published": "2022-01-04T06:15:50-08:00",
+   "title_raw": "FortiInsight Core"
+  },
+  {
+   "name": "FortiUEBA",
+   "category": "FortiInsight",
+   "end_of_order": "2022-04-04",
+   "last_service_extension": "2022-04-04",
+   "end_of_support": "2023-04-04",
+   "notice_published": "2022-05-26T09:52:03-07:00",
+   "title_raw": "FortiUEBA"
+  },
+  {
+   "name": "FortiMail AI Image Classification - re-bundle and remove unused SKUs",
+   "category": "FortiMail",
+   "end_of_order": "2026-02-01",
+   "last_service_extension": "2026-02-01",
+   "end_of_support": "2027-02-01",
+   "notice_published": "2025-11-03T00:11:01-08:00",
+   "title_raw": "FortiMail AI Image Classification - re-bundle and remove unused SKUs"
+  },
+  {
+   "name": "FortiMail Cloud Advanced features bundle with Cloud API",
+   "category": "FortiMail",
+   "end_of_order": "2026-02-01",
+   "last_service_extension": "2026-02-01",
+   "end_of_support": "2027-02-01",
+   "notice_published": "2025-11-03T00:11:01-08:00",
+   "title_raw": "FortiMail Cloud Advanced features bundle with Cloud API"
+  },
+  {
+   "name": "FortiMail-Cloud-VM",
+   "category": "FortiMail",
+   "end_of_order": "2026-02-01",
+   "last_service_extension": "2026-02-01",
+   "end_of_support": "2027-02-01",
+   "notice_published": "2025-11-03T00:11:01-08:00",
+   "title_raw": "FortiMail-Cloud-VM"
+  },
+  {
+   "name": "FortiManager-as-a-Service-Update",
+   "category": "FortiManager",
+   "end_of_order": "2026-07-29",
+   "last_service_extension": "2026-07-29",
+   "end_of_support": "2027-07-29",
+   "notice_published": "2026-04-30T00:10:59-07:00",
+   "title_raw": "FortiManager-as-a-Service-Update"
+  },
+  {
+   "name": "Micro-FortiGuard Server for FortiClient",
+   "category": "FortiManager",
+   "end_of_order": "2020-04-19",
+   "last_service_extension": "2020-04-19",
+   "end_of_support": "2021-04-19",
+   "notice_published": "2023-07-31T08:42:53-07:00",
+   "title_raw": "Micro-FortiGuard Server for FortiClient"
+  },
+  {
+   "name": "FortiMonitor-10",
+   "category": "FortiMonitor",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2021-10-31",
+   "end_of_support": "2022-10-31",
+   "notice_published": "2021-08-02T06:15:15-07:00",
+   "title_raw": "FortiMonitor-10"
+  },
+  {
+   "name": "FortiMonitor-10k",
+   "category": "FortiMonitor",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2021-10-31",
+   "end_of_support": "2022-10-31",
+   "notice_published": "2021-08-02T06:15:19-07:00",
+   "title_raw": "FortiMonitor-10k"
+  },
+  {
+   "name": "FortiMonitor-2000",
+   "category": "FortiMonitor",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2021-10-31",
+   "end_of_support": "2022-10-31",
+   "notice_published": "2021-08-02T06:15:18-07:00",
+   "title_raw": "FortiMonitor-2000"
+  },
+  {
+   "name": "FortiMonitor-25",
+   "category": "FortiMonitor",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2021-10-31",
+   "end_of_support": "2022-10-31",
+   "notice_published": "2021-08-02T06:15:16-07:00",
+   "title_raw": "FortiMonitor-25"
+  },
+  {
+   "name": "FortiMonitor-500",
+   "category": "FortiMonitor",
+   "end_of_order": "2021-10-31",
+   "last_service_extension": "2021-10-31",
+   "end_of_support": "2022-10-31",
+   "notice_published": "2021-08-02T06:15:17-07:00",
+   "title_raw": "FortiMonitor-500"
+  },
+  {
+   "name": "FortiNAC Base License 10K",
+   "category": "FortiNAC",
+   "end_of_order": "2024-05-30",
+   "last_service_extension": "2024-05-30",
+   "end_of_support": "2025-05-30",
+   "notice_published": "2024-03-01T06:15:16-08:00",
+   "title_raw": "FortiNAC Base License 10K"
+  },
+  {
+   "name": "FortiNAC Professional Services - Contract Based",
+   "category": "FortiNAC",
+   "end_of_order": "2021-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "notice_published": "2021-01-15T06:15:04-08:00",
+   "title_raw": "FortiNAC Professional Services - Contract Based"
+  },
+  {
+   "name": "FortiNAC-Perpetual-Licensing-100",
+   "category": "FortiNAC",
+   "end_of_order": "2024-05-30",
+   "last_service_extension": "2024-05-30",
+   "end_of_support": "2025-05-30",
+   "notice_published": "2024-03-01T06:15:17-08:00",
+   "title_raw": "FortiNAC-Perpetual-Licensing-100"
+  },
+  {
+   "name": "FortiNAC-Subscription-SKUs",
+   "category": "FortiNAC",
+   "end_of_order": "2024-05-30",
+   "last_service_extension": "2024-05-30",
+   "end_of_support": "2025-05-30",
+   "notice_published": "2024-03-01T06:15:15-08:00",
+   "title_raw": "FortiNAC-Subscription-SKUs"
+  },
+  {
+   "name": "FortiNAC-Subscriptions-EOO",
+   "category": "FortiNAC",
+   "end_of_order": "2024-08-08",
+   "last_service_extension": "2024-08-08",
+   "end_of_support": "2025-08-08",
+   "notice_published": "2024-05-10T06:15:37-07:00",
+   "title_raw": "FortiNAC-Subscriptions-EOO"
+  },
+  {
+   "name": "FortiNDR Cloud SaaS Throughput",
+   "category": "FortiNDRCloud",
+   "end_of_order": "2026-12-14",
+   "last_service_extension": "2026-12-14",
+   "end_of_support": "2027-12-14",
+   "notice_published": "2026-09-15T00:10:08-07:00",
+   "title_raw": "FortiNDR Cloud SaaS Throughput"
+  },
+  {
+   "name": "FortiNDR_Security_Automation_Service",
+   "category": "FortiNDRCloud",
+   "end_of_order": "2026-12-14",
+   "last_service_extension": "2026-12-14",
+   "end_of_support": "2027-12-14",
+   "notice_published": "2026-09-15T00:10:08-07:00",
+   "title_raw": "FortiNDR_Security_Automation_Service"
+  },
+  {
+   "name": "FortiNDRCloud-3rdParty-LogIngestion",
+   "category": "FortiNDRCloud",
+   "end_of_order": "2025-12-16",
+   "last_service_extension": "2025-12-16",
+   "end_of_support": "2026-12-16",
+   "notice_published": "2025-09-17T00:10:34-07:00",
+   "title_raw": "FortiNDRCloud-3rdParty-LogIngestion"
+  },
+  {
+   "name": "FortiNDRCloud-3rdParty-LogIngestion EPS to GB/day",
+   "category": "FortiNDRCloud",
+   "end_of_order": "2026-12-14",
+   "last_service_extension": "2026-12-14",
+   "end_of_support": "2027-12-14",
+   "notice_published": "2026-09-15T00:10:08-07:00",
+   "title_raw": "FortiNDRCloud-3rdParty-LogIngestion EPS to GB/day"
+  },
+  {
+   "name": "FortiNDRCloud-SaaS",
+   "category": "FortiNDRCloud",
+   "end_of_order": "2025-06-11",
+   "last_service_extension": "2025-06-11",
+   "end_of_support": "2026-06-11",
+   "notice_published": "2025-03-13T00:10:45-07:00",
+   "title_raw": "FortiNDRCloud-SaaS"
+  },
+  {
+   "name": "FortiRecorder-CLM",
+   "category": "FortiRecorder/Camera",
+   "end_of_order": "2026-07-29",
+   "last_service_extension": "2026-07-29",
+   "end_of_support": "2027-07-29",
+   "notice_published": "2026-04-30T00:10:59-07:00",
+   "title_raw": "FortiRecorder-CLM"
+  },
+  {
+   "name": "Consolidated BYOL SKUs",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-12-30",
+   "last_service_extension": "2024-12-30",
+   "end_of_support": "2025-12-30",
+   "notice_published": "2024-10-01T06:15:49-07:00",
+   "title_raw": "Consolidated BYOL SKUs"
+  },
+  {
+   "name": "FortiSandbox Office 2019 License",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-04-07",
+   "last_service_extension": "2024-04-07",
+   "end_of_support": "2025-04-07",
+   "notice_published": "2024-01-08T06:15:38-08:00",
+   "title_raw": "FortiSandbox Office 2019 License"
+  },
+  {
+   "name": "FortiSandbox Upgrade License - No Office",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-12-30",
+   "last_service_extension": "2024-12-30",
+   "end_of_support": "2025-12-30",
+   "notice_published": "2024-10-01T06:15:48-07:00",
+   "title_raw": "FortiSandbox Upgrade License - No Office"
+  },
+  {
+   "name": "FortiSandbox Win11 License",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-03-30",
+   "last_service_extension": "2024-03-30",
+   "end_of_support": "2025-03-30",
+   "notice_published": "2023-12-31T06:15:56-08:00",
+   "title_raw": "FortiSandbox Win11 License"
+  },
+  {
+   "name": "FortiSandbox Windows Cloud VM",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-10-05",
+   "last_service_extension": "2025-10-05",
+   "end_of_support": "2026-10-05",
+   "notice_published": "2025-07-23T15:34:19-07:00",
+   "title_raw": "FortiSandbox Windows Cloud VM"
+  },
+  {
+   "name": "FortiSandbox-3000F-UPG",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-05-05",
+   "last_service_extension": "2024-05-05",
+   "end_of_support": "2025-05-05",
+   "notice_published": "2024-02-05T06:15:30-08:00",
+   "title_raw": "FortiSandbox-3000F-UPG"
+  },
+  {
+   "name": "FortiSandbox-MacOS",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-10-05",
+   "last_service_extension": "2025-10-05",
+   "end_of_support": "2026-10-05",
+   "notice_published": "2025-07-23T15:33:56-07:00",
+   "title_raw": "FortiSandbox-MacOS"
+  },
+  {
+   "name": "FortiSandbox-UniversalVM",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-11-02",
+   "last_service_extension": "2025-11-02",
+   "end_of_support": "2026-11-02",
+   "notice_published": "2025-08-04T00:10:06-07:00",
+   "title_raw": "FortiSandbox-UniversalVM"
+  },
+  {
+   "name": "FortiSandbox-Upg-Lic-NoOffice2",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-12-30",
+   "last_service_extension": "2024-12-30",
+   "end_of_support": "2025-12-30",
+   "notice_published": "2024-10-01T06:15:47-07:00",
+   "title_raw": "FortiSandbox-Upg-Lic-NoOffice2"
+  },
+  {
+   "name": "FortiSandbox-Win11-v2",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-11-02",
+   "last_service_extension": "2025-11-02",
+   "end_of_support": "2026-11-02",
+   "notice_published": "2025-08-04T00:10:06-07:00",
+   "title_raw": "FortiSandbox-Win11-v2"
+  },
+  {
+   "name": "FortiSandbox-Win7-License",
+   "category": "FortiSandbox",
+   "end_of_order": "2024-12-30",
+   "last_service_extension": "2024-12-30",
+   "end_of_support": "2025-12-30",
+   "notice_published": "2024-10-31T11:50:18-07:00",
+   "title_raw": "FortiSandbox-Win7-License"
+  },
+  {
+   "name": "FortiSandbox_MS_Office_License",
+   "category": "FortiSandbox",
+   "end_of_order": "2023-01-03",
+   "last_service_extension": "2023-01-03",
+   "end_of_support": "2024-01-03",
+   "notice_published": "2022-10-27T19:36:56-07:00",
+   "title_raw": "FortiSandbox_MS_Office_License"
+  },
+  {
+   "name": "FortiSandbox_Subscriptions",
+   "category": "FortiSandbox",
+   "end_of_order": "2021-11-15",
+   "last_service_extension": "2021-11-15",
+   "end_of_support": "2022-11-15",
+   "notice_published": "2021-08-17T18:24:23-07:00",
+   "title_raw": "FortiSandbox_Subscriptions"
+  },
+  {
+   "name": "Hardware Bundle with Licensed VMs",
+   "category": "FortiSandbox",
+   "end_of_order": "2025-11-02",
+   "last_service_extension": "2025-11-02",
+   "end_of_support": "2026-11-02",
+   "notice_published": "2025-08-04T00:10:06-07:00",
+   "title_raw": "Hardware Bundle with Licensed VMs"
+  },
+  {
+   "name": "FortiSASE",
+   "category": "FortiSASE",
+   "end_of_order": "2021-04-20",
+   "last_service_extension": "2021-04-20",
+   "end_of_support": "2022-04-20",
+   "notice_published": "2021-02-12T17:09:06-08:00",
+   "title_raw": "FortiSASE"
+  },
+  {
+   "name": "FortiSASE OPAQ (Original SKUs)",
+   "category": "FortiSASE",
+   "end_of_order": "2022-06-30",
+   "last_service_extension": "2022-06-30",
+   "end_of_support": "2022-10-31",
+   "notice_published": "2022-04-01T06:15:58-07:00",
+   "title_raw": "FortiSASE OPAQ (Original SKUs)"
+  },
+  {
+   "name": "FortiSASE SIA - User-based License",
+   "category": "FortiSASE",
+   "end_of_order": "2022-09-12",
+   "last_service_extension": "2022-09-12",
+   "end_of_support": "2023-09-12",
+   "notice_published": "2022-06-29T18:44:52-07:00",
+   "title_raw": "FortiSASE SIA - User-based License"
+  },
+  {
+   "name": "FortiSASE SPA License",
+   "category": "FortiSASE",
+   "end_of_order": "2026-04-07",
+   "last_service_extension": "2026-04-07",
+   "end_of_support": "2027-04-07",
+   "notice_published": "2026-01-22T16:56:12-08:00",
+   "title_raw": "FortiSASE SPA License"
+  },
+  {
+   "name": "FortiSASE-Bandwidth-License",
+   "category": "FortiSASE",
+   "end_of_order": "2025-05-29",
+   "last_service_extension": "2025-05-29",
+   "end_of_support": "2026-05-29",
+   "notice_published": "2025-03-12T16:13:46-07:00",
+   "title_raw": "FortiSASE-Bandwidth-License"
+  },
+  {
+   "name": "FortiSASE-NFR-User-License",
+   "category": "FortiSASE",
+   "end_of_order": "2025-06-29",
+   "last_service_extension": "2025-06-29",
+   "end_of_support": "2026-06-29",
+   "notice_published": "2025-03-31T00:10:36-07:00",
+   "title_raw": "FortiSASE-NFR-User-License"
+  },
+  {
+   "name": "FortiSASE-SSPM-Addon",
+   "category": "FortiSASE",
+   "end_of_order": "2026-12-06",
+   "last_service_extension": "2026-12-06",
+   "end_of_support": "2027-12-06",
+   "notice_published": "2026-09-07T00:10:27-07:00",
+   "title_raw": "FortiSASE-SSPM-Addon"
+  },
+  {
+   "name": "FortiSASE-User-Pack-License",
+   "category": "FortiSASE",
+   "end_of_order": "2023-04-02",
+   "last_service_extension": "2023-04-02",
+   "end_of_support": "2024-04-02",
+   "notice_published": "2023-01-02T06:15:09-08:00",
+   "title_raw": "FortiSASE-User-Pack-License"
+  },
+  {
+   "name": "FortiSIEM PaaS",
+   "category": "FortiSIEM",
+   "end_of_order": "2025-03-02",
+   "last_service_extension": "2025-03-02",
+   "end_of_support": "2026-03-02",
+   "notice_published": "2024-12-02T06:15:09-08:00",
+   "title_raw": "FortiSIEM PaaS"
+  },
+  {
+   "name": "FortiSOAR",
+   "category": "FortiSOAR",
+   "end_of_order": "2021-05-18",
+   "last_service_extension": "2021-05-18",
+   "end_of_support": "2022-05-18",
+   "notice_published": "2025-06-10T14:10:19-07:00",
+   "title_raw": "FortiSOAR"
+  },
+  {
+   "name": "FortiSwitchManager",
+   "category": "FortiSwitch",
+   "end_of_order": "2026-10-29",
+   "last_service_extension": "2027-03-29",
+   "end_of_support": "2027-10-29",
+   "notice_published": "2026-11-25T11:08:00-08:00",
+   "title_raw": "FortiSwitchManager"
+  },
+  {
+   "name": "AX-P2530-22AU",
+   "category": "FortiSwitch-AX",
+   "end_of_order": "2027-01-25",
+   "last_service_extension": "2027-01-25",
+   "end_of_support": "2028-01-25",
+   "notice_published": "2026-10-27T00:10:29-07:00",
+   "title_raw": "AX-P2530-22AU"
+  },
+  {
+   "name": "AX-P1610-01P",
+   "category": "FortiTelemetry",
+   "end_of_order": "2027-01-14",
+   "last_service_extension": "2027-01-14",
+   "end_of_support": "2028-01-14",
+   "notice_published": "2026-10-16T00:10:19-07:00",
+   "title_raw": "AX-P1610-01P"
+  },
+  {
+   "name": "FortiAuthenticator Cloud EOL",
+   "category": "FortiToken",
+   "end_of_order": "2026-09-30",
+   "last_service_extension": "2026-09-30",
+   "end_of_support": "2027-09-30",
+   "notice_published": "2026-11-09T10:07:56-08:00",
+   "title_raw": "FortiAuthenticator Cloud EOL"
+  },
+  {
+   "name": "FortiToken Cloud SMS",
+   "category": "FortiToken",
+   "end_of_order": "2025-08-25",
+   "last_service_extension": "2025-08-25",
+   "end_of_support": "2026-08-25",
+   "notice_published": "2025-05-27T00:10:18-07:00",
+   "title_raw": "FortiToken Cloud SMS"
+  },
+  {
+   "name": "FortiToken-Cloud Pack Based SKUs",
+   "category": "FortiToken",
+   "end_of_order": "2025-08-25",
+   "last_service_extension": "2025-08-25",
+   "end_of_support": "2026-08-25",
+   "notice_published": "2025-05-27T00:10:18-07:00",
+   "title_raw": "FortiToken-Cloud Pack Based SKUs"
+  },
+  {
+   "name": "FortiVoice UC",
+   "category": "FortiVoice",
+   "end_of_order": "2026-07-22",
+   "last_service_extension": "2026-07-22",
+   "end_of_support": "2027-07-22",
+   "notice_published": "2026-04-23T00:10:54-07:00",
+   "title_raw": "FortiVoice UC"
+  },
+  {
+   "name": "FortiVoice-Enhanced-Call-Center",
+   "category": "FortiVoice",
+   "end_of_order": "2026-07-22",
+   "last_service_extension": "2026-07-22",
+   "end_of_support": "2027-07-22",
+   "notice_published": "2026-04-23T00:10:54-07:00",
+   "title_raw": "FortiVoice-Enhanced-Call-Center"
+  },
+  {
+   "name": "FortiAppSec Cloud",
+   "category": "FortiWeb",
+   "end_of_order": "2026-09-10",
+   "last_service_extension": "2026-09-10",
+   "end_of_support": "2027-09-10",
+   "notice_published": "2026-06-12T00:10:52-07:00",
+   "title_raw": "FortiAppSec Cloud #1"
+  },
+  {
+   "name": "FortiAppSec_Cloud",
+   "category": "FortiWeb",
+   "end_of_order": "2025-07-03",
+   "last_service_extension": "2025-07-03",
+   "end_of_support": "2026-07-03",
+   "notice_published": "2025-04-04T00:10:49-07:00",
+   "title_raw": "FortiAppSec_Cloud"
+  },
+  {
+   "name": "FortiGuard Advanced Bot Protection Service",
+   "category": "FortiWeb",
+   "end_of_order": "2025-03-31",
+   "last_service_extension": "2025-03-31",
+   "end_of_support": "2026-03-31",
+   "notice_published": "2024-12-31T06:15:55-08:00",
+   "title_raw": "FortiGuard Advanced Bot Protection Service"
+  },
+  {
+   "name": "FortiGuard_Advanced_Bot_Protection_Service_HW",
+   "category": "FortiWeb",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2026-07-30",
+   "end_of_support": "2027-07-30",
+   "notice_published": "2026-05-01T00:10:51-07:00",
+   "title_raw": "FortiGuard_Advanced_Bot_Protection_Service_HW"
+  },
+  {
+   "name": "FortiWeb Cloud Vulnerability Scanning",
+   "category": "FortiWeb",
+   "end_of_order": "2025-03-31",
+   "last_service_extension": "2025-03-31",
+   "end_of_support": "2026-03-31",
+   "notice_published": "2024-12-31T06:15:55-08:00",
+   "title_raw": "FortiWeb Cloud Vulnerability Scanning"
+  },
+  {
+   "name": "FortiWeb Private Cloud",
+   "category": "FortiWeb",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2026-09-13",
+   "end_of_support": "2027-09-13",
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiWeb Private Cloud"
+  },
+  {
+   "name": "FortiWeb-Advanced-Bundle",
+   "category": "FortiWeb",
+   "end_of_order": "2022-09-11",
+   "last_service_extension": "2022-09-11",
+   "end_of_support": "2023-09-11",
+   "notice_published": "2022-06-13T06:15:33-07:00",
+   "title_raw": "FortiWeb-Advanced-Bundle"
+  },
+  {
+   "name": "FortiWeb-Cloud-WAF-as-a-Service",
+   "category": "FortiWeb",
+   "end_of_order": "2025-03-31",
+   "last_service_extension": "2025-03-31",
+   "end_of_support": "2026-03-31",
+   "notice_published": "2025-06-03T15:33:11-07:00",
+   "title_raw": "FortiWeb-Cloud-WAF-as-a-Service"
+  },
+  {
+   "name": "FortiWeb-FortiAI-Subscription",
+   "category": "FortiWeb",
+   "end_of_order": "2026-10-30",
+   "last_service_extension": "2026-10-30",
+   "end_of_support": "2027-10-30",
+   "notice_published": "2026-08-01T00:10:26-07:00",
+   "title_raw": "FortiWeb-FortiAI-Subscription"
+  },
+  {
+   "name": "FortiWeb-VM-S-Series-Enterprise",
+   "category": "FortiWeb",
+   "end_of_order": "2024-06-30",
+   "last_service_extension": "2024-06-30",
+   "end_of_support": "2025-06-30",
+   "notice_published": "2024-04-01T06:15:56-07:00",
+   "title_raw": "FortiWeb-VM-S-Series-Enterprise"
+  },
+  {
+   "name": "Lacework_FortiCNAPP_Code_Security",
+   "category": "Lacework FortiCNAPP",
+   "end_of_order": "2026-04-13",
+   "last_service_extension": "2026-04-13",
+   "end_of_support": "2027-04-13",
+   "notice_published": "2026-01-15T16:11:31-08:00",
+   "title_raw": "Lacework_FortiCNAPP_Code_Security"
+  },
+  {
+   "name": "360 Bundle",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-01-30",
+   "last_service_extension": "2022-01-30",
+   "end_of_support": "2023-01-30",
+   "notice_published": "2021-11-01T06:15:12-07:00",
+   "title_raw": "360 Bundle"
+  },
+  {
+   "name": "ADOM Subscription License",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-04-30",
+   "last_service_extension": "2026-04-30",
+   "end_of_support": "2027-04-30",
+   "notice_published": "2026-01-30T00:10:36-08:00",
+   "title_raw": "ADOM Subscription License"
+  },
+  {
+   "name": "Advanced Bundle",
+   "category": "LicensesAndServices",
+   "end_of_order": "2024-04-02",
+   "last_service_extension": "2024-04-02",
+   "end_of_support": "2025-04-02",
+   "notice_published": "2024-01-03T06:15:13-08:00",
+   "title_raw": "Advanced Bundle"
+  },
+  {
+   "name": "Advanced Services Technical Support",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-11-30",
+   "last_service_extension": "2026-11-30",
+   "end_of_support": "2027-11-30",
+   "notice_published": "2026-10-27T13:58:28-07:00",
+   "title_raw": "Advanced Services Technical Support"
+  },
+  {
+   "name": "EOL-FortiGuard-IOC-FAZ-Appliances",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-06-30",
+   "last_service_extension": "2023-06-30",
+   "end_of_support": "2024-06-30",
+   "notice_published": "2023-04-01T06:15:19-07:00",
+   "title_raw": "EOL-FortiGuard-IOC-FAZ-Appliances"
+  },
+  {
+   "name": "FMG Cloud A-la-carte SKU",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-07-14",
+   "last_service_extension": "2022-07-14",
+   "end_of_support": "2023-07-14",
+   "notice_published": "2022-04-15T06:15:34-07:00",
+   "title_raw": "FMG Cloud A-la-carte SKU"
+  },
+  {
+   "name": "FNDN-license-update",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-10-10",
+   "last_service_extension": "2023-10-10",
+   "end_of_support": "2024-10-10",
+   "notice_published": "2023-07-12T06:15:05-07:00",
+   "title_raw": "FNDN-license-update"
+  },
+  {
+   "name": "FortiADC_Advanced_Bundle",
+   "category": "LicensesAndServices",
+   "end_of_order": "2024-03-07",
+   "last_service_extension": "2024-03-07",
+   "end_of_support": "2025-03-07",
+   "notice_published": "2023-12-08T06:15:16-08:00",
+   "title_raw": "FortiADC_Advanced_Bundle"
+  },
+  {
+   "name": "FortiAIOps",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-09-03",
+   "last_service_extension": "2027-09-03",
+   "end_of_support": "2028-09-03",
+   "notice_published": "2023-06-05T06:15:36-07:00",
+   "title_raw": "FortiAIOps"
+  },
+  {
+   "name": "FortiAnalyzer 7.0 Bundle Updates",
+   "category": "LicensesAndServices",
+   "end_of_order": "2021-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "notice_published": "2021-04-15T06:15:12-07:00",
+   "title_raw": "FortiAnalyzer 7.0 Bundle Updates"
+  },
+  {
+   "name": "FortiAnalyzer VM Outbreak Alerts Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-06-30",
+   "last_service_extension": "2023-06-30",
+   "end_of_support": "2024-06-30",
+   "notice_published": "2023-04-01T06:15:18-07:00",
+   "title_raw": "FortiAnalyzer VM Outbreak Alerts Service"
+  },
+  {
+   "name": "FortiCamera Cloud",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2026-07-30",
+   "end_of_support": "2027-07-30",
+   "notice_published": "2026-05-01T00:10:51-07:00",
+   "title_raw": "FortiCamera Cloud"
+  },
+  {
+   "name": "FortiClient EMS License - 100 Clients",
+   "category": "LicensesAndServices",
+   "end_of_order": "2020-06-28",
+   "last_service_extension": "2020-06-28",
+   "end_of_support": "2021-06-28",
+   "notice_published": "2023-04-17T10:15:57-07:00",
+   "title_raw": "FortiClient EMS License - 100 Clients"
+  },
+  {
+   "name": "FortiDAST",
+   "category": "LicensesAndServices",
+   "end_of_order": "2025-09-30",
+   "last_service_extension": "2025-09-30",
+   "end_of_support": "2026-09-30",
+   "notice_published": "2025-11-21T11:21:13-08:00",
+   "title_raw": "FortiDAST"
+  },
+  {
+   "name": "FortiDeceptor AddOns Custom VM",
+   "category": "LicensesAndServices",
+   "end_of_order": "2021-10-29",
+   "last_service_extension": "2021-10-29",
+   "end_of_support": "2022-10-29",
+   "notice_published": "2021-07-31T06:15:34-07:00",
+   "title_raw": "FortiDeceptor AddOns Custom VM"
+  },
+  {
+   "name": "FortiDeceptor-AddOn-CustomVPN",
+   "category": "LicensesAndServices",
+   "end_of_order": "2021-10-29",
+   "last_service_extension": "2021-10-29",
+   "end_of_support": "2022-10-29",
+   "notice_published": "2021-07-31T06:15:32-07:00",
+   "title_raw": "FortiDeceptor-AddOn-CustomVPN"
+  },
+  {
+   "name": "FortiEdge-FortiSwitch-Transition-to-FortiManagement",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-12-06",
+   "last_service_extension": "2026-12-06",
+   "end_of_support": "2027-12-06",
+   "notice_published": "2026-09-07T00:10:27-07:00",
+   "title_raw": "FortiEdge-FortiSwitch-Transition-to-FortiManagement"
+  },
+  {
+   "name": "FortiExtender Cloud Management Subscription",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-11-30",
+   "last_service_extension": "2022-11-30",
+   "end_of_support": "2023-11-30",
+   "notice_published": "2022-09-01T06:15:38-07:00",
+   "title_raw": "FortiExtender Cloud Management Subscription"
+  },
+  {
+   "name": "FortiFlex",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-12-29",
+   "last_service_extension": "2023-12-29",
+   "end_of_support": "2024-12-29",
+   "notice_published": "2023-09-30T06:15:54-07:00",
+   "title_raw": "FortiFlex"
+  },
+  {
+   "name": "FortiGate Cloud Advanced Subscription",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-04-07",
+   "last_service_extension": "2026-04-07",
+   "end_of_support": "2027-04-07",
+   "notice_published": "2026-01-07T00:10:03-08:00",
+   "title_raw": "FortiGate Cloud Advanced Subscription"
+  },
+  {
+   "name": "FortiGate Enterprise Bundles",
+   "category": "LicensesAndServices",
+   "end_of_order": "2024-02-04",
+   "last_service_extension": "2024-02-04",
+   "end_of_support": "2025-02-04",
+   "notice_published": "2023-11-06T06:15:50-08:00",
+   "title_raw": "FortiGate Enterprise Bundles"
+  },
+  {
+   "name": "FortiGate SDWAN & SASE Service Updates",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-04-07",
+   "last_service_extension": "2026-04-07",
+   "end_of_support": "2027-04-07",
+   "notice_published": "2026-01-07T00:10:03-08:00",
+   "title_raw": "FortiGate SDWAN & SASE Service Updates"
+  },
+  {
+   "name": "FortiGate-Cloud",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-12-06",
+   "last_service_extension": "2026-12-06",
+   "end_of_support": "2027-12-06",
+   "notice_published": "2026-09-07T00:10:27-07:00",
+   "title_raw": "FortiGate-Cloud #1"
+  },
+  {
+   "name": "FortiGuard Attack Surface Security Rating Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-04-07",
+   "last_service_extension": "2026-04-07",
+   "end_of_support": "2027-04-07",
+   "notice_published": "2026-01-07T00:10:03-08:00",
+   "title_raw": "FortiGuard Attack Surface Security Rating Service"
+  },
+  {
+   "name": "FortiGuard EDR Incident Response Hours",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-05-01",
+   "last_service_extension": "2023-05-01",
+   "end_of_support": "2024-05-01",
+   "notice_published": "2023-01-31T06:15:43-08:00",
+   "title_raw": "FortiGuard EDR Incident Response Hours"
+  },
+  {
+   "name": "FortiIPAM Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2021-05-13",
+   "last_service_extension": "2021-05-13",
+   "end_of_support": "2022-05-13",
+   "notice_published": "2021-02-12T06:15:06-08:00",
+   "title_raw": "FortiIPAM Service"
+  },
+  {
+   "name": "FortiManager Best Practice Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-04-30",
+   "last_service_extension": "2023-04-30",
+   "end_of_support": "2024-04-30",
+   "notice_published": "2023-06-16T13:56:09-07:00",
+   "title_raw": "FortiManager Best Practice Service"
+  },
+  {
+   "name": "FortiManager FortiCare Support plus BPS",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-04-30",
+   "last_service_extension": "2023-04-30",
+   "end_of_support": "2024-04-30",
+   "notice_published": "2023-06-15T18:14:58-07:00",
+   "title_raw": "FortiManager FortiCare Support plus BPS"
+  },
+  {
+   "name": "FortiManager Secure DNS License",
+   "category": "LicensesAndServices",
+   "end_of_order": "2020-04-21",
+   "last_service_extension": "2020-04-21",
+   "end_of_support": "2021-04-21",
+   "notice_published": "2020-01-22T06:15:19-08:00",
+   "title_raw": "FortiManager Secure DNS License"
+  },
+  {
+   "name": "FortiOS7 Bundle Changes (EOL)",
+   "category": "LicensesAndServices",
+   "end_of_order": "2021-11-09",
+   "last_service_extension": "2021-11-09",
+   "end_of_support": "2022-11-09",
+   "notice_published": "2021-08-11T10:16:27-07:00",
+   "title_raw": "FortiOS7 Bundle Changes (EOL)"
+  },
+  {
+   "name": "FortiProxy Client Browser Isolation",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-04-28",
+   "last_service_extension": "2026-04-28",
+   "end_of_support": "2027-04-28",
+   "notice_published": "2026-01-28T00:10:47-08:00",
+   "title_raw": "FortiProxy Client Browser Isolation"
+  },
+  {
+   "name": "FortiRecorder AI Database",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-06-28",
+   "last_service_extension": "2026-06-28",
+   "end_of_support": "2027-06-28",
+   "notice_published": "2026-03-30T00:10:23-07:00",
+   "title_raw": "FortiRecorder AI Database"
+  },
+  {
+   "name": "FortiRecorder AI Database VM",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-06-28",
+   "last_service_extension": "2026-06-28",
+   "end_of_support": "2027-06-28",
+   "notice_published": "2026-07-17T10:57:52-07:00",
+   "title_raw": "FortiRecorder AI Database VM"
+  },
+  {
+   "name": "FortiSwitch Cloud Management License",
+   "category": "LicensesAndServices",
+   "end_of_order": "2021-07-15",
+   "last_service_extension": "2021-07-15",
+   "end_of_support": "2022-07-15",
+   "notice_published": "2021-04-16T06:15:14-07:00",
+   "title_raw": "FortiSwitch Cloud Management License"
+  },
+  {
+   "name": "FortiTester_Premium_Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-05-23",
+   "last_service_extension": "2023-05-23",
+   "end_of_support": "2024-05-23",
+   "notice_published": "2023-02-22T06:15:40-08:00",
+   "title_raw": "FortiTester_Premium_Service"
+  },
+  {
+   "name": "FortiTester_Regular_Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2020-12-30",
+   "last_service_extension": "2020-12-30",
+   "end_of_support": "2021-12-30",
+   "notice_published": "2020-10-01T06:16:08-07:00",
+   "title_raw": "FortiTester_Regular_Service"
+  },
+  {
+   "name": "FortiWLM_AP_Licenses",
+   "category": "LicensesAndServices",
+   "end_of_order": "2024-08-04",
+   "last_service_extension": "2024-08-04",
+   "end_of_support": "2025-08-04",
+   "notice_published": "2024-05-06T06:15:11-07:00",
+   "title_raw": "FortiWLM_AP_Licenses"
+  },
+  {
+   "name": "InfoSec Training & Awareness Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2026-01-27",
+   "last_service_extension": "2026-01-27",
+   "end_of_support": "2027-01-27",
+   "notice_published": "2025-10-29T00:10:42-07:00",
+   "title_raw": "InfoSec Training & Awareness Service"
+  },
+  {
+   "name": "IoT Detection Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-10-31",
+   "last_service_extension": "2023-10-31",
+   "end_of_support": "2024-10-31",
+   "notice_published": "2023-08-02T06:15:08-07:00",
+   "title_raw": "IoT Detection Service"
+  },
+  {
+   "name": "Managed-FortiGate-Service-LanEdge-AddOn",
+   "category": "LicensesAndServices",
+   "end_of_order": "2025-09-28",
+   "last_service_extension": "2025-09-28",
+   "end_of_support": "2026-09-28",
+   "notice_published": "2025-06-30T00:10:09-07:00",
+   "title_raw": "Managed-FortiGate-Service-LanEdge-AddOn"
+  },
+  {
+   "name": "Overlay Controller VPN Service",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-05-26",
+   "last_service_extension": "2022-05-26",
+   "end_of_support": "2023-05-26",
+   "notice_published": "2022-03-03T18:19:47-08:00",
+   "title_raw": "Overlay Controller VPN Service"
+  },
+  {
+   "name": "SDWAN Orchestrator (EOL)",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-01-30",
+   "last_service_extension": "2022-01-30",
+   "end_of_support": "2023-01-30",
+   "notice_published": "2021-11-01T06:15:15-07:00",
+   "title_raw": "SDWAN Orchestrator (EOL)"
+  },
+  {
+   "name": "SMB Bundle",
+   "category": "LicensesAndServices",
+   "end_of_order": "2023-06-29",
+   "last_service_extension": "2023-06-29",
+   "end_of_support": "2024-06-29",
+   "notice_published": "2023-03-31T06:15:23-07:00",
+   "title_raw": "SMB Bundle"
+  },
+  {
+   "name": "SWG Protection",
+   "category": "LicensesAndServices",
+   "end_of_order": "2022-10-30",
+   "last_service_extension": "2022-10-30",
+   "end_of_support": "2023-10-30",
+   "notice_published": "2022-08-01T06:15:48-07:00",
+   "title_raw": "SWG Protection"
+  },
+  {
+   "name": "Developer_and_QA_Resource_Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-06-12",
+   "last_service_extension": "2022-06-12",
+   "end_of_support": "2023-06-12",
+   "notice_published": "2022-03-14T06:15:34-07:00",
+   "title_raw": "Developer_and_QA_Resource_Service"
+  },
+  {
+   "name": "FortiClient and EMS Professional Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-02-15",
+   "last_service_extension": "2022-02-15",
+   "end_of_support": "2023-02-15",
+   "notice_published": "2021-11-17T06:15:43-08:00",
+   "title_raw": "FortiClient and EMS Professional Service"
+  },
+  {
+   "name": "FortiClientEDRJumpStart",
+   "category": "ProfessionalServices",
+   "end_of_order": "2021-05-18",
+   "last_service_extension": "2021-05-18",
+   "end_of_support": "2022-05-18",
+   "notice_published": "2021-02-18T09:14:15-08:00",
+   "title_raw": "FortiClientEDRJumpStart"
+  },
+  {
+   "name": "FortiEDR Professional Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-02-15",
+   "last_service_extension": "2022-02-15",
+   "end_of_support": "2023-02-15",
+   "notice_published": "2021-11-17T06:15:42-08:00",
+   "title_raw": "FortiEDR Professional Service"
+  },
+  {
+   "name": "FortiGate Chassis Enablement Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-10-30",
+   "last_service_extension": "2022-10-30",
+   "end_of_support": "2023-10-30",
+   "notice_published": "2022-08-01T06:15:45-07:00",
+   "title_raw": "FortiGate Chassis Enablement Service"
+  },
+  {
+   "name": "FortiGuard_Professional_Services",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-06-12",
+   "last_service_extension": "2022-06-12",
+   "end_of_support": "2023-06-12",
+   "notice_published": "2022-03-14T06:15:31-07:00",
+   "title_raw": "FortiGuard_Professional_Services"
+  },
+  {
+   "name": "FortiManager and FortiAnalyzer Professional Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-02-15",
+   "last_service_extension": "2022-02-15",
+   "end_of_support": "2023-02-15",
+   "notice_published": "2021-11-17T06:15:41-08:00",
+   "title_raw": "FortiManager and FortiAnalyzer Professional Service"
+  },
+  {
+   "name": "Fortinet Developer Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-06-12",
+   "last_service_extension": "2022-06-12",
+   "end_of_support": "2023-06-12",
+   "notice_published": "2022-03-14T06:15:32-07:00",
+   "title_raw": "Fortinet Developer Service"
+  },
+  {
+   "name": "FortiSOAR Professional Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-02-15",
+   "last_service_extension": "2022-02-15",
+   "end_of_support": "2023-02-15",
+   "notice_published": "2021-11-17T06:15:42-08:00",
+   "title_raw": "FortiSOAR Professional Service"
+  },
+  {
+   "name": "Resource_Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2022-06-12",
+   "last_service_extension": "2022-06-12",
+   "end_of_support": "2023-06-12",
+   "notice_published": "2022-03-14T06:15:30-07:00",
+   "title_raw": "Resource_Service"
+  },
+  {
+   "name": "Security_Assessment_Service",
+   "category": "ProfessionalServices",
+   "end_of_order": "2026-03-03",
+   "last_service_extension": "2026-03-03",
+   "end_of_support": "2027-03-03",
+   "notice_published": "2025-12-03T00:11:02-08:00",
+   "title_raw": "Security_Assessment_Service"
+  },
+  {
+   "name": "Remote FortiDDoS Security Profile Analysis Service",
+   "category": "Remote FortiDDoS Security Profile Analysis",
+   "end_of_order": "2020-04-01",
+   "last_service_extension": "2020-04-01",
+   "end_of_support": "2020-04-01",
+   "notice_published": "2020-02-18T00:00:00-08:00",
+   "title_raw": "Remote FortiDDoS Security Profile Analysis Service"
+  },
+  {
+   "name": "FCX-Registration",
+   "category": "Training",
+   "end_of_order": "2026-04-28",
+   "last_service_extension": "2026-04-28",
+   "end_of_support": "2027-04-28",
+   "notice_published": "2026-01-28T00:10:47-08:00",
+   "title_raw": "FCX-Registration"
+  },
+  {
+   "name": "SAT_Seat_Based_SKUs",
+   "category": "Training",
+   "end_of_order": "2026-01-27",
+   "last_service_extension": "2026-01-27",
+   "end_of_support": "2027-01-27",
+   "notice_published": "2025-10-29T00:10:42-07:00",
+   "title_raw": "SAT_Seat_Based_SKUs"
+  },
+  {
+   "name": "Training_2024",
+   "category": "Training",
+   "end_of_order": "2026-01-06",
+   "last_service_extension": "2026-01-06",
+   "end_of_support": "2027-01-06",
+   "notice_published": "2025-10-08T00:10:43-07:00",
+   "title_raw": "Training_2024 #1"
+  },
+  {
+   "name": "Zonefox",
+   "category": "Zonefox",
+   "end_of_order": "2019-06-30",
+   "last_service_extension": "2019-06-30",
+   "end_of_support": "2021-12-31",
+   "notice_published": "2020-02-07T10:15:00-08:00",
+   "title_raw": "Zonefox"
+  }
+ ]
+}

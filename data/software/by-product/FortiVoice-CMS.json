@@ -1,0 +1,15 @@
+{
+ "product": "FortiVoice CMS",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiVoice CMS",
+   "version": "1.0",
+   "release": "2015-12-02",
+   "end_of_engineering_support": "2018-12-02",
+   "end_of_support": "2020-06-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoice CMS 1.0"
+  }
+ ]
+}

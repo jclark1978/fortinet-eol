@@ -1,0 +1,33 @@
+{
+ "product": "FortiVoice SMB",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiVoice SMB",
+   "version": "5.0",
+   "release": "2014-11-25",
+   "end_of_engineering_support": "2017-11-25",
+   "end_of_support": "2019-05-25",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoice SMB 5.0"
+  },
+  {
+   "product": "FortiVoice SMB",
+   "version": "5.1",
+   "release": "2015-07-16",
+   "end_of_engineering_support": "2018-07-16",
+   "end_of_support": "2020-01-16",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoice SMB 5.1"
+  },
+  {
+   "product": "FortiVoice SMB",
+   "version": "5.2",
+   "release": "2015-11-24",
+   "end_of_engineering_support": "2018-11-24",
+   "end_of_support": "2020-05-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiVoice SMB 5.2"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "how_to_use": "Pick the dataset, read its index.json, then read only the file it points to. hardware = appliances, models and accessories (End of Order, Last Service Extension, End of Support). software = OS and application releases by major.minor version (Release, End of Engineering Support, End of Support). services = subscriptions, bundles, licenses and professional services (End of Order, Last Service Extension, End of Support). Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
+ "datasets": {
+  "hardware": {
+   "index": "hardware/index.json",
+   "record_count": 1492,
+   "feed_last_build_date": "2026-11-25T11:08:00-08:00",
+   "source": "https://support.fortinet.com/rss/Hardware.xml"
+  },
+  "software": {
+   "index": "software/index.json",
+   "record_count": 774,
+   "feed_last_build_date": "2026-11-27T04:56:51-08:00",
+   "source": "https://support.fortinet.com/rss/Software.xml"
+  },
+  "services": {
+   "index": "services/index.json",
+   "record_count": 157,
+   "feed_last_build_date": "2026-11-25T11:08:00-08:00",
+   "source": "https://support.fortinet.com/rss/Services.xml"
+  }
+ }
+}

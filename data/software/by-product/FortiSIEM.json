@@ -1,0 +1,195 @@
+{
+ "product": "FortiSIEM",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSIEM",
+   "version": "4.9",
+   "release": "2017-05-16",
+   "end_of_engineering_support": "2020-05-16",
+   "end_of_support": "2021-11-16",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSIEM 4.9"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "4.10",
+   "release": "2017-09-12",
+   "end_of_engineering_support": "2020-09-12",
+   "end_of_support": "2022-03-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiSIEM 4.10"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "5.0",
+   "release": "2018-04-04",
+   "end_of_engineering_support": "2021-04-04",
+   "end_of_support": "2022-10-04",
+   "notice_published": "2022-01-21T05:23:12-08:00",
+   "title": "FortiSIEM 5.0"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "5.1",
+   "release": "2018-09-05",
+   "end_of_engineering_support": "2021-09-05",
+   "end_of_support": "2023-03-05",
+   "notice_published": "2022-01-21T05:22:58-08:00",
+   "title": "FortiSIEM 5.1"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "5.2",
+   "release": "2019-03-19",
+   "end_of_engineering_support": "2022-03-19",
+   "end_of_support": "2023-09-19",
+   "notice_published": "2022-01-21T05:23:28-08:00",
+   "title": "FortiSIEM 5.2"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "5.3",
+   "release": "2020-04-20",
+   "end_of_engineering_support": "2023-04-20",
+   "end_of_support": "2024-10-20",
+   "notice_published": "2020-10-28T06:25:05-07:00",
+   "title": "FortiSIEM 5.3"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "5.4",
+   "release": "2020-10-12",
+   "end_of_engineering_support": "2023-10-12",
+   "end_of_support": "2025-04-12",
+   "notice_published": "2020-10-28T06:25:19-07:00",
+   "title": "FortiSIEM 5.4"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.1",
+   "release": "2020-09-08",
+   "end_of_engineering_support": "2023-09-08",
+   "end_of_support": "2025-03-08",
+   "notice_published": "2021-07-09T05:29:57-07:00",
+   "title": "FortiSIEM 6.1"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.2",
+   "release": "2021-03-22",
+   "end_of_engineering_support": "2024-03-22",
+   "end_of_support": "2025-09-22",
+   "notice_published": "2021-03-23T02:19:58-07:00",
+   "title": "FortiSIEM 6.2"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.3",
+   "release": "2021-07-08",
+   "end_of_engineering_support": "2024-07-08",
+   "end_of_support": "2026-01-08",
+   "notice_published": "2021-07-09T05:30:07-07:00",
+   "title": "FortiSIEM 6.3"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.4",
+   "release": "2022-01-18",
+   "end_of_engineering_support": "2025-01-18",
+   "end_of_support": "2026-07-18",
+   "notice_published": "2022-01-21T05:22:37-08:00",
+   "title": "FortiSIEM 6.4"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.5",
+   "release": "2022-05-09",
+   "end_of_engineering_support": "2025-05-09",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:32:28-07:00",
+   "title": "FortiSIEM 6.5"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.6",
+   "release": "2022-07-26",
+   "end_of_engineering_support": "2025-07-26",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:33:19-07:00",
+   "title": "FortiSIEM 6.6"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "6.7",
+   "release": "2023-01-03",
+   "end_of_engineering_support": "2026-01-03",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:36:28-07:00",
+   "title": "FortiSIEM 6.7"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.0",
+   "release": "2023-06-05",
+   "end_of_engineering_support": "2026-06-05",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:37:35-07:00",
+   "title": "FortiSIEM 7.0"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.1",
+   "release": "2023-10-15",
+   "end_of_engineering_support": "2026-10-09",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:38:53-07:00",
+   "title": "FortiSIEM 7.1"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.2",
+   "release": "2024-06-07",
+   "end_of_engineering_support": "2026-10-09",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:39:32-07:00",
+   "title": "FortiSIEM 7.2"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.3",
+   "release": "2024-12-16",
+   "end_of_engineering_support": "2026-10-09",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:38:23-07:00",
+   "title": "FortiSIEM 7.3"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.4",
+   "release": "2025-06-11",
+   "end_of_engineering_support": "2026-10-09",
+   "end_of_support": "2026-10-09",
+   "notice_published": "2026-10-16T06:39:46-07:00",
+   "title": "FortiSIEM 7.4"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.5",
+   "release": "2025-12-22",
+   "end_of_engineering_support": "2028-12-22",
+   "end_of_support": "2030-06-22",
+   "notice_published": "2026-10-16T06:46:15-07:00",
+   "title": "FortiSIEM 7.5"
+  },
+  {
+   "product": "FortiSIEM",
+   "version": "7.6",
+   "release": "2026-08-21",
+   "end_of_engineering_support": "2029-08-21",
+   "end_of_support": "2031-02-21",
+   "notice_published": "2026-10-16T06:44:31-07:00",
+   "title": "FortiSIEM 7.6"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "product": "enSilo Linux/MacOS Collector",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "enSilo Linux/MacOS Collector",
+   "version": "2.7",
+   "release": "2018-06-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2020-10-01",
+   "notice_published": "2020-07-28T07:24:40-07:00",
+   "title": "enSilo Linux/MacOS Collector 2.7"
+  },
+  {
+   "product": "enSilo Linux/MacOS Collector",
+   "version": "3.0",
+   "release": "2018-08-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2020-10-01",
+   "notice_published": "2020-07-30T09:25:29-07:00",
+   "title": "enSilo Linux/MacOS Collector 3.0"
+  }
+ ]
+}

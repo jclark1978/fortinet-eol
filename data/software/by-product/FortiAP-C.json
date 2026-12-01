@@ -1,0 +1,24 @@
+{
+ "product": "FortiAP-C",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiAP-C",
+   "version": "5.2",
+   "release": "2016-03-22",
+   "end_of_engineering_support": "2019-03-22",
+   "end_of_support": "2020-09-22",
+   "notice_published": "2022-04-29T05:14:08-07:00",
+   "title": "FortiAP-C 5.2"
+  },
+  {
+   "product": "FortiAP-C",
+   "version": "5.4",
+   "release": "2018-01-04",
+   "end_of_engineering_support": "2021-01-04",
+   "end_of_support": "2022-07-04",
+   "notice_published": "2022-04-29T05:14:33-07:00",
+   "title": "FortiAP-C 5.4"
+  }
+ ]
+}

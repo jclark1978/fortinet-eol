@@ -1,0 +1,51 @@
+{
+ "product": "FortiPrivateCloud",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiPrivateCloud",
+   "version": "2.1",
+   "release": "2015-03-31",
+   "end_of_engineering_support": "2018-03-31",
+   "end_of_support": "2019-10-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPrivateCloud 2.1"
+  },
+  {
+   "product": "FortiPrivateCloud",
+   "version": "2.2",
+   "release": "2015-07-31",
+   "end_of_engineering_support": "2018-07-31",
+   "end_of_support": "2020-01-31",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPrivateCloud 2.2"
+  },
+  {
+   "product": "FortiPrivateCloud",
+   "version": "2.3",
+   "release": "2016-01-29",
+   "end_of_engineering_support": "2019-01-29",
+   "end_of_support": "2020-07-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPrivateCloud 2.3"
+  },
+  {
+   "product": "FortiPrivateCloud",
+   "version": "2.4",
+   "release": "2016-05-09",
+   "end_of_engineering_support": "2019-05-09",
+   "end_of_support": "2020-11-09",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPrivateCloud 2.4"
+  },
+  {
+   "product": "FortiPrivateCloud",
+   "version": "2.5",
+   "release": "2016-06-30",
+   "end_of_engineering_support": "2019-06-30",
+   "end_of_support": "2020-12-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiPrivateCloud 2.5"
+  }
+ ]
+}

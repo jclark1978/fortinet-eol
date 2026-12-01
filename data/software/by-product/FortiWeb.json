@@ -1,0 +1,258 @@
+{
+ "product": "FortiWeb",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiWeb",
+   "version": "3.1",
+   "release": "2009-04-20",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-04-20",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb 3.1"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "3.2",
+   "release": "2009-06-04",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-06-04",
+   "notice_published": "2021-07-23T08:42:08-07:00",
+   "title": "FortiWeb 3.2"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "3.3",
+   "release": "2009-09-03",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-09-03",
+   "notice_published": "2021-07-23T08:42:21-07:00",
+   "title": "FortiWeb 3.3"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "4.0",
+   "release": "2010-03-12",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-03-12",
+   "notice_published": "2021-07-23T08:42:33-07:00",
+   "title": "FortiWeb 4.0"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "4.1",
+   "release": "2010-08-03",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-08-03",
+   "notice_published": "2021-07-23T08:42:42-07:00",
+   "title": "FortiWeb 4.1"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "4.2",
+   "release": "2011-02-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-02-01",
+   "notice_published": "2021-07-23T08:42:56-07:00",
+   "title": "FortiWeb 4.2"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "4.3",
+   "release": "2011-08-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-08-01",
+   "notice_published": "2021-07-23T08:43:04-07:00",
+   "title": "FortiWeb 4.3"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "4.4",
+   "release": "2012-06-22",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-06-22",
+   "notice_published": "2021-07-23T08:43:13-07:00",
+   "title": "FortiWeb 4.4"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.0",
+   "release": "2013-05-17",
+   "end_of_engineering_support": "2016-05-17",
+   "end_of_support": "2017-11-17",
+   "notice_published": "2021-07-23T08:43:25-07:00",
+   "title": "FortiWeb 5.0"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.1",
+   "release": "2014-01-20",
+   "end_of_engineering_support": null,
+   "end_of_support": "2017-07-20",
+   "notice_published": "2021-07-23T08:44:23-07:00",
+   "title": "FortiWeb 5.1"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.2",
+   "release": "2014-04-22",
+   "end_of_engineering_support": null,
+   "end_of_support": "2017-11-01",
+   "notice_published": "2021-07-23T08:44:32-07:00",
+   "title": "FortiWeb 5.2"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.3",
+   "release": "2014-09-02",
+   "end_of_engineering_support": "2017-09-02",
+   "end_of_support": "2018-03-02",
+   "notice_published": "2021-07-23T08:44:50-07:00",
+   "title": "FortiWeb 5.3"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.4",
+   "release": "2015-08-14",
+   "end_of_engineering_support": "2018-08-14",
+   "end_of_support": "2018-08-14",
+   "notice_published": "2021-07-23T08:45:02-07:00",
+   "title": "FortiWeb 5.4"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.5",
+   "release": "2015-12-15",
+   "end_of_engineering_support": "2018-12-15",
+   "end_of_support": "2018-12-15",
+   "notice_published": "2021-07-23T08:45:13-07:00",
+   "title": "FortiWeb 5.5"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.6",
+   "release": "2016-09-26",
+   "end_of_engineering_support": "2019-09-26",
+   "end_of_support": "2019-09-26",
+   "notice_published": "2021-07-23T08:45:26-07:00",
+   "title": "FortiWeb 5.6"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.7",
+   "release": "2017-01-18",
+   "end_of_engineering_support": "2020-01-18",
+   "end_of_support": "2021-07-18",
+   "notice_published": "2021-07-23T08:45:34-07:00",
+   "title": "FortiWeb 5.7"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.8",
+   "release": "2017-04-27",
+   "end_of_engineering_support": "2020-04-27",
+   "end_of_support": "2021-10-27",
+   "notice_published": "2021-07-23T08:45:42-07:00",
+   "title": "FortiWeb 5.8"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "5.9",
+   "release": "2018-03-20",
+   "end_of_engineering_support": "2021-03-20",
+   "end_of_support": "2022-09-20",
+   "notice_published": "2021-07-23T08:45:51-07:00",
+   "title": "FortiWeb 5.9"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "6.0",
+   "release": "2018-05-23",
+   "end_of_engineering_support": "2021-05-23",
+   "end_of_support": "2022-11-23",
+   "notice_published": "2021-07-23T08:45:58-07:00",
+   "title": "FortiWeb 6.0"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "6.1",
+   "release": "2019-03-27",
+   "end_of_engineering_support": "2022-03-27",
+   "end_of_support": "2023-09-27",
+   "notice_published": "2021-07-23T08:46:06-07:00",
+   "title": "FortiWeb 6.1"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "6.2",
+   "release": "2019-09-30",
+   "end_of_engineering_support": "2022-09-30",
+   "end_of_support": "2024-03-30",
+   "notice_published": "2021-07-23T08:46:18-07:00",
+   "title": "FortiWeb 6.2"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "6.3",
+   "release": "2020-01-21",
+   "end_of_engineering_support": "2023-01-21",
+   "end_of_support": "2024-07-21",
+   "notice_published": "2021-07-23T08:46:27-07:00",
+   "title": "FortiWeb 6.3"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "6.4",
+   "release": "2021-07-02",
+   "end_of_engineering_support": "2023-04-01",
+   "end_of_support": "2023-10-01",
+   "notice_published": "2023-02-03T06:34:00-08:00",
+   "title": "FortiWeb 6.4"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "7.0",
+   "release": "2022-01-19",
+   "end_of_engineering_support": "2025-01-19",
+   "end_of_support": "2026-07-19",
+   "notice_published": "2022-01-21T05:21:14-08:00",
+   "title": "FortiWeb 7.0"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "7.2",
+   "release": "2022-12-16",
+   "end_of_engineering_support": "2025-12-16",
+   "end_of_support": "2027-06-16",
+   "notice_published": "2022-12-19T08:24:13-08:00",
+   "title": "FortiWeb 7.2"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "7.4",
+   "release": "2023-07-25",
+   "end_of_engineering_support": "2026-07-25",
+   "end_of_support": "2028-01-25",
+   "notice_published": "2023-07-26T05:25:01-07:00",
+   "title": "FortiWeb 7.4"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "7.6",
+   "release": "2024-06-25",
+   "end_of_engineering_support": "2027-06-25",
+   "end_of_support": "2028-12-25",
+   "notice_published": "2024-06-26T08:23:52-07:00",
+   "title": "FortiWeb 7.6"
+  },
+  {
+   "product": "FortiWeb",
+   "version": "8.0",
+   "release": "2025-07-28",
+   "end_of_engineering_support": "2028-07-28",
+   "end_of_support": "2030-01-28",
+   "notice_published": "2025-07-28T11:57:11-07:00",
+   "title": "FortiWeb 8.0"
+  }
+ ]
+}

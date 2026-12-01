@@ -1,0 +1,60 @@
+{
+ "product": "FortiCarrier",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiCarrier",
+   "version": "4.0",
+   "release": "2009-03-23",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-03-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCarrier 4.0"
+  },
+  {
+   "product": "FortiCarrier",
+   "version": "4.1",
+   "release": "2009-08-24",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-08-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCarrier 4.1"
+  },
+  {
+   "product": "FortiCarrier",
+   "version": "4.2",
+   "release": "2010-03-31",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-03-31",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCarrier 4.2"
+  },
+  {
+   "product": "FortiCarrier",
+   "version": "4.3",
+   "release": "2011-03-18",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-03-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCarrier 4.3"
+  },
+  {
+   "product": "FortiCarrier",
+   "version": "5.0",
+   "release": "2012-11-01",
+   "end_of_engineering_support": "2015-11-01",
+   "end_of_support": "2017-05-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiCarrier 5.0"
+  },
+  {
+   "product": "FortiCarrier",
+   "version": "5.4",
+   "release": "2017-06-05",
+   "end_of_engineering_support": "2020-12-31",
+   "end_of_support": "2022-12-31",
+   "notice_published": "2020-09-01T04:44:52-07:00",
+   "title": "FortiCarrier 5.4"
+  }
+ ]
+}

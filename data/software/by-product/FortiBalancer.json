@@ -1,0 +1,60 @@
+{
+ "product": "FortiBalancer",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiBalancer",
+   "version": "8.1",
+   "release": "2011-05-20",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-05-20",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBalancer 8.1"
+  },
+  {
+   "product": "FortiBalancer",
+   "version": "8.2",
+   "release": "2011-07-26",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-07-26",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBalancer 8.2"
+  },
+  {
+   "product": "FortiBalancer",
+   "version": "8.3",
+   "release": "2012-07-25",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-07-25",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBalancer 8.3"
+  },
+  {
+   "product": "FortiBalancer",
+   "version": "8.4",
+   "release": "2013-03-22",
+   "end_of_engineering_support": "2016-03-22",
+   "end_of_support": "2017-09-22",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBalancer 8.4"
+  },
+  {
+   "product": "FortiBalancer",
+   "version": "8.5",
+   "release": "2015-04-24",
+   "end_of_engineering_support": "2018-04-24",
+   "end_of_support": "2019-10-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBalancer 8.5"
+  },
+  {
+   "product": "FortiBalancer",
+   "version": "8.6",
+   "release": "2016-08-10",
+   "end_of_engineering_support": "2019-08-10",
+   "end_of_support": "2021-02-10",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBalancer 8.6"
+  }
+ ]
+}

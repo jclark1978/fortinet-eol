@@ -1,0 +1,78 @@
+{
+ "product": "FortiDB",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiDB",
+   "version": "3.2",
+   "release": "2008-12-19",
+   "end_of_engineering_support": null,
+   "end_of_support": "2011-12-19",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 3.2"
+  },
+  {
+   "product": "FortiDB",
+   "version": "4.0",
+   "release": "2009-10-30",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-10-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 4.0"
+  },
+  {
+   "product": "FortiDB",
+   "version": "4.1",
+   "release": "2010-08-03",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-08-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 4.1"
+  },
+  {
+   "product": "FortiDB",
+   "version": "4.2",
+   "release": "2011-01-26",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-01-26",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 4.2"
+  },
+  {
+   "product": "FortiDB",
+   "version": "4.3",
+   "release": "2011-07-29",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-07-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 4.3"
+  },
+  {
+   "product": "FortiDB",
+   "version": "4.4",
+   "release": "2012-01-23",
+   "end_of_engineering_support": null,
+   "end_of_support": "2015-01-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 4.4"
+  },
+  {
+   "product": "FortiDB",
+   "version": "5.0",
+   "release": "2013-06-03",
+   "end_of_engineering_support": "2016-06-03",
+   "end_of_support": "2017-12-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 5.0"
+  },
+  {
+   "product": "FortiDB",
+   "version": "5.1",
+   "release": "2013-07-29",
+   "end_of_engineering_support": "2016-07-29",
+   "end_of_support": "2018-01-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDB 5.1"
+  }
+ ]
+}

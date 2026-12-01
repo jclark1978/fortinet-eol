@@ -1,0 +1,168 @@
+{
+ "product": "FortiDDoS-B/E",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "3.1",
+   "release": "2012-08-16",
+   "end_of_engineering_support": "2015-08-16",
+   "end_of_support": "2017-02-16",
+   "notice_published": "2020-04-15T08:24:49-07:00",
+   "title": "FortiDDoS-B/E 3.1"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "3.2",
+   "release": "2013-05-23",
+   "end_of_engineering_support": "2016-05-23",
+   "end_of_support": "2017-11-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiDDoS-B/E 3.2"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.0",
+   "release": "2014-02-19",
+   "end_of_engineering_support": "2017-02-19",
+   "end_of_support": "2018-08-19",
+   "notice_published": "2020-11-06T03:40:35-08:00",
+   "title": "FortiDDoS-B/E 4.0"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.1",
+   "release": "2014-06-03",
+   "end_of_engineering_support": "2017-06-03",
+   "end_of_support": "2018-12-03",
+   "notice_published": "2020-11-06T03:40:57-08:00",
+   "title": "FortiDDoS-B/E 4.1"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.2",
+   "release": "2016-03-01",
+   "end_of_engineering_support": "2019-03-01",
+   "end_of_support": "2020-09-01",
+   "notice_published": "2020-11-06T03:41:16-08:00",
+   "title": "FortiDDoS-B/E 4.2"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.3",
+   "release": "2017-03-09",
+   "end_of_engineering_support": "2020-03-09",
+   "end_of_support": "2021-09-09",
+   "notice_published": "2020-11-06T03:41:27-08:00",
+   "title": "FortiDDoS-B/E 4.3"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.4",
+   "release": "2017-08-18",
+   "end_of_engineering_support": "2020-08-18",
+   "end_of_support": "2022-02-18",
+   "notice_published": "2020-11-06T03:41:40-08:00",
+   "title": "FortiDDoS-B/E 4.4"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.5",
+   "release": "2018-03-14",
+   "end_of_engineering_support": "2021-03-14",
+   "end_of_support": "2022-09-14",
+   "notice_published": "2020-11-06T03:41:52-08:00",
+   "title": "FortiDDoS-B/E 4.5"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.6",
+   "release": "2018-06-25",
+   "end_of_engineering_support": "2021-06-25",
+   "end_of_support": "2022-12-25",
+   "notice_published": "2020-11-06T03:42:06-08:00",
+   "title": "FortiDDoS-B/E 4.6"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "4.7",
+   "release": "2018-12-28",
+   "end_of_engineering_support": "2021-12-28",
+   "end_of_support": "2023-06-28",
+   "notice_published": "2020-11-06T03:42:26-08:00",
+   "title": "FortiDDoS-B/E 4.7"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.0",
+   "release": "2018-12-28",
+   "end_of_engineering_support": "2021-12-28",
+   "end_of_support": "2023-06-28",
+   "notice_published": "2020-11-06T03:36:11-08:00",
+   "title": "FortiDDoS-B/E 5.0"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.1",
+   "release": "2019-04-26",
+   "end_of_engineering_support": "2022-04-26",
+   "end_of_support": "2023-10-26",
+   "notice_published": "2020-11-06T03:36:26-08:00",
+   "title": "FortiDDoS-B/E 5.1"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.2",
+   "release": "2019-09-13",
+   "end_of_engineering_support": "2022-09-13",
+   "end_of_support": "2024-03-13",
+   "notice_published": "2020-11-06T03:37:00-08:00",
+   "title": "FortiDDoS-B/E 5.2"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.3",
+   "release": "2020-09-03",
+   "end_of_engineering_support": "2023-09-03",
+   "end_of_support": "2025-03-03",
+   "notice_published": "2020-11-06T03:37:13-08:00",
+   "title": "FortiDDoS-B/E 5.3"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.4",
+   "release": "2020-11-05",
+   "end_of_engineering_support": "2023-11-05",
+   "end_of_support": "2025-05-05",
+   "notice_published": "2020-11-06T03:37:34-08:00",
+   "title": "FortiDDoS-B/E 5.4"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.5",
+   "release": "2021-09-01",
+   "end_of_engineering_support": "2024-09-01",
+   "end_of_support": "2026-03-01",
+   "notice_published": "2021-09-02T05:51:30-07:00",
+   "title": "FortiDDoS-B/E 5.5"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.6",
+   "release": "2022-05-11",
+   "end_of_engineering_support": "2025-05-11",
+   "end_of_support": "2026-11-11",
+   "notice_published": "2022-05-11T13:48:55-07:00",
+   "title": "FortiDDoS-B/E 5.6"
+  },
+  {
+   "product": "FortiDDoS-B/E",
+   "version": "5.7",
+   "release": "2023-02-27",
+   "end_of_engineering_support": "2026-02-27",
+   "end_of_support": "2027-08-27",
+   "notice_published": "2023-02-27T13:08:43-08:00",
+   "title": "FortiDDoS-B/E 5.7"
+  }
+ ]
+}

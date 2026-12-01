@@ -1,0 +1,15 @@
+{
+ "product": "FortiLog",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiLog",
+   "version": "1.6",
+   "release": "2005-02-18",
+   "end_of_engineering_support": null,
+   "end_of_support": "2008-02-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiLog 1.6"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "product": "AscenLink LinkOS",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "AscenLink LinkOS",
+   "version": "7.0",
+   "release": "2013-08-05",
+   "end_of_engineering_support": "2016-08-05",
+   "end_of_support": "2018-02-05",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "AscenLink LinkOS 7.0"
+  },
+  {
+   "product": "AscenLink LinkOS",
+   "version": "7.1",
+   "release": "2014-01-20",
+   "end_of_engineering_support": "2017-01-20",
+   "end_of_support": "2018-07-20",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "AscenLink LinkOS 7.1"
+  },
+  {
+   "product": "AscenLink LinkOS",
+   "version": "7.2",
+   "release": "2014-12-12",
+   "end_of_engineering_support": "2017-12-12",
+   "end_of_support": "2019-06-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "AscenLink LinkOS 7.2"
+  }
+ ]
+}

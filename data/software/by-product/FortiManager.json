@@ -1,0 +1,195 @@
+{
+ "product": "FortiManager",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiManager",
+   "version": "3.3",
+   "release": "2007-01-31",
+   "end_of_engineering_support": null,
+   "end_of_support": "2010-01-31",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 3.3"
+  },
+  {
+   "product": "FortiManager",
+   "version": "3.4",
+   "release": "2007-03-09",
+   "end_of_engineering_support": null,
+   "end_of_support": "2010-03-09",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 3.4"
+  },
+  {
+   "product": "FortiManager",
+   "version": "3.5",
+   "release": "2007-07-11",
+   "end_of_engineering_support": null,
+   "end_of_support": "2010-07-11",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 3.5"
+  },
+  {
+   "product": "FortiManager",
+   "version": "3.6",
+   "release": "2008-02-11",
+   "end_of_engineering_support": null,
+   "end_of_support": "2011-02-11",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 3.6"
+  },
+  {
+   "product": "FortiManager",
+   "version": "3.7",
+   "release": "2008-07-23",
+   "end_of_engineering_support": null,
+   "end_of_support": "2011-07-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 3.7"
+  },
+  {
+   "product": "FortiManager",
+   "version": "4.0",
+   "release": "2009-03-12",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-03-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 4.0"
+  },
+  {
+   "product": "FortiManager",
+   "version": "4.1",
+   "release": "2009-09-11",
+   "end_of_engineering_support": null,
+   "end_of_support": "2012-09-11",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 4.1"
+  },
+  {
+   "product": "FortiManager",
+   "version": "4.2",
+   "release": "2010-04-03",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-04-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 4.2"
+  },
+  {
+   "product": "FortiManager",
+   "version": "4.3",
+   "release": "2011-06-30",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-06-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 4.3"
+  },
+  {
+   "product": "FortiManager",
+   "version": "5.0",
+   "release": "2012-11-01",
+   "end_of_engineering_support": "2015-11-01",
+   "end_of_support": "2017-05-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 5.0"
+  },
+  {
+   "product": "FortiManager",
+   "version": "5.2",
+   "release": "2014-08-23",
+   "end_of_engineering_support": "2017-08-23",
+   "end_of_support": "2019-02-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 5.2"
+  },
+  {
+   "product": "FortiManager",
+   "version": "5.4",
+   "release": "2016-02-17",
+   "end_of_engineering_support": "2019-02-17",
+   "end_of_support": "2020-08-17",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 5.4"
+  },
+  {
+   "product": "FortiManager",
+   "version": "5.6",
+   "release": "2017-07-27",
+   "end_of_engineering_support": "2020-07-27",
+   "end_of_support": "2022-01-27",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 5.6"
+  },
+  {
+   "product": "FortiManager",
+   "version": "6.0",
+   "release": "2018-04-18",
+   "end_of_engineering_support": "2021-04-18",
+   "end_of_support": "2022-10-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiManager 6.0"
+  },
+  {
+   "product": "FortiManager",
+   "version": "6.2",
+   "release": "2019-04-11",
+   "end_of_engineering_support": "2022-04-11",
+   "end_of_support": "2023-10-11",
+   "notice_published": "2020-01-16T06:56:03-08:00",
+   "title": "FortiManager 6.2"
+  },
+  {
+   "product": "FortiManager",
+   "version": "6.4",
+   "release": "2020-04-09",
+   "end_of_engineering_support": "2023-04-09",
+   "end_of_support": "2024-10-09",
+   "notice_published": "2024-12-16T06:54:49-08:00",
+   "title": "FortiManager 6.4"
+  },
+  {
+   "product": "FortiManager",
+   "version": "7.0",
+   "release": "2021-04-22",
+   "end_of_engineering_support": "2024-04-22",
+   "end_of_support": "2025-10-22",
+   "notice_published": "2021-04-23T08:53:53-07:00",
+   "title": "FortiManager 7.0"
+  },
+  {
+   "product": "FortiManager",
+   "version": "7.2",
+   "release": "2022-04-11",
+   "end_of_engineering_support": "2025-04-11",
+   "end_of_support": "2026-10-11",
+   "notice_published": "2024-12-16T06:55:03-08:00",
+   "title": "FortiManager 7.2"
+  },
+  {
+   "product": "FortiManager",
+   "version": "7.4",
+   "release": "2023-05-15",
+   "end_of_engineering_support": "2027-05-15",
+   "end_of_support": "2028-11-15",
+   "notice_published": "2026-03-27T11:41:28-07:00",
+   "title": "FortiManager 7.4"
+  },
+  {
+   "product": "FortiManager",
+   "version": "7.6",
+   "release": "2024-07-29",
+   "end_of_engineering_support": "2028-07-29",
+   "end_of_support": "2030-01-29",
+   "notice_published": "2026-06-10T14:59:12-07:00",
+   "title": "FortiManager 7.6"
+  },
+  {
+   "product": "FortiManager",
+   "version": "8.0",
+   "release": "2026-04-21",
+   "end_of_engineering_support": "2029-04-21",
+   "end_of_support": "2030-10-21",
+   "notice_published": "2026-04-21T11:08:14-07:00",
+   "title": "FortiManager 8.0"
+  }
+ ]
+}

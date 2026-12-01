@@ -1,0 +1,24 @@
+{
+ "product": "FortiHypervisor",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiHypervisor",
+   "version": "1.0",
+   "release": "2016-06-29",
+   "end_of_engineering_support": "2019-06-29",
+   "end_of_support": "2020-12-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiHypervisor 1.0"
+  },
+  {
+   "product": "FortiHypervisor",
+   "version": "1.1",
+   "release": "2017-06-13",
+   "end_of_engineering_support": "2020-06-13",
+   "end_of_support": "2021-12-13",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiHypervisor 1.1"
+  }
+ ]
+}

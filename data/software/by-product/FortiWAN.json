@@ -1,0 +1,78 @@
+{
+ "product": "FortiWAN",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiWAN",
+   "version": "4.0",
+   "release": "2015-03-24",
+   "end_of_engineering_support": "2018-03-24",
+   "end_of_support": "2019-09-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 4.0"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "4.1",
+   "release": "2015-10-14",
+   "end_of_engineering_support": "2018-10-14",
+   "end_of_support": "2020-04-14",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 4.1"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "4.2",
+   "release": "2016-02-18",
+   "end_of_engineering_support": "2019-02-18",
+   "end_of_support": "2020-08-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 4.2"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "4.3",
+   "release": "2016-11-16",
+   "end_of_engineering_support": "2019-11-16",
+   "end_of_support": "2021-05-16",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 4.3"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "4.4",
+   "release": "2017-05-04",
+   "end_of_engineering_support": "2020-05-03",
+   "end_of_support": "2021-11-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 4.4"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "4.5",
+   "release": "2017-10-06",
+   "end_of_engineering_support": "2020-10-06",
+   "end_of_support": "2022-04-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 4.5"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "5.1",
+   "release": "2018-10-30",
+   "end_of_engineering_support": "2021-10-30",
+   "end_of_support": "2023-04-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWAN 5.1"
+  },
+  {
+   "product": "FortiWAN",
+   "version": "5.2",
+   "release": "2019-04-04",
+   "end_of_engineering_support": "2022-04-04",
+   "end_of_support": "2023-10-04",
+   "notice_published": "2022-09-21T05:38:38-07:00",
+   "title": "FortiWAN 5.2"
+  }
+ ]
+}

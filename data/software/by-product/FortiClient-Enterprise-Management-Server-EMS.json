@@ -1,0 +1,87 @@
+{
+ "product": "FortiClient Enterprise Management Server (EMS)",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "1.0",
+   "release": "2015-10-09",
+   "end_of_engineering_support": "2018-10-09",
+   "end_of_support": "2020-04-09",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 1.0"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "1.2",
+   "release": "2017-06-15",
+   "end_of_engineering_support": "2020-06-15",
+   "end_of_support": "2021-12-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 1.2"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "6.0",
+   "release": "2018-05-31",
+   "end_of_engineering_support": "2021-05-31",
+   "end_of_support": "2022-11-30",
+   "notice_published": "2020-05-13T12:28:37-07:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 6.0"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "6.2",
+   "release": "2019-04-16",
+   "end_of_engineering_support": "2022-04-16",
+   "end_of_support": "2023-10-16",
+   "notice_published": "2019-04-30T10:31:42-07:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 6.2"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "6.4",
+   "release": "2020-05-12",
+   "end_of_engineering_support": "2023-05-12",
+   "end_of_support": "2024-11-12",
+   "notice_published": "2020-05-13T12:28:14-07:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 6.4"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "7.0",
+   "release": "2021-04-27",
+   "end_of_engineering_support": "2024-04-27",
+   "end_of_support": "2025-10-27",
+   "notice_published": "2021-04-28T03:52:18-07:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 7.0"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "7.2",
+   "release": "2023-02-01",
+   "end_of_engineering_support": "2026-02-01",
+   "end_of_support": "2027-08-01",
+   "notice_published": "2023-02-01T05:10:47-08:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 7.2"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "7.4",
+   "release": "2024-06-03",
+   "end_of_engineering_support": "2027-06-03",
+   "end_of_support": "2028-12-03",
+   "notice_published": "2024-06-04T04:48:41-07:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 7.4"
+  },
+  {
+   "product": "FortiClient Enterprise Management Server (EMS)",
+   "version": "8.0",
+   "release": "2026-07-02",
+   "end_of_engineering_support": "2029-07-02",
+   "end_of_support": "2031-01-02",
+   "notice_published": "2026-07-02T11:27:51-07:00",
+   "title": "FortiClient Enterprise Management Server (EMS) 8.0"
+  }
+ ]
+}

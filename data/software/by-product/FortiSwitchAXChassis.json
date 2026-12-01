@@ -1,0 +1,24 @@
+{
+ "product": "FortiSwitchAXChassis",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSwitchAXChassis",
+   "version": "1.0",
+   "release": "2025-11-06",
+   "end_of_engineering_support": "2028-11-06",
+   "end_of_support": "2030-05-06",
+   "notice_published": "2026-10-13T22:16:54-07:00",
+   "title": "FortiSwitchAXChassis 1.0"
+  },
+  {
+   "product": "FortiSwitchAXChassis",
+   "version": "1.1",
+   "release": "2026-04-03",
+   "end_of_engineering_support": "2029-04-03",
+   "end_of_support": "2030-10-03",
+   "notice_published": "2026-10-13T22:17:31-07:00",
+   "title": "FortiSwitchAXChassis 1.1"
+  }
+ ]
+}

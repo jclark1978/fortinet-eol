@@ -1,0 +1,15 @@
+{
+ "product": "FortiSwitchEFX",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSwitchEFX",
+   "version": "4.2",
+   "release": "2010-06-04",
+   "end_of_engineering_support": null,
+   "end_of_support": "2013-06-04",
+   "notice_published": "2021-07-22T09:45:39-07:00",
+   "title": "FortiSwitchEFX 4.2"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "product": "FortiNDR",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiNDR",
+   "version": "1.1",
+   "release": "2020-03-02",
+   "end_of_engineering_support": "2023-01-20",
+   "end_of_support": "2023-01-20",
+   "notice_published": "2025-04-15T06:01:38-07:00",
+   "title": "FortiNDR 1.1"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "1.2",
+   "release": "2020-03-09",
+   "end_of_engineering_support": "2023-01-20",
+   "end_of_support": "2023-01-20",
+   "notice_published": "2025-04-15T06:01:46-07:00",
+   "title": "FortiNDR 1.2"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "1.3",
+   "release": "2020-06-23",
+   "end_of_engineering_support": "2023-01-20",
+   "end_of_support": "2023-01-20",
+   "notice_published": "2025-04-15T06:01:56-07:00",
+   "title": "FortiNDR 1.3"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "1.4",
+   "release": "2020-11-23",
+   "end_of_engineering_support": "2023-01-20",
+   "end_of_support": "2023-01-20",
+   "notice_published": "2025-04-15T06:02:06-07:00",
+   "title": "FortiNDR 1.4"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "1.5",
+   "release": "2021-04-20",
+   "end_of_engineering_support": "2023-01-20",
+   "end_of_support": "2023-01-20",
+   "notice_published": "2025-04-15T06:01:27-07:00",
+   "title": "FortiNDR 1.5"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "7.0",
+   "release": "2022-04-21",
+   "end_of_engineering_support": "2025-04-21",
+   "end_of_support": "2026-10-21",
+   "notice_published": "2022-04-25T11:15:56-07:00",
+   "title": "FortiNDR 7.0"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "7.1",
+   "release": "2022-10-24",
+   "end_of_engineering_support": "2024-12-01",
+   "end_of_support": "2024-12-01",
+   "notice_published": "2025-04-15T06:00:10-07:00",
+   "title": "FortiNDR 7.1"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "7.2",
+   "release": "2023-03-09",
+   "end_of_engineering_support": "2026-03-09",
+   "end_of_support": "2027-01-30",
+   "notice_published": "2026-11-20T05:22:56-08:00",
+   "title": "FortiNDR 7.2"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "7.4",
+   "release": "2023-09-18",
+   "end_of_engineering_support": "2026-09-18",
+   "end_of_support": "2027-01-30",
+   "notice_published": "2026-11-20T05:23:12-08:00",
+   "title": "FortiNDR 7.4"
+  },
+  {
+   "product": "FortiNDR",
+   "version": "7.6",
+   "release": "2024-10-22",
+   "end_of_engineering_support": "2027-10-22",
+   "end_of_support": "2029-04-22",
+   "notice_published": "2024-10-23T05:09:37-07:00",
+   "title": "FortiNDR 7.6"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "product": "FortiWeb Manager",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiWeb Manager",
+   "version": "5.4",
+   "release": "2015-09-29",
+   "end_of_engineering_support": "2018-09-29",
+   "end_of_support": "2020-03-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb Manager 5.4"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "5.5",
+   "release": "2016-02-04",
+   "end_of_engineering_support": "2019-02-04",
+   "end_of_support": "2020-08-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb Manager 5.5"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "5.6",
+   "release": "2016-11-02",
+   "end_of_engineering_support": "2019-11-02",
+   "end_of_support": "2021-05-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb Manager 5.6"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "5.7",
+   "release": "2017-02-08",
+   "end_of_engineering_support": "2020-02-08",
+   "end_of_support": "2021-08-08",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb Manager 5.7"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "5.8",
+   "release": "2017-06-14",
+   "end_of_engineering_support": "2020-06-14",
+   "end_of_support": "2021-12-14",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb Manager 5.8"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "6.0",
+   "release": "2018-10-12",
+   "end_of_engineering_support": "2021-10-12",
+   "end_of_support": "2023-04-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWeb Manager 6.0"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "6.2",
+   "release": "2020-03-26",
+   "end_of_engineering_support": "2023-03-26",
+   "end_of_support": "2024-09-26",
+   "notice_published": "2022-01-28T13:08:02-08:00",
+   "title": "FortiWeb Manager 6.2"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "6.3",
+   "release": "2022-02-07",
+   "end_of_engineering_support": "2025-02-07",
+   "end_of_support": "2026-08-07",
+   "notice_published": "2022-02-08T05:28:08-08:00",
+   "title": "FortiWeb Manager 6.3"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "7.0",
+   "release": "2022-02-16",
+   "end_of_engineering_support": "2025-02-16",
+   "end_of_support": "2026-08-16",
+   "notice_published": "2022-02-17T07:24:30-08:00",
+   "title": "FortiWeb Manager 7.0"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "7.2",
+   "release": "2023-07-07",
+   "end_of_engineering_support": "2026-07-07",
+   "end_of_support": "2028-01-07",
+   "notice_published": "2023-07-07T12:33:53-07:00",
+   "title": "FortiWeb Manager 7.2"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "7.4",
+   "release": "2023-11-01",
+   "end_of_engineering_support": "2026-11-01",
+   "end_of_support": "2028-05-01",
+   "notice_published": "2023-11-01T11:50:01-07:00",
+   "title": "FortiWeb Manager 7.4"
+  },
+  {
+   "product": "FortiWeb Manager",
+   "version": "7.6",
+   "release": "2024-09-23",
+   "end_of_engineering_support": "2027-09-23",
+   "end_of_support": "2029-03-23",
+   "notice_published": "2024-09-23T13:12:21-07:00",
+   "title": "FortiWeb Manager 7.6"
+  }
+ ]
+}

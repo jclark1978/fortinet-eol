@@ -1,0 +1,15 @@
+{
+ "product": "FortiPolicy",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiPolicy",
+   "version": "7.2",
+   "release": "2022-07-22",
+   "end_of_engineering_support": "2025-07-22",
+   "end_of_support": "2027-01-22",
+   "notice_published": "2022-07-22T05:38:44-07:00",
+   "title": "FortiPolicy 7.2"
+  }
+ ]
+}

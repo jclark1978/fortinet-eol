@@ -1,0 +1,15 @@
+{
+ "product": "FortiSwitchAXFixed",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiSwitchAXFixed",
+   "version": "1.0",
+   "release": "2025-08-25",
+   "end_of_engineering_support": "2028-08-25",
+   "end_of_support": "2030-02-25",
+   "notice_published": "2026-10-13T22:15:20-07:00",
+   "title": "FortiSwitchAXFixed 1.0"
+  }
+ ]
+}

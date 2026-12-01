@@ -1,0 +1,24 @@
+{
+ "product": "FortiBridge",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiBridge",
+   "version": "3.0",
+   "release": "2006-11-08",
+   "end_of_engineering_support": null,
+   "end_of_support": "2009-11-08",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge 3.0"
+  },
+  {
+   "product": "FortiBridge",
+   "version": "3.1",
+   "release": "2013-06-27",
+   "end_of_engineering_support": "2016-06-27",
+   "end_of_support": "2017-12-27",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge 3.1"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "product": "FortiEdge",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiEdge",
+   "version": "6.2",
+   "release": "2021-08-20",
+   "end_of_engineering_support": "2024-08-20",
+   "end_of_support": "2026-02-20",
+   "notice_published": "2023-05-04T07:25:35-07:00",
+   "title": "FortiEdge 6.2"
+  }
+ ]
+}

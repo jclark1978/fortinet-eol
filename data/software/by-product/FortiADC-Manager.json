@@ -1,0 +1,96 @@
+{
+ "product": "FortiADC Manager",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiADC Manager",
+   "version": "5.2",
+   "release": "2019-01-01",
+   "end_of_engineering_support": "2022-01-01",
+   "end_of_support": "2023-07-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC Manager 5.2"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "5.3",
+   "release": "2019-09-03",
+   "end_of_engineering_support": "2022-09-03",
+   "end_of_support": "2024-03-03",
+   "notice_published": "2020-11-05T06:18:48-08:00",
+   "title": "FortiADC Manager 5.3"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "5.4",
+   "release": "2020-05-18",
+   "end_of_engineering_support": "2023-05-18",
+   "end_of_support": "2024-11-18",
+   "notice_published": "2020-11-05T06:19:48-08:00",
+   "title": "FortiADC Manager 5.4"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "6.0",
+   "release": "2020-09-20",
+   "end_of_engineering_support": "2023-09-20",
+   "end_of_support": "2025-03-20",
+   "notice_published": "2020-11-05T06:20:15-08:00",
+   "title": "FortiADC Manager 6.0"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "6.1",
+   "release": "2021-03-31",
+   "end_of_engineering_support": "2024-03-31",
+   "end_of_support": "2025-09-30",
+   "notice_published": "2021-04-01T02:04:02-07:00",
+   "title": "FortiADC Manager 6.1"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "6.2",
+   "release": "2021-10-25",
+   "end_of_engineering_support": "2024-10-25",
+   "end_of_support": "2026-04-25",
+   "notice_published": "2021-10-26T06:25:52-07:00",
+   "title": "FortiADC Manager 6.2"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "7.0",
+   "release": "2022-07-26",
+   "end_of_engineering_support": "2025-07-26",
+   "end_of_support": "2027-01-26",
+   "notice_published": "2022-07-26T10:38:16-07:00",
+   "title": "FortiADC Manager 7.0"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "7.1",
+   "release": "2022-09-01",
+   "end_of_engineering_support": "2025-09-01",
+   "end_of_support": "2027-03-01",
+   "notice_published": "2022-09-01T13:27:01-07:00",
+   "title": "FortiADC Manager 7.1"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "7.2",
+   "release": "2023-06-02",
+   "end_of_engineering_support": "2026-06-02",
+   "end_of_support": "2027-12-02",
+   "notice_published": "2023-06-02T11:10:25-07:00",
+   "title": "FortiADC Manager 7.2"
+  },
+  {
+   "product": "FortiADC Manager",
+   "version": "7.4",
+   "release": "2023-09-06",
+   "end_of_engineering_support": "2026-09-06",
+   "end_of_support": "2028-03-06",
+   "notice_published": "2023-09-06T12:02:04-07:00",
+   "title": "FortiADC Manager 7.4"
+  }
+ ]
+}

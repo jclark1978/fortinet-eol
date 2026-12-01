@@ -1,0 +1,15 @@
+{
+ "product": "FortiEDR Windows Collector",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiEDR Windows Collector",
+   "version": "4.0",
+   "release": "2019-12-01",
+   "end_of_engineering_support": "2022-12-01",
+   "end_of_support": "2024-06-01",
+   "notice_published": "2020-07-28T07:38:24-07:00",
+   "title": "FortiEDR Windows Collector 4.0"
+  }
+ ]
+}

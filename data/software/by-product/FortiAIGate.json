@@ -1,0 +1,15 @@
+{
+ "product": "FortiAIGate",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiAIGate",
+   "version": "8.0",
+   "release": "2026-03-23",
+   "end_of_engineering_support": "2029-03-23",
+   "end_of_support": "2030-09-23",
+   "notice_published": "2026-10-09T05:40:53-07:00",
+   "title": "FortiAIGate 8.0"
+  }
+ ]
+}

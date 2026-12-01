@@ -1,0 +1,51 @@
+{
+ "product": "FortiBridge-S",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiBridge-S",
+   "version": "4.0",
+   "release": "2015-01-27",
+   "end_of_engineering_support": "2018-01-27",
+   "end_of_support": "2019-07-27",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge-S 4.0"
+  },
+  {
+   "product": "FortiBridge-S",
+   "version": "4.1",
+   "release": "2015-04-29",
+   "end_of_engineering_support": "2018-04-29",
+   "end_of_support": "2019-10-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge-S 4.1"
+  },
+  {
+   "product": "FortiBridge-S",
+   "version": "4.2",
+   "release": "2015-10-01",
+   "end_of_engineering_support": "2018-10-01",
+   "end_of_support": "2020-04-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge-S 4.2"
+  },
+  {
+   "product": "FortiBridge-S",
+   "version": "4.3",
+   "release": "2016-03-04",
+   "end_of_engineering_support": "2019-03-04",
+   "end_of_support": "2020-09-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge-S 4.3"
+  },
+  {
+   "product": "FortiBridge-S",
+   "version": "4.4",
+   "release": "2016-06-30",
+   "end_of_engineering_support": "2019-06-30",
+   "end_of_support": "2020-12-30",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiBridge-S 4.4"
+  }
+ ]
+}

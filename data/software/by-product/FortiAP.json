@@ -1,0 +1,123 @@
+{
+ "product": "FortiAP",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiAP",
+   "version": "4.3",
+   "release": "2011-04-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2014-04-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAP 4.3"
+  },
+  {
+   "product": "FortiAP",
+   "version": "5.0",
+   "release": "2012-11-01",
+   "end_of_engineering_support": "2015-11-01",
+   "end_of_support": "2017-05-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAP 5.0"
+  },
+  {
+   "product": "FortiAP",
+   "version": "5.2",
+   "release": "2014-06-16",
+   "end_of_engineering_support": "2017-06-16",
+   "end_of_support": "2018-12-16",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAP 5.2"
+  },
+  {
+   "product": "FortiAP",
+   "version": "5.4",
+   "release": "2016-01-08",
+   "end_of_engineering_support": "2019-01-08",
+   "end_of_support": "2020-07-08",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAP 5.4"
+  },
+  {
+   "product": "FortiAP",
+   "version": "5.6",
+   "release": "2017-04-13",
+   "end_of_engineering_support": "2020-04-13",
+   "end_of_support": "2021-10-13",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAP 5.6"
+  },
+  {
+   "product": "FortiAP",
+   "version": "6.0",
+   "release": "2018-04-11",
+   "end_of_engineering_support": "2021-04-11",
+   "end_of_support": "2022-10-11",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiAP 6.0"
+  },
+  {
+   "product": "FortiAP",
+   "version": "6.2",
+   "release": "2019-05-14",
+   "end_of_engineering_support": "2022-05-14",
+   "end_of_support": "2023-11-14",
+   "notice_published": "2020-04-16T11:34:12-07:00",
+   "title": "FortiAP 6.2"
+  },
+  {
+   "product": "FortiAP",
+   "version": "6.4",
+   "release": "2020-04-14",
+   "end_of_engineering_support": "2023-04-14",
+   "end_of_support": "2024-10-14",
+   "notice_published": "2020-04-16T11:29:57-07:00",
+   "title": "FortiAP 6.4"
+  },
+  {
+   "product": "FortiAP",
+   "version": "7.0",
+   "release": "2021-04-20",
+   "end_of_engineering_support": "2024-04-20",
+   "end_of_support": "2025-10-20",
+   "notice_published": "2021-04-21T05:21:49-07:00",
+   "title": "FortiAP 7.0"
+  },
+  {
+   "product": "FortiAP",
+   "version": "7.2",
+   "release": "2022-04-14",
+   "end_of_engineering_support": "2025-04-14",
+   "end_of_support": "2026-10-14",
+   "notice_published": "2022-04-18T09:17:06-07:00",
+   "title": "FortiAP 7.2"
+  },
+  {
+   "product": "FortiAP",
+   "version": "7.4",
+   "release": "2023-06-01",
+   "end_of_engineering_support": "2026-06-01",
+   "end_of_support": "2027-12-01",
+   "notice_published": "2023-06-01T12:14:04-07:00",
+   "title": "FortiAP 7.4"
+  },
+  {
+   "product": "FortiAP",
+   "version": "7.6.0",
+   "release": "2024-08-09",
+   "end_of_engineering_support": "2027-08-09",
+   "end_of_support": "2029-02-09",
+   "notice_published": "2024-08-09T06:37:43-07:00",
+   "title": "FortiAP 7.6.0"
+  },
+  {
+   "product": "FortiAP",
+   "version": "8.0",
+   "release": "2026-06-19",
+   "end_of_engineering_support": "2029-06-19",
+   "end_of_support": "2030-12-19",
+   "notice_published": "2026-06-19T10:01:33-07:00",
+   "title": "FortiAP 8.0"
+  }
+ ]
+}

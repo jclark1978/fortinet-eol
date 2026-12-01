@@ -1,0 +1,15 @@
+{
+ "product": "FortiDevSec",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiDevSec",
+   "version": "3.0",
+   "release": "2025-05-21",
+   "end_of_engineering_support": "2028-05-21",
+   "end_of_support": "2029-11-21",
+   "notice_published": "2025-05-22T11:05:33-07:00",
+   "title": "FortiDevSec 3.0"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "product": "FortiWANManager",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiWANManager",
+   "version": "4.2",
+   "release": "2016-03-29",
+   "end_of_engineering_support": "2019-03-29",
+   "end_of_support": "2020-09-29",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWANManager 4.2"
+  },
+  {
+   "product": "FortiWANManager",
+   "version": "4.3",
+   "release": "2017-02-22",
+   "end_of_engineering_support": "2020-02-22",
+   "end_of_support": "2021-08-22",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWANManager 4.3"
+  },
+  {
+   "product": "FortiWANManager",
+   "version": "4.4",
+   "release": "2017-05-17",
+   "end_of_engineering_support": "2020-05-17",
+   "end_of_support": "2021-11-17",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWANManager 4.4"
+  },
+  {
+   "product": "FortiWANManager",
+   "version": "4.5",
+   "release": "2017-11-21",
+   "end_of_engineering_support": "2020-11-21",
+   "end_of_support": "2022-05-21",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiWANManager 4.5"
+  }
+ ]
+}

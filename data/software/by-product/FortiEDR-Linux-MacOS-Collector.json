@@ -1,0 +1,15 @@
+{
+ "product": "FortiEDR Linux/MacOS Collector",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiEDR Linux/MacOS Collector",
+   "version": "3.1",
+   "release": "2018-12-01",
+   "end_of_engineering_support": null,
+   "end_of_support": "2021-12-01",
+   "notice_published": "2020-07-29T05:55:04-07:00",
+   "title": "FortiEDR Linux/MacOS Collector 3.1"
+  }
+ ]
+}

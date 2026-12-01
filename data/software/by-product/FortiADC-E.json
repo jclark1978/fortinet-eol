@@ -1,0 +1,69 @@
+{
+ "product": "FortiADC-E",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiADC-E",
+   "version": "3.0",
+   "release": "2013-08-01",
+   "end_of_engineering_support": "2016-08-01",
+   "end_of_support": "2018-02-01",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 3.0"
+  },
+  {
+   "product": "FortiADC-E",
+   "version": "3.1",
+   "release": "2013-11-18",
+   "end_of_engineering_support": "2016-11-18",
+   "end_of_support": "2018-05-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 3.1"
+  },
+  {
+   "product": "FortiADC-E",
+   "version": "3.2",
+   "release": "2014-01-23",
+   "end_of_engineering_support": "2017-01-23",
+   "end_of_support": "2018-07-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 3.2"
+  },
+  {
+   "product": "FortiADC-E",
+   "version": "4.0",
+   "release": "2014-05-15",
+   "end_of_engineering_support": "2017-05-15",
+   "end_of_support": "2018-11-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 4.0"
+  },
+  {
+   "product": "FortiADC-E",
+   "version": "4.1",
+   "release": "2014-12-02",
+   "end_of_engineering_support": "2017-12-02",
+   "end_of_support": "2019-06-02",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 4.1"
+  },
+  {
+   "product": "FortiADC-E",
+   "version": "4.2",
+   "release": "2015-02-18",
+   "end_of_engineering_support": "2018-02-18",
+   "end_of_support": "2019-08-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 4.2"
+  },
+  {
+   "product": "FortiADC-E",
+   "version": "4.3",
+   "release": "2016-01-14",
+   "end_of_engineering_support": "2019-01-14",
+   "end_of_support": "2020-07-14",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiADC-E 4.3"
+  }
+ ]
+}

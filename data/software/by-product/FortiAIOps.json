@@ -1,0 +1,78 @@
+{
+ "product": "FortiAIOps",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiAIOps",
+   "version": "1.0",
+   "release": "2021-06-19",
+   "end_of_engineering_support": "2024-06-19",
+   "end_of_support": "2025-12-19",
+   "notice_published": "2026-10-09T05:43:35-07:00",
+   "title": "FortiAIOps 1.0"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "1.1",
+   "release": "2022-07-14",
+   "end_of_engineering_support": "2025-07-14",
+   "end_of_support": "2027-01-14",
+   "notice_published": "2026-10-09T05:44:02-07:00",
+   "title": "FortiAIOps 1.1"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "2.0",
+   "release": "2023-11-15",
+   "end_of_engineering_support": "2026-11-15",
+   "end_of_support": "2028-05-15",
+   "notice_published": "2026-10-09T05:44:51-07:00",
+   "title": "FortiAIOps 2.0"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "2.1",
+   "release": "2024-10-07",
+   "end_of_engineering_support": "2027-10-07",
+   "end_of_support": "2029-04-07",
+   "notice_published": "2026-10-09T05:45:29-07:00",
+   "title": "FortiAIOps 2.1"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "3.0",
+   "release": "2025-06-28",
+   "end_of_engineering_support": "2028-06-28",
+   "end_of_support": "2029-12-28",
+   "notice_published": "2026-10-09T05:46:14-07:00",
+   "title": "FortiAIOps 3.0"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "3.2",
+   "release": "2025-12-11",
+   "end_of_engineering_support": "2028-12-11",
+   "end_of_support": "2030-06-11",
+   "notice_published": "2026-10-09T05:46:49-07:00",
+   "title": "FortiAIOps 3.2"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "3.4",
+   "release": "2026-04-30",
+   "end_of_engineering_support": "2029-04-30",
+   "end_of_support": "2030-10-30",
+   "notice_published": "2026-10-09T05:47:17-07:00",
+   "title": "FortiAIOps 3.4"
+  },
+  {
+   "product": "FortiAIOps",
+   "version": "3.6",
+   "release": "2026-10-01",
+   "end_of_engineering_support": "2029-10-01",
+   "end_of_support": "2031-04-01",
+   "notice_published": "2026-10-09T05:47:47-07:00",
+   "title": "FortiAIOps 3.6"
+  }
+ ]
+}

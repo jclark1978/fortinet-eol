@@ -1,0 +1,78 @@
+{
+ "product": "FortiMonitor",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiMonitor",
+   "version": "2.0",
+   "release": "2016-04-26",
+   "end_of_engineering_support": "2019-04-26",
+   "end_of_support": "2020-10-26",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMonitor 2.0"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "3.0",
+   "release": "2016-10-24",
+   "end_of_engineering_support": "2019-10-24",
+   "end_of_support": "2021-04-24",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMonitor 3.0"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "3.1",
+   "release": "2016-12-07",
+   "end_of_engineering_support": "2019-12-07",
+   "end_of_support": "2021-06-07",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMonitor 3.1"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "3.2",
+   "release": "2017-03-27",
+   "end_of_engineering_support": "2020-03-27",
+   "end_of_support": "2021-09-27",
+   "notice_published": "2020-04-15T08:27:25-07:00",
+   "title": "FortiMonitor 3.2"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "3.3",
+   "release": "2017-07-04",
+   "end_of_engineering_support": "2020-07-04",
+   "end_of_support": "2022-01-04",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMonitor 3.3"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "3.4",
+   "release": "2017-12-05",
+   "end_of_engineering_support": "2020-12-05",
+   "end_of_support": "2022-06-05",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMonitor 3.4"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "3.5",
+   "release": "2018-04-12",
+   "end_of_engineering_support": "2021-04-12",
+   "end_of_support": "2022-10-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiMonitor 3.5"
+  },
+  {
+   "product": "FortiMonitor",
+   "version": "7.2",
+   "release": "2023-01-31",
+   "end_of_engineering_support": "2026-01-31",
+   "end_of_support": "2027-07-31",
+   "notice_published": "2023-02-01T05:12:40-08:00",
+   "title": "FortiMonitor 7.2"
+  }
+ ]
+}

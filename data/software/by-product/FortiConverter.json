@@ -1,0 +1,168 @@
+{
+ "product": "FortiConverter",
+ "source": "https://support.fortinet.com/rss/Software.xml",
+ "records": [
+  {
+   "product": "FortiConverter",
+   "version": "4.1",
+   "release": "2013-07-23",
+   "end_of_engineering_support": "2016-07-23",
+   "end_of_support": "2018-01-23",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.1"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.2",
+   "release": "2013-09-03",
+   "end_of_engineering_support": "2016-09-03",
+   "end_of_support": "2018-03-03",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.2"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.3",
+   "release": "2014-01-15",
+   "end_of_engineering_support": "2017-01-15",
+   "end_of_support": "2018-07-15",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.3"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.4",
+   "release": "2014-07-18",
+   "end_of_engineering_support": "2017-07-18",
+   "end_of_support": "2019-01-18",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.4"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.5",
+   "release": "2014-10-06",
+   "end_of_engineering_support": "2017-10-06",
+   "end_of_support": "2019-04-06",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.5"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.6",
+   "release": "2015-01-07",
+   "end_of_engineering_support": "2018-01-07",
+   "end_of_support": "2019-07-07",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.6"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.7",
+   "release": "2015-07-07",
+   "end_of_engineering_support": "2018-07-07",
+   "end_of_support": "2020-01-07",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.7"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "4.9",
+   "release": "2016-01-07",
+   "end_of_engineering_support": "2019-01-07",
+   "end_of_support": "2020-07-07",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 4.9"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.0",
+   "release": "2016-04-12",
+   "end_of_engineering_support": "2019-04-12",
+   "end_of_support": "2020-10-12",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 5.0"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.1",
+   "release": "2016-07-21",
+   "end_of_engineering_support": "2019-07-21",
+   "end_of_support": "2021-01-21",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 5.1"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.2",
+   "release": "2016-10-13",
+   "end_of_engineering_support": "2019-10-13",
+   "end_of_support": "2021-04-13",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 5.2"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.3",
+   "release": "2017-07-26",
+   "end_of_engineering_support": "2020-07-26",
+   "end_of_support": "2022-01-26",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 5.3"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.4",
+   "release": "2017-12-20",
+   "end_of_engineering_support": "2020-12-20",
+   "end_of_support": "2022-06-20",
+   "notice_published": "2019-01-16T00:00:00-08:00",
+   "title": "FortiConverter 5.4"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.5",
+   "release": "2018-09-20",
+   "end_of_engineering_support": "2021-09-20",
+   "end_of_support": "2023-03-20",
+   "notice_published": "2020-10-28T06:56:13-07:00",
+   "title": "FortiConverter 5.5"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "5.6",
+   "release": "2019-02-11",
+   "end_of_engineering_support": "2022-02-11",
+   "end_of_support": "2023-08-11",
+   "notice_published": "2020-10-28T06:56:40-07:00",
+   "title": "FortiConverter 5.6"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "6.0",
+   "release": "2020-04-14",
+   "end_of_engineering_support": "2023-04-14",
+   "end_of_support": "2024-10-14",
+   "notice_published": "2020-10-28T06:57:01-07:00",
+   "title": "FortiConverter 6.0"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "6.2",
+   "release": "2021-04-16",
+   "end_of_engineering_support": "2024-04-16",
+   "end_of_support": "2025-10-16",
+   "notice_published": "2021-04-26T10:18:55-07:00",
+   "title": "FortiConverter 6.2"
+  },
+  {
+   "product": "FortiConverter",
+   "version": "7.0",
+   "release": "2022-06-29",
+   "end_of_engineering_support": "2025-06-29",
+   "end_of_support": "2026-12-29",
+   "notice_published": "2022-06-29T12:23:39-07:00",
+   "title": "FortiConverter 7.0"
+  }
+ ]
+}
