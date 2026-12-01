@@ -34,8 +34,7 @@ Missing values (`N/A` in the feed) are `null` in JSON and empty in CSV.
 ## Notes for AI agents
 
 - Don't load `hardware_eol.json` whole. Read `data/categories.json` (about 13 KB),
-  find the family, and open only the file it lists. A FortiSwitch question never
-  needs FortiGate data.
+  find the family, and open only the file it lists.
 - Check `filed_elsewhere` in `categories.json` first. Fortinet files some models
   under a family their name doesn't suggest (FortiSwitch-5203B is under FortiGate,
   FortiAP-U models under ControllerWireless). It maps each of those models to its file.
