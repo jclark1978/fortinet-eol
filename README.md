@@ -11,8 +11,9 @@ when Fortinet's data changes.
 |---|---|
 | `data/hardware_eol.json` | Every model (about 1,500), plus feed metadata |
 | `data/hardware_eol.csv` | Same rows for Excel or Sheets |
-| `data/categories.json` | Index of product families, record counts and file paths |
-| `data/by-category/<Family>.json` | One small file per family (FortiGate, FortiSwitch, FortiAP, ...) |
+| `data/categories.json` | Start here: every product family, its record count and which file(s) to read |
+| `data/by-category/<Family>.json` | One small file per family (FortiSwitch, FortiAP, FortiAnalyzer, ...) |
+| `data/by-category/FortiGate/*.json` | FortiGate is split by model number: `entry-level` (1-99), `mid-range` (100-999), `high-end` (1000+), `other` (VM, no number) |
 | `scripts/parse_eol.py` | The parser (Python standard library only) |
 
 ## Record fields
@@ -32,8 +33,12 @@ Missing values (`N/A` in the feed) are `null` in JSON and empty in CSV.
 
 ## Notes for AI agents
 
-- Don't load `hardware_eol.json` whole when you only need one product family.
-  Read `data/categories.json`, then the matching `data/by-category/*.json` file.
+- Don't load `hardware_eol.json` whole. Read `data/categories.json` (about 8 KB),
+  find the family, and open only the file it lists. A FortiSwitch question never
+  needs FortiGate data.
+- Any family too big for one read (over 40K characters, currently only FortiGate) is
+  split by model number. Pick the tier that contains the model's number: FortiGate-60F
+  is 60, so `entry-level`. FortiWiFi and FortiGate-Rugged models are in the FortiGate tiers.
 - Raw URLs: `https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/<file>`
 - Model names follow Fortinet's naming, e.g. `FortiGate-100F`, `FortiSwitch-1048E`,
   `FortiAP-231F`. Variants such as `-USG`, `-LENC`, `-DC` are separate records.

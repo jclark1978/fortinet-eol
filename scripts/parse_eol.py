@@ -22,6 +22,7 @@ import argparse
 import csv
 import json
 import re
+import shutil
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -55,6 +56,18 @@ LABELS = {
 }
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+# Family files bigger than this get split into model-number tiers, so an agent
+# can read one in a single fetch. Every family but FortiGate is well under it.
+SPLIT_THRESHOLD_CHARS = 40_000
+# "FortiGate-60F", "FortiWiFi-81F-2R", "FortiGate-Rugged-60D" -> leading model number
+MODEL_NUM_RE = re.compile(r"^[A-Za-z]+(?:[- ]Rugged)?[- ](\d+)")
+TIERS = [
+    ("entry-level", "entry-level (model numbers 1-99, e.g. 40F, 60F, 90G)"),
+    ("mid-range", "mid-range (model numbers 100-999, e.g. 100F, 200G, 600F)"),
+    ("high-end", "high-end (model numbers 1000+, e.g. 1000F, 3700F, 5001E blades)"),
+    ("other", "other (no model number: VM, cloud and miscellaneous)"),
+]
 REVISION_RE = re.compile(r"\s*#(\d+)$")
 
 
@@ -152,21 +165,70 @@ def write_outputs(out_dir: Path, meta: dict, rows: list[dict]) -> None:
             w.writerow({k: ("" if v is None else v) for k, v in r.items()})
 
     cat_dir = out_dir / "by-category"
-    cat_dir.mkdir(exist_ok=True)
-    for old in cat_dir.glob("*.json"):
-        old.unlink()  # categories can disappear; rebuild the folder each run
+    if cat_dir.exists():
+        shutil.rmtree(cat_dir)  # categories can appear or disappear; rebuild each run
+    cat_dir.mkdir()
+
     by_cat: dict[str, list[dict]] = {}
     for r in rows:
         by_cat.setdefault(r.get("category") or "Uncategorized", []).append(r)
-    index = {}
+
+    def dump(path: Path, payload: dict) -> int:
+        text = json.dumps(payload, indent=1, ensure_ascii=False) + "\n"
+        path.write_text(text, encoding="utf-8")
+        return len(text)
+
+    families = {}
     for cat, cat_rows in sorted(by_cat.items()):
-        fname = f"{slug(cat)}.json"
-        index[cat] = {"file": f"by-category/{fname}", "count": len(cat_rows)}
-        (cat_dir / fname).write_text(
-            json.dumps({"category": cat, "source": meta["source"], "records": cat_rows}, indent=1, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
+        base = {"category": cat, "source": meta["source"]}
+        single = json.dumps({**base, "records": cat_rows}, indent=1, ensure_ascii=False)
+        if len(single) <= SPLIT_THRESHOLD_CHARS:
+            fname = f"{slug(cat)}.json"
+            dump(cat_dir / fname, {**base, "records": cat_rows})
+            families[cat] = {"count": len(cat_rows), "files": {"all": f"by-category/{fname}"}}
+            continue
+
+        # Too big for one read: split by model-number tier
+        sub = cat_dir / slug(cat)
+        sub.mkdir()
+        tiers: dict[str, list[dict]] = {}
+        for r in cat_rows:
+            tiers.setdefault(model_tier(r["model"]), []).append(r)
+        files = {}
+        for key, label in TIERS:
+            if key not in tiers:
+                continue
+            fname = f"{key}.json"
+            dump(sub / fname, {**base, "tier": label, "records": tiers[key]})
+            files[label] = f"by-category/{slug(cat)}/{fname}"
+        families[cat] = {"count": len(cat_rows), "files": files}
+
+    index = {
+        "how_to_use": (
+            "Find the product family the question is about, then read only the file listed for it. "
+            "Large families are split by model number: pick the tier whose range contains the model's "
+            "number (FortiGate-60F -> 60 -> entry-level). Models without a number (VM, cloud, chassis "
+            "names) are in 'other'. Paths are relative to the data/ folder: "
+            "https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/<path>"
+        ),
+        "source": meta["source"],
+        "feed_last_build_date": meta.get("feed_last_build_date"),
+        "families": families,
+    }
     (out_dir / "categories.json").write_text(json.dumps(index, indent=1) + "\n", encoding="utf-8")
+
+
+def model_tier(model: str) -> str:
+    """FortiGate-60F -> entry, FortiWiFi-81F-2R -> entry, FortiGate-1000D -> high, FortiGate-VM -> other."""
+    m = MODEL_NUM_RE.match(model)
+    if not m:
+        return "other"
+    n = int(m.group(1))
+    if n < 100:
+        return "entry-level"
+    if n < 1000:
+        return "mid-range"
+    return "high-end"
 
 
 def diff_summary(old_rows: list[dict], new_rows: list[dict]) -> str:

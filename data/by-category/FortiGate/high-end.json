@@ -1,0 +1,2007 @@
+{
+ "category": "FortiGate",
+ "source": "https://support.fortinet.com/rss/Hardware.xml",
+ "tier": "high-end (model numbers 1000+, e.g. 1000F, 3700F, 5001E blades)",
+ "records": [
+  {
+   "model": "FortiController-5902D",
+   "category": "FortiGate",
+   "end_of_order": "2017-08-08",
+   "last_service_extension": "2021-08-08",
+   "end_of_support": "2022-08-08",
+   "last_supported_software": null,
+   "notice_published": "2017-05-10T06:16:05-07:00",
+   "title_raw": "FortiController-5902D"
+  },
+  {
+   "model": "FortiGate-1000",
+   "category": "FortiGate",
+   "end_of_order": "2006-08-03",
+   "last_service_extension": "2008-08-03",
+   "end_of_support": "2011-08-03",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1000"
+  },
+  {
+   "model": "FortiGate-1000A",
+   "category": "FortiGate",
+   "end_of_order": "2010-02-25",
+   "last_service_extension": "2014-02-25",
+   "end_of_support": "2015-02-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1000A"
+  },
+  {
+   "model": "FortiGate-1000A-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2011-09-30",
+   "last_service_extension": "2015-09-30",
+   "end_of_support": "2016-09-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1000A-LENC"
+  },
+  {
+   "model": "FortiGate-1000AFA2",
+   "category": "FortiGate",
+   "end_of_order": "2010-02-25",
+   "last_service_extension": "2014-02-25",
+   "end_of_support": "2015-02-25",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1000AFA2"
+  },
+  {
+   "model": "FortiGate-1000C",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:09:01-08:00",
+   "title_raw": "FortiGate-1000C"
+  },
+  {
+   "model": "FortiGate-1000C-DC",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:08:30-08:00",
+   "title_raw": "FortiGate-1000C-DC"
+  },
+  {
+   "model": "FortiGate-1000C-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:12:51-08:00",
+   "title_raw": "FortiGate-1000C-LENC"
+  },
+  {
+   "model": "FortiGate-1000C-USG",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-03-22T08:27:45-07:00",
+   "title_raw": "FortiGate-1000C-USG"
+  },
+  {
+   "model": "FortiGate-1000D",
+   "category": "FortiGate",
+   "end_of_order": "2023-04-16",
+   "last_service_extension": "2027-04-16",
+   "end_of_support": "2028-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2025-04-10T14:00:26-07:00",
+   "title_raw": "FortiGate-1000D"
+  },
+  {
+   "model": "FortiGate-1000D-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2025-06-29",
+   "last_service_extension": "2029-06-29",
+   "end_of_support": "2030-06-29",
+   "last_supported_software": null,
+   "notice_published": "2025-04-09T18:04:50-07:00",
+   "title_raw": "FortiGate-1000D-LENC"
+  },
+  {
+   "model": "FortiGate-1000D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-07-15",
+   "last_service_extension": "2027-07-15",
+   "end_of_support": "2028-07-15",
+   "last_supported_software": null,
+   "notice_published": "2023-04-16T06:15:18-07:00",
+   "title_raw": "FortiGate-1000D-USG"
+  },
+  {
+   "model": "FortiGate-1000F",
+   "category": "FortiGate",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "FortiGate-1000F"
+  },
+  {
+   "model": "FortiGate-1000F-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "FortiGate-1000F-LENC"
+  },
+  {
+   "model": "FortiGate-1000F-TAA-FGDUS",
+   "category": "FortiGate",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "FortiGate-1000F-TAA-FGDUS"
+  },
+  {
+   "model": "FortiGate-1000F-USGF",
+   "category": "FortiGate",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "FortiGate-1000F-USGF"
+  },
+  {
+   "model": "FortiGate-1001F",
+   "category": "FortiGate",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "FortiGate-1001F"
+  },
+  {
+   "model": "FortiGate-1001F-TAA-FGDUS",
+   "category": "FortiGate",
+   "end_of_order": "2026-10-13",
+   "last_service_extension": "2030-10-13",
+   "end_of_support": "2031-10-13",
+   "last_supported_software": null,
+   "notice_published": "2026-07-15T00:10:36-07:00",
+   "title_raw": "FortiGate-1001F-TAA-FGDUS"
+  },
+  {
+   "model": "FortiGate-1100E",
+   "category": "FortiGate",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2030-09-13",
+   "end_of_support": "2031-09-13",
+   "last_supported_software": null,
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiGate-1100E"
+  },
+  {
+   "model": "FortiGate-1100E-DC",
+   "category": "FortiGate",
+   "end_of_order": "2026-08-13",
+   "last_service_extension": "2030-08-13",
+   "end_of_support": "2031-08-13",
+   "last_supported_software": null,
+   "notice_published": "2026-05-15T00:10:09-07:00",
+   "title_raw": "FortiGate-1100E-DC"
+  },
+  {
+   "model": "FortiGate-1100E-DC-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2030-09-13",
+   "end_of_support": "2031-09-13",
+   "last_supported_software": null,
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiGate-1100E-DC-USG"
+  },
+  {
+   "model": "FortiGate-1100E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2026-09-13",
+   "last_service_extension": "2030-09-13",
+   "end_of_support": "2031-09-13",
+   "last_supported_software": null,
+   "notice_published": "2026-06-15T00:10:45-07:00",
+   "title_raw": "FortiGate-1100E-LENC"
+  },
+  {
+   "model": "FortiGate-1101E",
+   "category": "FortiGate",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:51-07:00",
+   "title_raw": "FortiGate-1101E"
+  },
+  {
+   "model": "FortiGate-1101E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiGate-1101E-LENC"
+  },
+  {
+   "model": "FortiGate-1101E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-07-30",
+   "last_service_extension": "2030-07-30",
+   "end_of_support": "2031-07-30",
+   "last_supported_software": null,
+   "notice_published": "2026-05-01T00:10:50-07:00",
+   "title_raw": "FortiGate-1101E-USG"
+  },
+  {
+   "model": "FortiGate-1200D",
+   "category": "FortiGate",
+   "end_of_order": "2021-04-16",
+   "last_service_extension": "2025-04-16",
+   "end_of_support": "2026-04-16",
+   "last_supported_software": "7.0.0",
+   "notice_published": "2021-01-16T06:15:04-08:00",
+   "title_raw": "FortiGate-1200D"
+  },
+  {
+   "model": "FortiGate-1200D-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2021-04-16",
+   "last_service_extension": "2025-04-16",
+   "end_of_support": "2026-04-16",
+   "last_supported_software": "7.0.0",
+   "notice_published": "2021-01-16T06:15:05-08:00",
+   "title_raw": "FortiGate-1200D-LENC"
+  },
+  {
+   "model": "FortiGate-1200D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2021-04-16",
+   "last_service_extension": "2025-04-16",
+   "end_of_support": "2026-04-16",
+   "last_supported_software": "7.0.0",
+   "notice_published": "2021-01-16T06:15:05-08:00",
+   "title_raw": "FortiGate-1200D-USG"
+  },
+  {
+   "model": "FortiGate-1240B",
+   "category": "FortiGate",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1240B"
+  },
+  {
+   "model": "FortiGate-1240B-DC",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1240B-DC"
+  },
+  {
+   "model": "FortiGate-1240B-G",
+   "category": "FortiGate",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:17-07:00",
+   "title_raw": "FortiGate-1240B-G"
+  },
+  {
+   "model": "FortiGate-1240B-LENC-G",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-1240B-LENC-G"
+  },
+  {
+   "model": "FortiGate-1500D",
+   "category": "FortiGate",
+   "end_of_order": "2021-12-31",
+   "last_service_extension": "2025-12-31",
+   "end_of_support": "2026-12-31",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2023-01-11T16:42:00-08:00",
+   "title_raw": "FortiGate-1500D"
+  },
+  {
+   "model": "FortiGate-1500D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2020-04-10",
+   "last_service_extension": "2024-04-10",
+   "end_of_support": "2025-04-10",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2020-01-21T14:34:35-08:00",
+   "title_raw": "FortiGate-1500D-DC"
+  },
+  {
+   "model": "FortiGate-1500D-DC-USG",
+   "category": "FortiGate",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2019-10-16T06:15:15-07:00",
+   "title_raw": "FortiGate-1500D-DC-USG"
+  },
+  {
+   "model": "FortiGate-1500D-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2023-01-14",
+   "last_service_extension": "2027-01-14",
+   "end_of_support": "2028-01-14",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2022-10-16T06:15:42-07:00",
+   "title_raw": "FortiGate-1500D-LENC"
+  },
+  {
+   "model": "FortiGate-1500D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-01-14",
+   "last_service_extension": "2027-01-14",
+   "end_of_support": "2028-01-14",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2022-10-16T06:15:32-07:00",
+   "title_raw": "FortiGate-1500D-USG"
+  },
+  {
+   "model": "FortiGate-1500DT",
+   "category": "FortiGate",
+   "end_of_order": "2021-12-31",
+   "last_service_extension": "2025-12-31",
+   "end_of_support": "2026-12-31",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2021-10-02T06:15:53-07:00",
+   "title_raw": "FortiGate-1500DT"
+  },
+  {
+   "model": "FortiGate-1500DT-USG",
+   "category": "FortiGate",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": "7.2.0",
+   "notice_published": "2022-03-01T06:15:42-08:00",
+   "title_raw": "FortiGate-1500DT-USG"
+  },
+  {
+   "model": "FortiGate-2000E",
+   "category": "FortiGate",
+   "end_of_order": "2025-05-02",
+   "last_service_extension": "2029-05-02",
+   "end_of_support": "2030-05-02",
+   "last_supported_software": null,
+   "notice_published": "2025-02-01T06:15:21-08:00",
+   "title_raw": "FortiGate-2000E"
+  },
+  {
+   "model": "FortiGate-2000E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2025-05-02",
+   "last_service_extension": "2029-05-02",
+   "end_of_support": "2030-05-02",
+   "last_supported_software": null,
+   "notice_published": "2025-02-01T06:15:21-08:00",
+   "title_raw": "FortiGate-2000E-LENC"
+  },
+  {
+   "model": "FortiGate-2000E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2027-01-13",
+   "last_service_extension": "2031-01-13",
+   "end_of_support": "2032-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-10-15T00:10:25-07:00",
+   "title_raw": "FortiGate-2000E-USG"
+  },
+  {
+   "model": "FortiGate-2200E",
+   "category": "FortiGate",
+   "end_of_order": "2027-02-13",
+   "last_service_extension": "2031-02-13",
+   "end_of_support": "2032-02-13",
+   "last_supported_software": null,
+   "notice_published": "2026-11-14T23:10:30-08:00",
+   "title_raw": "FortiGate-2200E"
+  },
+  {
+   "model": "FortiGate-2201E",
+   "category": "FortiGate",
+   "end_of_order": "2027-02-13",
+   "last_service_extension": "2031-02-13",
+   "end_of_support": "2032-02-13",
+   "last_supported_software": null,
+   "notice_published": "2026-11-14T23:10:31-08:00",
+   "title_raw": "FortiGate-2201E"
+  },
+  {
+   "model": "FortiGate-2201E-ACDC",
+   "category": "FortiGate",
+   "end_of_order": "2027-02-13",
+   "last_service_extension": "2031-02-13",
+   "end_of_support": "2032-02-13",
+   "last_supported_software": null,
+   "notice_published": "2026-11-14T23:10:31-08:00",
+   "title_raw": "FortiGate-2201E-ACDC"
+  },
+  {
+   "model": "FortiGate-2500E",
+   "category": "FortiGate",
+   "end_of_order": "2027-02-13",
+   "last_service_extension": "2031-02-13",
+   "end_of_support": "2032-02-13",
+   "last_supported_software": null,
+   "notice_published": "2026-11-14T23:10:31-08:00",
+   "title_raw": "FortiGate-2500E"
+  },
+  {
+   "model": "FortiGate-2500E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2027-02-13",
+   "last_service_extension": "2031-02-13",
+   "end_of_support": "2032-02-13",
+   "last_supported_software": null,
+   "notice_published": "2026-11-14T23:10:31-08:00",
+   "title_raw": "FortiGate-2500E-LENC"
+  },
+  {
+   "model": "FortiGate-2500E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2027-02-13",
+   "last_service_extension": "2031-02-13",
+   "end_of_support": "2032-02-13",
+   "last_supported_software": null,
+   "notice_published": "2026-11-14T23:10:31-08:00",
+   "title_raw": "FortiGate-2500E-USG"
+  },
+  {
+   "model": "FortiGate-3000",
+   "category": "FortiGate",
+   "end_of_order": "2007-09-13",
+   "last_service_extension": "2009-09-13",
+   "end_of_support": "2012-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3000"
+  },
+  {
+   "model": "FortiGate-3000D",
+   "category": "FortiGate",
+   "end_of_order": "2023-04-16",
+   "last_service_extension": "2027-04-16",
+   "end_of_support": "2028-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:34:10-07:00",
+   "title_raw": "FortiGate-3000D"
+  },
+  {
+   "model": "FortiGate-3000D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2020-04-15",
+   "last_service_extension": "2024-04-15",
+   "end_of_support": "2025-04-15",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:37:43-07:00",
+   "title_raw": "FortiGate-3000D-DC"
+  },
+  {
+   "model": "FortiGate-3000D-DC-USG",
+   "category": "FortiGate",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:37:49-07:00",
+   "title_raw": "FortiGate-3000D-DC-USG"
+  },
+  {
+   "model": "FortiGate-3000D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-07-15",
+   "last_service_extension": "2027-07-15",
+   "end_of_support": "2028-07-15",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:34:16-07:00",
+   "title_raw": "FortiGate-3000D-USG"
+  },
+  {
+   "model": "FortiGate-3016B",
+   "category": "FortiGate",
+   "end_of_order": "2013-08-20",
+   "last_service_extension": "2017-08-20",
+   "end_of_support": "2018-08-20",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3016B"
+  },
+  {
+   "model": "FortiGate-3016B-G",
+   "category": "FortiGate",
+   "end_of_order": "2014-04-14",
+   "last_service_extension": "2018-04-14",
+   "end_of_support": "2019-04-14",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3016B-G"
+  },
+  {
+   "model": "FortiGate-3040B",
+   "category": "FortiGate",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-07-21T10:59:17-07:00",
+   "title_raw": "FortiGate-3040B"
+  },
+  {
+   "model": "FortiGate-3040B-DC",
+   "category": "FortiGate",
+   "end_of_order": "2017-11-23",
+   "last_service_extension": "2021-11-23",
+   "end_of_support": "2022-11-23",
+   "last_supported_software": null,
+   "notice_published": "2017-08-25T06:15:06-07:00",
+   "title_raw": "FortiGate-3040B-DC"
+  },
+  {
+   "model": "FortiGate-3040B-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3040B-LENC"
+  },
+  {
+   "model": "FortiGate-3040B-USG",
+   "category": "FortiGate",
+   "end_of_order": "2017-07-06",
+   "last_service_extension": "2021-07-06",
+   "end_of_support": "2022-07-06",
+   "last_supported_software": null,
+   "notice_published": "2017-04-07T06:15:04-07:00",
+   "title_raw": "FortiGate-3040B-USG"
+  },
+  {
+   "model": "FortiGate-3100D",
+   "category": "FortiGate",
+   "end_of_order": "2023-04-16",
+   "last_service_extension": "2027-04-16",
+   "end_of_support": "2028-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:44:57-07:00",
+   "title_raw": "FortiGate-3100D"
+  },
+  {
+   "model": "FortiGate-3100D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:45:07-07:00",
+   "title_raw": "FortiGate-3100D-DC"
+  },
+  {
+   "model": "FortiGate-3100D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-07-15",
+   "last_service_extension": "2027-07-15",
+   "end_of_support": "2028-07-15",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:45:13-07:00",
+   "title_raw": "FortiGate-3100D-USG"
+  },
+  {
+   "model": "FortiGate-3140B",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-15",
+   "last_service_extension": "2021-01-15",
+   "end_of_support": "2022-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-06-01T12:20:58-07:00",
+   "title_raw": "FortiGate-3140B"
+  },
+  {
+   "model": "FortiGate-3140B-DC",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-15",
+   "last_service_extension": "2021-01-15",
+   "end_of_support": "2022-01-15",
+   "last_supported_software": null,
+   "notice_published": "2017-06-01T12:21:07-07:00",
+   "title_raw": "FortiGate-3140B-DC"
+  },
+  {
+   "model": "FortiGate-3140B-G",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3140B-G"
+  },
+  {
+   "model": "FortiGate-3140B-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3140B-LENC"
+  },
+  {
+   "model": "FortiGate-3200D",
+   "category": "FortiGate",
+   "end_of_order": "2023-04-16",
+   "last_service_extension": "2027-04-16",
+   "end_of_support": "2028-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:46:15-07:00",
+   "title_raw": "FortiGate-3200D"
+  },
+  {
+   "model": "FortiGate-3200D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:46:20-07:00",
+   "title_raw": "FortiGate-3200D-DC"
+  },
+  {
+   "model": "FortiGate-3200D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-07-15",
+   "last_service_extension": "2027-07-15",
+   "end_of_support": "2028-07-15",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:46:27-07:00",
+   "title_raw": "FortiGate-3200D-USG"
+  },
+  {
+   "model": "FortiGate-3240C",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:12:31-08:00",
+   "title_raw": "FortiGate-3240C"
+  },
+  {
+   "model": "FortiGate-3240C-DC",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:16:55-08:00",
+   "title_raw": "FortiGate-3240C-DC"
+  },
+  {
+   "model": "FortiGate-3300E",
+   "category": "FortiGate",
+   "end_of_order": "2027-01-13",
+   "last_service_extension": "2031-01-13",
+   "end_of_support": "2032-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-10-15T00:10:26-07:00",
+   "title_raw": "FortiGate-3300E"
+  },
+  {
+   "model": "FortiGate-3300E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2027-01-13",
+   "last_service_extension": "2031-01-13",
+   "end_of_support": "2032-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-10-15T00:10:26-07:00",
+   "title_raw": "FortiGate-3300E-USG"
+  },
+  {
+   "model": "FortiGate-3301E",
+   "category": "FortiGate",
+   "end_of_order": "2027-01-13",
+   "last_service_extension": "2031-01-13",
+   "end_of_support": "2032-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-10-15T00:10:26-07:00",
+   "title_raw": "FortiGate-3301E"
+  },
+  {
+   "model": "FortiGate-3301E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2027-01-13",
+   "last_service_extension": "2031-01-13",
+   "end_of_support": "2032-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-10-15T00:10:26-07:00",
+   "title_raw": "FortiGate-3301E-LENC"
+  },
+  {
+   "model": "FortiGate-3301E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2027-01-13",
+   "last_service_extension": "2031-01-13",
+   "end_of_support": "2032-01-13",
+   "last_supported_software": null,
+   "notice_published": "2026-10-15T00:10:26-07:00",
+   "title_raw": "FortiGate-3301E-USG"
+  },
+  {
+   "model": "FortiGate-3400E",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:05-08:00",
+   "title_raw": "FortiGate-3400E"
+  },
+  {
+   "model": "FortiGate-3400E-DC",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:06-08:00",
+   "title_raw": "FortiGate-3400E-DC"
+  },
+  {
+   "model": "FortiGate-3400E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:06-08:00",
+   "title_raw": "FortiGate-3400E-LENC"
+  },
+  {
+   "model": "FortiGate-3400E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:07-08:00",
+   "title_raw": "FortiGate-3400E-USG"
+  },
+  {
+   "model": "FortiGate-3401E",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:07-08:00",
+   "title_raw": "FortiGate-3401E"
+  },
+  {
+   "model": "FortiGate-3401E-DC",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:07-08:00",
+   "title_raw": "FortiGate-3401E-DC"
+  },
+  {
+   "model": "FortiGate-3401E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:08-08:00",
+   "title_raw": "FortiGate-3401E-LENC"
+  },
+  {
+   "model": "FortiGate-3401E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2025-04-16",
+   "last_service_extension": "2029-04-16",
+   "end_of_support": "2030-04-16",
+   "last_supported_software": null,
+   "notice_published": "2025-01-16T06:15:08-08:00",
+   "title_raw": "FortiGate-3401E-USG"
+  },
+  {
+   "model": "FortiGate-3600",
+   "category": "FortiGate",
+   "end_of_order": "2013-05-17",
+   "last_service_extension": "2017-05-17",
+   "end_of_support": "2018-05-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3600"
+  },
+  {
+   "model": "FortiGate-3600A",
+   "category": "FortiGate",
+   "end_of_order": "2013-05-17",
+   "last_service_extension": "2017-05-17",
+   "end_of_support": "2018-05-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3600A"
+  },
+  {
+   "model": "FortiGate-3600C",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:12:39-08:00",
+   "title_raw": "FortiGate-3600C"
+  },
+  {
+   "model": "FortiGate-3600C-DC",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:17:04-08:00",
+   "title_raw": "FortiGate-3600C-DC"
+  },
+  {
+   "model": "FortiGate-3600C-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2017-01-17",
+   "last_service_extension": "2021-01-17",
+   "end_of_support": "2022-01-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:15:13-08:00",
+   "title_raw": "FortiGate-3600C-LENC"
+  },
+  {
+   "model": "FortiGate-3600E",
+   "category": "FortiGate",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:24-08:00",
+   "title_raw": "FortiGate-3600E"
+  },
+  {
+   "model": "FortiGate-3600E-DC",
+   "category": "FortiGate",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:25-08:00",
+   "title_raw": "FortiGate-3600E-DC"
+  },
+  {
+   "model": "FortiGate-3600E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:26-08:00",
+   "title_raw": "FortiGate-3600E-USG"
+  },
+  {
+   "model": "FortiGate-3600LX2",
+   "category": "FortiGate",
+   "end_of_order": "2011-06-19",
+   "last_service_extension": "2015-06-19",
+   "end_of_support": "2016-06-19",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3600LX2"
+  },
+  {
+   "model": "FortiGate-3600LX4",
+   "category": "FortiGate",
+   "end_of_order": "2011-06-19",
+   "last_service_extension": "2015-06-19",
+   "end_of_support": "2016-06-19",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3600LX4"
+  },
+  {
+   "model": "FortiGate-3601E",
+   "category": "FortiGate",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:26-08:00",
+   "title_raw": "FortiGate-3601E"
+  },
+  {
+   "model": "FortiGate-3601E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:27-08:00",
+   "title_raw": "FortiGate-3601E-LENC"
+  },
+  {
+   "model": "FortiGate-3601E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2024-04-15",
+   "last_service_extension": "2028-04-15",
+   "end_of_support": "2029-04-15",
+   "last_supported_software": null,
+   "notice_published": "2024-01-16T06:15:28-08:00",
+   "title_raw": "FortiGate-3601E-USG"
+  },
+  {
+   "model": "FortiGate-3700D",
+   "category": "FortiGate",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T13:41:01-07:00",
+   "title_raw": "FortiGate-3700D"
+  },
+  {
+   "model": "FortiGate-3700D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2023-04-16",
+   "last_service_extension": "2027-04-16",
+   "end_of_support": "2028-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T13:39:43-07:00",
+   "title_raw": "FortiGate-3700D-DC"
+  },
+  {
+   "model": "FortiGate-3700D-DC-NEBS",
+   "category": "FortiGate",
+   "end_of_order": "2019-02-28",
+   "last_service_extension": "2023-02-28",
+   "end_of_support": "2024-02-28",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:52:26-07:00",
+   "title_raw": "FortiGate-3700D-DC-NEBS"
+  },
+  {
+   "model": "FortiGate-3700D-DC-NEBS-USG",
+   "category": "FortiGate",
+   "end_of_order": "2019-02-28",
+   "last_service_extension": "2023-02-28",
+   "end_of_support": "2024-02-28",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:51:06-07:00",
+   "title_raw": "FortiGate-3700D-DC-NEBS-USG"
+  },
+  {
+   "model": "FortiGate-3700D-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:51:18-07:00",
+   "title_raw": "FortiGate-3700D-LENC"
+  },
+  {
+   "model": "FortiGate-3700D-NEBS",
+   "category": "FortiGate",
+   "end_of_order": "2019-02-28",
+   "last_service_extension": "2023-02-28",
+   "end_of_support": "2024-02-28",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:51:24-07:00",
+   "title_raw": "FortiGate-3700D-NEBS"
+  },
+  {
+   "model": "FortiGate-3700D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-01-14",
+   "last_service_extension": "2027-01-14",
+   "end_of_support": "2028-01-14",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T12:51:35-07:00",
+   "title_raw": "FortiGate-3700D-USG"
+  },
+  {
+   "model": "FortiGate-3700DX",
+   "category": "FortiGate",
+   "end_of_order": "2018-11-22",
+   "last_service_extension": "2022-11-22",
+   "end_of_support": "2023-11-22",
+   "last_supported_software": null,
+   "notice_published": "2018-08-24T06:15:14-07:00",
+   "title_raw": "FortiGate-3700DX"
+  },
+  {
+   "model": "FortiGate-3800D",
+   "category": "FortiGate",
+   "end_of_order": "2021-01-14",
+   "last_service_extension": "2025-01-14",
+   "end_of_support": "2026-01-14",
+   "last_supported_software": "7.0.0",
+   "notice_published": "2020-10-16T06:15:16-07:00",
+   "title_raw": "FortiGate-3800D"
+  },
+  {
+   "model": "FortiGate-3800D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2021-01-14",
+   "last_service_extension": "2025-01-14",
+   "end_of_support": "2026-01-14",
+   "last_supported_software": "7.0.0",
+   "notice_published": "2020-10-16T06:15:17-07:00",
+   "title_raw": "FortiGate-3800D-DC"
+  },
+  {
+   "model": "FortiGate-3810A-DC",
+   "category": "FortiGate",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3810A-DC"
+  },
+  {
+   "model": "FortiGate-3810A-DC-G",
+   "category": "FortiGate",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3810A-DC-G"
+  },
+  {
+   "model": "FortiGate-3810A-E4",
+   "category": "FortiGate",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3810A-E4"
+  },
+  {
+   "model": "FortiGate-3810A-E4-G",
+   "category": "FortiGate",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3810A-E4-G"
+  },
+  {
+   "model": "FortiGate-3810A-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2015-07-01",
+   "last_service_extension": "2019-07-01",
+   "end_of_support": "2020-07-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3810A-LENC"
+  },
+  {
+   "model": "FortiGate-3810D",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:02-07:00",
+   "title_raw": "FortiGate-3810D"
+  },
+  {
+   "model": "FortiGate-3810D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:02-07:00",
+   "title_raw": "FortiGate-3810D-DC"
+  },
+  {
+   "model": "FortiGate-3810D-DC-NEBS",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:03-07:00",
+   "title_raw": "FortiGate-3810D-DC-NEBS"
+  },
+  {
+   "model": "FortiGate-3810D-NEBS",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:03-07:00",
+   "title_raw": "FortiGate-3810D-NEBS"
+  },
+  {
+   "model": "FortiGate-3810D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:03-07:00",
+   "title_raw": "FortiGate-3810D-USG"
+  },
+  {
+   "model": "FortiGate-3815D",
+   "category": "FortiGate",
+   "end_of_order": "2020-01-14",
+   "last_service_extension": "2024-01-14",
+   "end_of_support": "2025-01-14",
+   "last_supported_software": null,
+   "notice_published": "2019-10-16T06:15:11-07:00",
+   "title_raw": "FortiGate-3815D"
+  },
+  {
+   "model": "FortiGate-3815D-DC",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:04-07:00",
+   "title_raw": "FortiGate-3815D-DC"
+  },
+  {
+   "model": "FortiGate-3815D-DC-NEBS",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:04-07:00",
+   "title_raw": "FortiGate-3815D-DC-NEBS"
+  },
+  {
+   "model": "FortiGate-3815D-NEBS",
+   "category": "FortiGate",
+   "end_of_order": "2019-01-14",
+   "last_service_extension": "2023-01-14",
+   "end_of_support": "2024-01-14",
+   "last_supported_software": null,
+   "notice_published": "2018-10-16T06:15:04-07:00",
+   "title_raw": "FortiGate-3815D-NEBS"
+  },
+  {
+   "model": "FortiGate-3815D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2021-01-14",
+   "last_service_extension": "2025-01-14",
+   "end_of_support": "2026-01-14",
+   "last_supported_software": null,
+   "notice_published": "2020-10-16T06:15:14-07:00",
+   "title_raw": "FortiGate-3815D-USG"
+  },
+  {
+   "model": "FortiGate-3950B",
+   "category": "FortiGate",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3950B"
+  },
+  {
+   "model": "FortiGate-3950B-DC",
+   "category": "FortiGate",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2020-06-29T15:41:00-07:00",
+   "title_raw": "FortiGate-3950B-DC"
+  },
+  {
+   "model": "FortiGate-3950B-DC-R",
+   "category": "FortiGate",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3950B-DC-R"
+  },
+  {
+   "model": "FortiGate-3950B-G",
+   "category": "FortiGate",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3950B-G"
+  },
+  {
+   "model": "FortiGate-3950B-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3950B-LENC"
+  },
+  {
+   "model": "FortiGate-3950B-R",
+   "category": "FortiGate",
+   "end_of_order": "2016-10-01",
+   "last_service_extension": "2020-10-01",
+   "end_of_support": "2021-10-01",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3950B-R"
+  },
+  {
+   "model": "FortiGate-3950B-USG",
+   "category": "FortiGate",
+   "end_of_order": "2020-07-15",
+   "last_service_extension": "2024-07-15",
+   "end_of_support": "2025-07-15",
+   "last_supported_software": null,
+   "notice_published": "2020-04-16T06:15:37-07:00",
+   "title_raw": "FortiGate-3950B-USG"
+  },
+  {
+   "model": "FortiGate-3951B",
+   "category": "FortiGate",
+   "end_of_order": "2012-02-17",
+   "last_service_extension": "2016-02-17",
+   "end_of_support": "2017-02-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3951B"
+  },
+  {
+   "model": "FortiGate-3951B-DC",
+   "category": "FortiGate",
+   "end_of_order": "2012-02-17",
+   "last_service_extension": "2016-02-17",
+   "end_of_support": "2017-02-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-3951B-DC"
+  },
+  {
+   "model": "FortiGate-3960E",
+   "category": "FortiGate",
+   "end_of_order": "2023-12-29",
+   "last_service_extension": "2027-12-29",
+   "end_of_support": "2028-12-29",
+   "last_supported_software": null,
+   "notice_published": "2023-09-30T06:15:51-07:00",
+   "title_raw": "FortiGate-3960E"
+  },
+  {
+   "model": "FortiGate-3960E-ACDC",
+   "category": "FortiGate",
+   "end_of_order": "2023-12-29",
+   "last_service_extension": "2027-12-29",
+   "end_of_support": "2028-12-29",
+   "last_supported_software": null,
+   "notice_published": "2023-09-30T06:15:52-07:00",
+   "title_raw": "FortiGate-3960E-ACDC"
+  },
+  {
+   "model": "FortiGate-3960E-DC",
+   "category": "FortiGate",
+   "end_of_order": "2023-12-29",
+   "last_service_extension": "2027-12-29",
+   "end_of_support": "2028-12-29",
+   "last_supported_software": null,
+   "notice_published": "2023-09-30T06:15:52-07:00",
+   "title_raw": "FortiGate-3960E-DC"
+  },
+  {
+   "model": "FortiGate-3960E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2025-06-13",
+   "last_service_extension": "2029-06-13",
+   "end_of_support": "2030-06-13",
+   "last_supported_software": null,
+   "notice_published": "2025-03-15T00:10:35-07:00",
+   "title_raw": "FortiGate-3960E-LENC"
+  },
+  {
+   "model": "FortiGate-3960E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2023-12-29",
+   "last_service_extension": "2027-12-29",
+   "end_of_support": "2028-12-29",
+   "last_supported_software": null,
+   "notice_published": "2023-09-30T06:15:53-07:00",
+   "title_raw": "FortiGate-3960E-USG"
+  },
+  {
+   "model": "FortiGate-3980E",
+   "category": "FortiGate",
+   "end_of_order": "2024-05-29",
+   "last_service_extension": "2028-05-29",
+   "end_of_support": "2029-05-29",
+   "last_supported_software": null,
+   "notice_published": "2024-02-29T06:15:15-08:00",
+   "title_raw": "FortiGate-3980E"
+  },
+  {
+   "model": "FortiGate-3980E-DC",
+   "category": "FortiGate",
+   "end_of_order": "2024-05-29",
+   "last_service_extension": "2028-05-29",
+   "end_of_support": "2029-05-29",
+   "last_supported_software": null,
+   "notice_published": "2024-02-29T06:15:18-08:00",
+   "title_raw": "FortiGate-3980E-DC"
+  },
+  {
+   "model": "FortiGate-3980E-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2024-05-29",
+   "last_service_extension": "2028-05-29",
+   "end_of_support": "2029-05-29",
+   "last_supported_software": null,
+   "notice_published": "2024-02-29T06:15:16-08:00",
+   "title_raw": "FortiGate-3980E-LENC"
+  },
+  {
+   "model": "FortiGate-3980E-USG",
+   "category": "FortiGate",
+   "end_of_order": "2024-05-29",
+   "last_service_extension": "2028-05-29",
+   "end_of_support": "2029-05-29",
+   "last_supported_software": null,
+   "notice_published": "2024-02-29T06:15:17-08:00",
+   "title_raw": "FortiGate-3980E-USG"
+  },
+  {
+   "model": "FortiGate-4000P",
+   "category": "FortiGate",
+   "end_of_order": "2006-02-03",
+   "last_service_extension": "2008-02-03",
+   "end_of_support": "2011-02-03",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-4000P"
+  },
+  {
+   "model": "FortiGate-4000S",
+   "category": "FortiGate",
+   "end_of_order": "2006-02-03",
+   "last_service_extension": "2008-02-03",
+   "end_of_support": "2011-02-03",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-4000S"
+  },
+  {
+   "model": "FortiGate-4010B",
+   "category": "FortiGate",
+   "end_of_order": "2006-02-03",
+   "last_service_extension": "2008-02-03",
+   "end_of_support": "2011-02-03",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-4010B"
+  },
+  {
+   "model": "FortiGate-5001 SX",
+   "category": "FortiGate",
+   "end_of_order": "2017-04-15",
+   "last_service_extension": "2021-04-15",
+   "end_of_support": "2022-04-15",
+   "last_supported_software": null,
+   "notice_published": "2017-01-30T13:20:40-08:00",
+   "title_raw": "FortiGate-5001 SX"
+  },
+  {
+   "model": "FortiGate-5001-FA2",
+   "category": "FortiGate",
+   "end_of_order": "2012-02-17",
+   "last_service_extension": "2016-02-17",
+   "end_of_support": "2017-02-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5001-FA2"
+  },
+  {
+   "model": "FortiGate-5001-SX-G",
+   "category": "FortiGate",
+   "end_of_order": "2017-07-18",
+   "last_service_extension": "2021-07-18",
+   "end_of_support": "2022-07-18",
+   "last_supported_software": null,
+   "notice_published": "2017-04-19T06:15:08-07:00",
+   "title_raw": "FortiGate-5001-SX-G"
+  },
+  {
+   "model": "FortiGate-5001A-DW",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5001A-DW"
+  },
+  {
+   "model": "FortiGate-5001A-DW-G",
+   "category": "FortiGate",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:09-07:00",
+   "title_raw": "FortiGate-5001A-DW-G"
+  },
+  {
+   "model": "FortiGate-5001A-DW-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5001A-DW-LENC"
+  },
+  {
+   "model": "FortiGate-5001A-SW",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5001A-SW"
+  },
+  {
+   "model": "FortiGate-5001A-SW-G",
+   "category": "FortiGate",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:11-07:00",
+   "title_raw": "FortiGate-5001A-SW-G"
+  },
+  {
+   "model": "FortiGate-5001B",
+   "category": "FortiGate",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5001B"
+  },
+  {
+   "model": "FortiGate-5001B-USG",
+   "category": "FortiGate",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:12-07:00",
+   "title_raw": "FortiGate-5001B-USG"
+  },
+  {
+   "model": "FortiGate-5001C",
+   "category": "FortiGate",
+   "end_of_order": "2020-04-15",
+   "last_service_extension": "2024-04-15",
+   "end_of_support": "2025-04-15",
+   "last_supported_software": null,
+   "notice_published": "2020-01-16T06:17:28-08:00",
+   "title_raw": "FortiGate-5001C"
+  },
+  {
+   "model": "FortiGate-5001C-USG",
+   "category": "FortiGate",
+   "end_of_order": "2017-11-29",
+   "last_service_extension": "2021-11-29",
+   "end_of_support": "2022-11-29",
+   "last_supported_software": null,
+   "notice_published": "2017-08-31T06:15:34-07:00",
+   "title_raw": "FortiGate-5001C-USG"
+  },
+  {
+   "model": "FortiGate-5001D",
+   "category": "FortiGate",
+   "end_of_order": "2020-10-14",
+   "last_service_extension": "2024-10-14",
+   "end_of_support": "2025-10-14",
+   "last_supported_software": null,
+   "notice_published": "2020-07-16T06:15:28-07:00",
+   "title_raw": "FortiGate-5001D"
+  },
+  {
+   "model": "FortiGate-5001D-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2020-10-14",
+   "last_service_extension": "2024-10-14",
+   "end_of_support": "2025-10-14",
+   "last_supported_software": null,
+   "notice_published": "2020-07-16T06:15:29-07:00",
+   "title_raw": "FortiGate-5001D-LENC"
+  },
+  {
+   "model": "FortiGate-5001D-USG",
+   "category": "FortiGate",
+   "end_of_order": "2020-10-14",
+   "last_service_extension": "2024-10-14",
+   "end_of_support": "2025-10-14",
+   "last_supported_software": null,
+   "notice_published": "2020-07-16T06:15:30-07:00",
+   "title_raw": "FortiGate-5001D-USG"
+  },
+  {
+   "model": "FortiGate-5001E",
+   "category": "FortiGate",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T13:06:02-07:00",
+   "title_raw": "FortiGate-5001E"
+  },
+  {
+   "model": "FortiGate-5001E1",
+   "category": "FortiGate",
+   "end_of_order": "2022-04-16",
+   "last_service_extension": "2026-04-16",
+   "end_of_support": "2027-04-16",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T13:06:13-07:00",
+   "title_raw": "FortiGate-5001E1"
+  },
+  {
+   "model": "FortiGate-5001E1-USG",
+   "category": "FortiGate",
+   "end_of_order": "2022-05-30",
+   "last_service_extension": "2026-05-30",
+   "end_of_support": "2027-05-30",
+   "last_supported_software": "7.6.0",
+   "notice_published": "2026-05-08T13:06:23-07:00",
+   "title_raw": "FortiGate-5001E1-USG"
+  },
+  {
+   "model": "FortiGate-5001FA2-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2011-12-30",
+   "last_service_extension": "2015-12-30",
+   "end_of_support": "2016-12-30",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5001FA2-LENC"
+  },
+  {
+   "model": "FortiGate-5002FB2",
+   "category": "FortiGate",
+   "end_of_order": "2007-04-15",
+   "last_service_extension": "2011-12-31",
+   "end_of_support": "2012-12-31",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5002FB2"
+  },
+  {
+   "model": "FortiGate-5005FA2",
+   "category": "FortiGate",
+   "end_of_order": "2012-06-13",
+   "last_service_extension": "2016-06-13",
+   "end_of_support": "2017-06-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5005FA2"
+  },
+  {
+   "model": "FortiGate-5050-DC",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5050-DC"
+  },
+  {
+   "model": "FortiGate-5050-DC-G",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5050-DC-G"
+  },
+  {
+   "model": "FortiGate-5050FA",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5050FA"
+  },
+  {
+   "model": "FortiGate-5050SAP",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5050SAP"
+  },
+  {
+   "model": "FortiGate-5050SM",
+   "category": "FortiGate",
+   "end_of_order": "2014-07-09",
+   "last_service_extension": "2018-07-09",
+   "end_of_support": "2019-07-09",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5050SM"
+  },
+  {
+   "model": "FortiGate-5101C",
+   "category": "FortiGate",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5101C"
+  },
+  {
+   "model": "FortiGate-5101C-G",
+   "category": "FortiGate",
+   "end_of_order": "2017-07-14",
+   "last_service_extension": "2021-07-14",
+   "end_of_support": "2022-07-14",
+   "last_supported_software": null,
+   "notice_published": "2017-04-15T06:15:17-07:00",
+   "title_raw": "FortiGate-5101C-G"
+  },
+  {
+   "model": "FortiGate-5101C-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2016-09-13",
+   "last_service_extension": "2020-09-13",
+   "end_of_support": "2021-09-13",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5101C-LENC"
+  },
+  {
+   "model": "FortiGate-5140-DC",
+   "category": "FortiGate",
+   "end_of_order": "2012-02-17",
+   "last_service_extension": "2016-02-17",
+   "end_of_support": "2017-02-17",
+   "last_supported_software": null,
+   "notice_published": "2017-01-14T17:05:55-08:00",
+   "title_raw": "FortiGate-5140-DC"
+  },
+  {
+   "model": "FortiGate-6001F",
+   "category": "FortiGate",
+   "end_of_order": "2026-04-30",
+   "last_service_extension": "2030-04-30",
+   "end_of_support": "2031-04-30",
+   "last_supported_software": null,
+   "notice_published": "2026-01-30T00:10:36-08:00",
+   "title_raw": "FortiGate-6001F"
+  },
+  {
+   "model": "FortiGate-6300F",
+   "category": "FortiGate",
+   "end_of_order": "2026-04-15",
+   "last_service_extension": "2030-04-15",
+   "end_of_support": "2031-04-15",
+   "last_supported_software": null,
+   "notice_published": "2026-01-15T00:10:37-08:00",
+   "title_raw": "FortiGate-6300F"
+  },
+  {
+   "model": "FortiGate-6300F-DC",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6300F-DC"
+  },
+  {
+   "model": "FortiGate-6300F-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6300F-USG"
+  },
+  {
+   "model": "FortiGate-6301F",
+   "category": "FortiGate",
+   "end_of_order": "2026-04-15",
+   "last_service_extension": "2030-04-15",
+   "end_of_support": "2031-04-15",
+   "last_supported_software": null,
+   "notice_published": "2026-01-15T00:10:37-08:00",
+   "title_raw": "FortiGate-6301F"
+  },
+  {
+   "model": "FortiGate-6301F-DC",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6301F-DC"
+  },
+  {
+   "model": "FortiGate-6301F-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6301F-LENC"
+  },
+  {
+   "model": "FortiGate-6301F-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6301F-USG"
+  },
+  {
+   "model": "FortiGate-6500F",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6500F"
+  },
+  {
+   "model": "FortiGate-6500F-DC",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6500F-DC"
+  },
+  {
+   "model": "FortiGate-6500F-DC-TAA-FGDUS",
+   "category": "FortiGate",
+   "end_of_order": "2026-03-24",
+   "last_service_extension": "2030-03-24",
+   "end_of_support": "2031-03-24",
+   "last_supported_software": null,
+   "notice_published": "2025-12-24T00:10:57-08:00",
+   "title_raw": "FortiGate-6500F-DC-TAA-FGDUS"
+  },
+  {
+   "model": "FortiGate-6500F-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:46-07:00",
+   "title_raw": "FortiGate-6500F-USG"
+  },
+  {
+   "model": "FortiGate-6501F",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6501F"
+  },
+  {
+   "model": "FortiGate-6501F-DC",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6501F-DC"
+  },
+  {
+   "model": "FortiGate-6501F-DC-TAA-FGDUS",
+   "category": "FortiGate",
+   "end_of_order": "2026-03-24",
+   "last_service_extension": "2030-03-24",
+   "end_of_support": "2031-03-24",
+   "last_supported_software": null,
+   "notice_published": "2025-12-24T00:10:57-08:00",
+   "title_raw": "FortiGate-6501F-DC-TAA-FGDUS"
+  },
+  {
+   "model": "FortiGate-6501F-LENC",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:45-07:00",
+   "title_raw": "FortiGate-6501F-LENC"
+  },
+  {
+   "model": "FortiGate-6501F-USG",
+   "category": "FortiGate",
+   "end_of_order": "2026-01-13",
+   "last_service_extension": "2030-01-13",
+   "end_of_support": "2031-01-13",
+   "last_supported_software": null,
+   "notice_published": "2025-10-15T00:10:46-07:00",
+   "title_raw": "FortiGate-6501F-USG"
+  },
+  {
+   "model": "FortiGate-7040E-1",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:36:18-07:00",
+   "title_raw": "FortiGate-7040E-1"
+  },
+  {
+   "model": "FortiGate-7040E-1/2/3/4/5/6-USG",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:32:42-07:00",
+   "title_raw": "FortiGate-7040E-1/2/3/4/5/6-USG"
+  },
+  {
+   "model": "FortiGate-7040E-2",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:36:24-07:00",
+   "title_raw": "FortiGate-7040E-2"
+  },
+  {
+   "model": "FortiGate-7040E-3",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:36:29-07:00",
+   "title_raw": "FortiGate-7040E-3"
+  },
+  {
+   "model": "FortiGate-7040E-4",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:36:36-07:00",
+   "title_raw": "FortiGate-7040E-4"
+  },
+  {
+   "model": "FortiGate-7040E-5",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:36:41-07:00",
+   "title_raw": "FortiGate-7040E-5"
+  },
+  {
+   "model": "FortiGate-7040E-6",
+   "category": "FortiGate",
+   "end_of_order": "2017-12-14",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:36:46-07:00",
+   "title_raw": "FortiGate-7040E-6"
+  },
+  {
+   "model": "FortiGate-7060E-1",
+   "category": "FortiGate",
+   "end_of_order": "2017-10-15",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:37:27-07:00",
+   "title_raw": "FortiGate-7060E-1"
+  },
+  {
+   "model": "FortiGate-7060E-3",
+   "category": "FortiGate",
+   "end_of_order": "2017-10-15",
+   "last_service_extension": "2023-12-31",
+   "end_of_support": "2024-12-31",
+   "last_supported_software": null,
+   "notice_published": "2020-05-01T10:37:33-07:00",
+   "title_raw": "FortiGate-7060E-3"
+  },
+  {
+   "model": "FortiSwitch-5203B",
+   "category": "FortiGate",
+   "end_of_order": "2018-04-16",
+   "last_service_extension": "2022-04-16",
+   "end_of_support": "2023-04-16",
+   "last_supported_software": null,
+   "notice_published": "2018-01-16T06:15:21-08:00",
+   "title_raw": "FortiSwitch-5203B"
+  }
+ ]
+}
