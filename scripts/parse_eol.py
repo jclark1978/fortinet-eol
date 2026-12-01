@@ -179,6 +179,7 @@ def write_outputs(out_dir: Path, meta: dict, rows: list[dict]) -> None:
         return len(text)
 
     families = {}
+    file_of: dict[str, str] = {}  # model -> file it was written to
     for cat, cat_rows in sorted(by_cat.items()):
         base = {"category": cat, "source": meta["source"]}
         single = json.dumps({**base, "records": cat_rows}, indent=1, ensure_ascii=False)
@@ -186,6 +187,7 @@ def write_outputs(out_dir: Path, meta: dict, rows: list[dict]) -> None:
             fname = f"{slug(cat)}.json"
             dump(cat_dir / fname, {**base, "records": cat_rows})
             families[cat] = {"count": len(cat_rows), "files": {"all": f"by-category/{fname}"}}
+            file_of.update({r["model"]: f"by-category/{fname}" for r in cat_rows})
             continue
 
         # Too big for one read: split by model-number tier
@@ -201,6 +203,7 @@ def write_outputs(out_dir: Path, meta: dict, rows: list[dict]) -> None:
             fname = f"{key}.json"
             dump(sub / fname, {**base, "tier": label, "records": tiers[key]})
             files[label] = f"by-category/{slug(cat)}/{fname}"
+            file_of.update({r["model"]: files[label] for r in tiers[key]})
         families[cat] = {"count": len(cat_rows), "files": files}
 
     index = {
@@ -208,14 +211,38 @@ def write_outputs(out_dir: Path, meta: dict, rows: list[dict]) -> None:
             "Find the product family the question is about, then read only the file listed for it. "
             "Large families are split by model number: pick the tier whose range contains the model's "
             "number (FortiGate-60F -> 60 -> entry-level). Models without a number (VM, cloud, chassis "
-            "names) are in 'other'. Paths are relative to the data/ folder: "
+            "names) are in 'other'. Before reading a family file, check 'filed_elsewhere': it lists "
+            "models whose name doesn't match the family Fortinet filed them under (FortiSwitch-5203B "
+            "is filed under FortiGate). If the model is still not found, search hardware_eol.csv, "
+            "which holds every model. Paths are relative to the data/ folder: "
             "https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/<path>"
         ),
         "source": meta["source"],
         "feed_last_build_date": meta.get("feed_last_build_date"),
         "families": families,
+        "filed_elsewhere": {
+            r["model"]: file_of[r["model"]] for r in sorted(rows, key=lambda r: r["model"].lower()) if filed_elsewhere(r)
+        },
     }
     (out_dir / "categories.json").write_text(json.dumps(index, indent=1) + "\n", encoding="utf-8")
+
+
+def filed_elsewhere(rec: dict) -> bool:
+    """True when the model name points to a different family than Fortinet's category.
+
+    FortiSwitch-5203B (category FortiGate) -> True
+    FortiWiFi-60F (category FortiGate)     -> False, documented in the FortiGate tiers
+    FortiVoiceEnterprise-100E (FortiVoice) -> False, the name starts with the family
+    """
+    m = re.match(r"(Forti[A-Za-z]+)", rec["model"])
+    if not m:
+        return False
+    name, cat = m.group(1).lower(), (rec.get("category") or "").lower()
+    if not cat or cat.startswith(name) or name.startswith(cat):
+        return False
+    if cat == "fortigate" and name in ("fortiwifi", "fortigaterugged"):
+        return False
+    return True
 
 
 def model_tier(model: str) -> str:

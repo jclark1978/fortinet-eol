@@ -33,9 +33,14 @@ Missing values (`N/A` in the feed) are `null` in JSON and empty in CSV.
 
 ## Notes for AI agents
 
-- Don't load `hardware_eol.json` whole. Read `data/categories.json` (about 8 KB),
+- Don't load `hardware_eol.json` whole. Read `data/categories.json` (about 13 KB),
   find the family, and open only the file it lists. A FortiSwitch question never
   needs FortiGate data.
+- Check `filed_elsewhere` in `categories.json` first. Fortinet files some models
+  under a family their name doesn't suggest (FortiSwitch-5203B is under FortiGate,
+  FortiAP-U models under ControllerWireless). It maps each of those models to its file.
+- If a model still isn't found, search `hardware_eol.csv` before saying it isn't
+  listed. With a shell: `curl -fsSL <raw URL>/hardware_eol.csv | grep -i "<model>"`.
 - Any family too big for one read (over 40K characters, currently only FortiGate) is
   split by model number. Pick the tier that contains the model's number: FortiGate-60F
   is 60, so `entry-level`. FortiWiFi and FortiGate-Rugged models are in the FortiGate tiers.
@@ -44,8 +49,8 @@ Missing values (`N/A` in the feed) are `null` in JSON and empty in CSV.
   `FortiAP-231F`. Variants such as `-USG`, `-LENC`, `-DC` are separate records.
 - Status is not stored. Compare the dates to today: on or after `end_of_order` means
   end of sale; on or after `end_of_support` means unsupported.
-- If a model isn't listed, Fortinet has not published an EOL notice for it. That
-  usually means it's still orderable, but confirm against Fortinet's lifecycle page.
+- If a model isn't anywhere in the data, it isn't in Fortinet's lifecycle feed. Don't
+  conclude it's orderable; confirm on the Fortinet Support portal.
 - When Fortinet reissues a notice for a model, the newest notice is kept.
 
 ## Schedule
