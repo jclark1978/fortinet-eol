@@ -193,6 +193,26 @@
    "title_raw": "FN-TRAN-DSL"
   },
   {
+   "model": "FN-TRAN-SFP+BD27",
+   "category": "Accessory",
+   "end_of_order": "2027-03-04",
+   "last_service_extension": "2031-03-04",
+   "end_of_support": "2032-03-04",
+   "last_supported_software": null,
+   "notice_published": "2026-12-03T23:10:22-08:00",
+   "title_raw": "FN-TRAN-SFP+BD27"
+  },
+  {
+   "model": "FN-TRAN-SFP+BD33",
+   "category": "Accessory",
+   "end_of_order": "2027-03-04",
+   "last_service_extension": "2031-03-04",
+   "end_of_support": "2032-03-04",
+   "last_supported_software": null,
+   "notice_published": "2026-12-03T23:10:22-08:00",
+   "title_raw": "FN-TRAN-SFP+BD33"
+  },
+  {
    "model": "FN-TRAN-SFP+ER",
    "category": "Accessory",
    "end_of_order": "2026-09-03",

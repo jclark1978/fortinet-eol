@@ -191,6 +191,15 @@
    "title_raw": "FortiDevSec SaaS"
   },
   {
+   "name": "FortiPenTest SAAS Add on to FortiDevSec SAAS",
+   "category": "FortiDevSec",
+   "end_of_order": "2027-03-02",
+   "last_service_extension": "2027-03-02",
+   "end_of_support": "2028-03-02",
+   "notice_published": "2026-12-01T23:10:24-08:00",
+   "title_raw": "FortiPenTest SAAS Add on to FortiDevSec SAAS"
+  },
+  {
    "name": "FortiEDR License Bundles",
    "category": "FortiEDR",
    "end_of_order": "2023-04-02",

@@ -1,8 +1,8 @@
 {
  "how_to_use": "Services, subscriptions, bundles and license SKUs. Names are free text, so read services/services.json (one small file) and search the 'name' field by keyword. Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
  "source": "https://support.fortinet.com/rss/Services.xml",
- "feed_last_build_date": "2026-11-25T11:08:00-08:00",
- "record_count": 157,
+ "feed_last_build_date": "2026-12-06T23:10:16-08:00",
+ "record_count": 158,
  "file": "services/services.json",
  "categories": {
   "ControllerWireless": 1,
@@ -13,7 +13,7 @@
   "FortiCloud": 2,
   "FortiDATA": 1,
   "FortiDeceptor": 1,
-  "FortiDevSec": 2,
+  "FortiDevSec": 3,
   "FortiDevice": 1,
   "FortiEDR": 2,
   "FortiExtender": 1,

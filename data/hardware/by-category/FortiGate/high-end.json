@@ -1904,6 +1904,16 @@
    "title_raw": "FortiGate-6501F-USG"
   },
   {
+   "model": "FortiGate-7030E-QSFP28-USG",
+   "category": "FortiGate",
+   "end_of_order": "2027-03-02",
+   "last_service_extension": "2031-03-02",
+   "end_of_support": "2032-03-02",
+   "last_supported_software": null,
+   "notice_published": "2026-12-01T23:10:24-08:00",
+   "title_raw": "FortiGate-7030E-QSFP28-USG"
+  },
+  {
    "model": "FortiGate-7040E-1",
    "category": "FortiGate",
    "end_of_order": "2017-12-14",
@@ -1972,6 +1982,16 @@
    "last_supported_software": null,
    "notice_published": "2020-05-01T10:36:46-07:00",
    "title_raw": "FortiGate-7040E-6"
+  },
+  {
+   "model": "FortiGate-7040E-8-USG",
+   "category": "FortiGate",
+   "end_of_order": "2027-03-02",
+   "last_service_extension": "2031-03-02",
+   "end_of_support": "2032-03-02",
+   "last_supported_software": null,
+   "notice_published": "2026-12-01T23:10:24-08:00",
+   "title_raw": "FortiGate-7040E-8-USG"
   },
   {
    "model": "FortiGate-7060E-1",

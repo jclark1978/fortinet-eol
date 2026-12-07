@@ -143,6 +143,16 @@
    "title_raw": "ASM-FX2-G"
   },
   {
+   "model": "FIM-7904E-USG",
+   "category": "FortiGateModule",
+   "end_of_order": "2027-03-02",
+   "last_service_extension": "2031-03-02",
+   "end_of_support": "2032-03-02",
+   "last_supported_software": null,
+   "notice_published": "2026-12-01T23:10:24-08:00",
+   "title_raw": "FIM-7904E-USG"
+  },
+  {
    "model": "FMC-C20 Module",
    "category": "FortiGateModule",
    "end_of_order": "2017-04-15",

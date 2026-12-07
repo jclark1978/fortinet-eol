@@ -3,8 +3,8 @@
  "datasets": {
   "hardware": {
    "index": "hardware/index.json",
-   "record_count": 1492,
-   "feed_last_build_date": "2026-11-25T11:08:00-08:00",
+   "record_count": 1498,
+   "feed_last_build_date": "2026-12-06T23:10:16-08:00",
    "source": "https://support.fortinet.com/rss/Hardware.xml"
   },
   "software": {
@@ -15,8 +15,8 @@
   },
   "services": {
    "index": "services/index.json",
-   "record_count": 157,
-   "feed_last_build_date": "2026-11-25T11:08:00-08:00",
+   "record_count": 158,
+   "feed_last_build_date": "2026-12-06T23:10:16-08:00",
    "source": "https://support.fortinet.com/rss/Services.xml"
   }
  }

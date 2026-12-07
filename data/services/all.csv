@@ -20,6 +20,7 @@ FortiDeceptor-MGMT,FortiDeceptor,2023-04-01,2023-04-01,2024-04-01,2023-01-01T06:
 FortiDevice_Cloud,FortiDevice,2026-08-30,2026-08-30,2027-08-30,2026-07-17T13:34:50-07:00,FortiDevice_Cloud
 FortiDevSec,FortiDevSec,2025-06-28,2025-06-28,2026-06-28,2025-03-30T00:10:48-07:00,FortiDevSec
 FortiDevSec SaaS,FortiDevSec,2025-09-25,2025-09-25,2026-09-25,2025-06-27T00:10:44-07:00,FortiDevSec SaaS
+FortiPenTest SAAS Add on to FortiDevSec SAAS,FortiDevSec,2027-03-02,2027-03-02,2028-03-02,2026-12-01T23:10:24-08:00,FortiPenTest SAAS Add on to FortiDevSec SAAS
 FortiEDR License Bundles,FortiEDR,2023-04-02,2023-04-02,2024-04-02,2023-01-02T06:15:08-08:00,FortiEDR License Bundles
 FortiEDR-Repository-Storage,FortiEDR,2024-09-08,2024-09-08,2025-09-08,2025-04-11T11:34:18-07:00,FortiEDR-Repository-Storage
 FortiExtender Cloud License,FortiExtender,2026-12-06,2026-12-06,2027-12-06,2026-09-07T00:10:27-07:00,FortiExtender Cloud License
