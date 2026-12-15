@@ -1,7 +1,7 @@
 {
  "how_to_use": "Services, subscriptions, bundles and license SKUs. Names are free text, so read services/services.json (one small file) and search the 'name' field by keyword. Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
  "source": "https://support.fortinet.com/rss/Services.xml",
- "feed_last_build_date": "2026-12-06T23:10:16-08:00",
+ "feed_last_build_date": "2026-12-11T17:42:44-08:00",
  "record_count": 158,
  "file": "services/services.json",
  "categories": {

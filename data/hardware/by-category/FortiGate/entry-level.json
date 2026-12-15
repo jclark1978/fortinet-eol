@@ -524,36 +524,6 @@
    "title_raw": "FortiGate-61E-USG"
   },
   {
-   "model": "FortiGate-61F",
-   "category": "FortiGate",
-   "end_of_order": "2027-01-13",
-   "last_service_extension": "2031-01-13",
-   "end_of_support": "2032-01-13",
-   "last_supported_software": null,
-   "notice_published": "2026-10-15T00:10:26-07:00",
-   "title_raw": "FortiGate-61F"
-  },
-  {
-   "model": "FortiGate-61F-LENC",
-   "category": "FortiGate",
-   "end_of_order": "2027-01-13",
-   "last_service_extension": "2031-01-13",
-   "end_of_support": "2032-01-13",
-   "last_supported_software": null,
-   "notice_published": "2026-10-15T00:10:26-07:00",
-   "title_raw": "FortiGate-61F-LENC"
-  },
-  {
-   "model": "FortiGate-61F-USG",
-   "category": "FortiGate",
-   "end_of_order": "2027-01-13",
-   "last_service_extension": "2031-01-13",
-   "end_of_support": "2032-01-13",
-   "last_supported_software": null,
-   "notice_published": "2026-10-15T00:10:26-07:00",
-   "title_raw": "FortiGate-61F-USG"
-  },
-  {
    "model": "FortiGate-70D",
    "category": "FortiGate",
    "end_of_order": "2017-07-16",

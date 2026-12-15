@@ -53,6 +53,16 @@
    "title_raw": "FortiSIEM-3500G"
   },
   {
+   "model": "FortiSIEM-3600G",
+   "category": "FortiSIEM",
+   "end_of_order": "2027-03-08",
+   "last_service_extension": "2031-03-08",
+   "end_of_support": "2032-03-08",
+   "last_supported_software": null,
+   "notice_published": "2026-12-07T23:10:15-08:00",
+   "title_raw": "FortiSIEM-3600G"
+  },
+  {
    "model": "FortiSIEM-500F",
    "category": "FortiSIEM",
    "end_of_order": "2024-05-30",

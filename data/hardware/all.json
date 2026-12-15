@@ -2,8 +2,8 @@
  "meta": {
   "source": "https://support.fortinet.com/rss/Hardware.xml",
   "feed_title": "Fortinet Product Lifecycle (Hardware)",
-  "feed_last_build_date": "2026-12-06T23:10:16-08:00",
-  "record_count": 1498
+  "feed_last_build_date": "2026-12-11T17:42:44-08:00",
+  "record_count": 1496
  },
  "records": [
   {
@@ -2623,7 +2623,7 @@
    "last_service_extension": "2029-12-30",
    "end_of_support": "2030-12-30",
    "last_supported_software": null,
-   "notice_published": "2025-11-17T17:37:48-08:00",
+   "notice_published": "2026-12-11T17:42:44-08:00",
    "title_raw": "FortiAP-221E"
   },
   {
@@ -8627,36 +8627,6 @@
    "title_raw": "FortiGate-61E-USG"
   },
   {
-   "model": "FortiGate-61F",
-   "category": "FortiGate",
-   "end_of_order": "2027-01-13",
-   "last_service_extension": "2031-01-13",
-   "end_of_support": "2032-01-13",
-   "last_supported_software": null,
-   "notice_published": "2026-10-15T00:10:26-07:00",
-   "title_raw": "FortiGate-61F"
-  },
-  {
-   "model": "FortiGate-61F-LENC",
-   "category": "FortiGate",
-   "end_of_order": "2027-01-13",
-   "last_service_extension": "2031-01-13",
-   "end_of_support": "2032-01-13",
-   "last_supported_software": null,
-   "notice_published": "2026-10-15T00:10:26-07:00",
-   "title_raw": "FortiGate-61F-LENC"
-  },
-  {
-   "model": "FortiGate-61F-USG",
-   "category": "FortiGate",
-   "end_of_order": "2027-01-13",
-   "last_service_extension": "2031-01-13",
-   "end_of_support": "2032-01-13",
-   "last_supported_software": null,
-   "notice_published": "2026-10-15T00:10:26-07:00",
-   "title_raw": "FortiGate-61F-USG"
-  },
-  {
    "model": "FortiGate-620B",
    "category": "FortiGate",
    "end_of_order": "2016-08-02",
@@ -12355,6 +12325,16 @@
    "last_supported_software": null,
    "notice_published": "2024-03-31T06:16:02-07:00",
    "title_raw": "FortiSIEM-3500G"
+  },
+  {
+   "model": "FortiSIEM-3600G",
+   "category": "FortiSIEM",
+   "end_of_order": "2027-03-08",
+   "last_service_extension": "2031-03-08",
+   "end_of_support": "2032-03-08",
+   "last_supported_software": null,
+   "notice_published": "2026-12-07T23:10:15-08:00",
+   "title_raw": "FortiSIEM-3600G"
   },
   {
    "model": "FortiSIEM-500F",
