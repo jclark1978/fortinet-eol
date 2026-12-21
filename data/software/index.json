@@ -1,7 +1,7 @@
 {
  "how_to_use": "Software lifecycle is per major.minor release (FortiOS 7.4, FortiManager 7.6), not per patch. Find the product and read its file. FortiGate firmware is 'FortiOS'; FortiSwitch firmware is 'FortiSwitchOS'; FortiClient is split by platform (Windows, Mac, Linux). If not found, search software/all.csv. Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
  "source": "https://support.fortinet.com/rss/Software.xml",
- "feed_last_build_date": "2026-11-27T04:56:51-08:00",
+ "feed_last_build_date": "2026-12-18T11:02:50-08:00",
  "record_count": 774,
  "products": {
   "AscenLink LinkOS": {

@@ -209,6 +209,15 @@
    "title_raw": "FortiEDR License Bundles"
   },
   {
+   "name": "FortiEDR-PAYG-MSSP-FEE",
+   "category": "FortiEDR",
+   "end_of_order": "2027-03-21",
+   "last_service_extension": "2027-03-21",
+   "end_of_support": "2028-03-21",
+   "notice_published": "2026-12-20T23:11:02-08:00",
+   "title_raw": "FortiEDR-PAYG-MSSP-FEE"
+  },
+  {
    "name": "FortiEDR-Repository-Storage",
    "category": "FortiEDR",
    "end_of_order": "2024-09-08",

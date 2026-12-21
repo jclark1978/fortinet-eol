@@ -4,19 +4,19 @@
   "hardware": {
    "index": "hardware/index.json",
    "record_count": 1496,
-   "feed_last_build_date": "2026-12-11T17:42:44-08:00",
+   "feed_last_build_date": "2026-12-20T23:11:02-08:00",
    "source": "https://support.fortinet.com/rss/Hardware.xml"
   },
   "software": {
    "index": "software/index.json",
    "record_count": 774,
-   "feed_last_build_date": "2026-11-27T04:56:51-08:00",
+   "feed_last_build_date": "2026-12-18T11:02:50-08:00",
    "source": "https://support.fortinet.com/rss/Software.xml"
   },
   "services": {
    "index": "services/index.json",
-   "record_count": 158,
-   "feed_last_build_date": "2026-12-11T17:42:44-08:00",
+   "record_count": 159,
+   "feed_last_build_date": "2026-12-20T23:11:02-08:00",
    "source": "https://support.fortinet.com/rss/Services.xml"
   }
  }

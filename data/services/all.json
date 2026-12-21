@@ -2,8 +2,8 @@
  "meta": {
   "source": "https://support.fortinet.com/rss/Services.xml",
   "feed_title": "Fortinet Product Lifecycle (Services)",
-  "feed_last_build_date": "2026-12-11T17:42:44-08:00",
-  "record_count": 158
+  "feed_last_build_date": "2026-12-20T23:11:02-08:00",
+  "record_count": 159
  },
  "records": [
   {
@@ -212,6 +212,15 @@
    "end_of_support": "2024-04-02",
    "notice_published": "2023-01-02T06:15:08-08:00",
    "title_raw": "FortiEDR License Bundles"
+  },
+  {
+   "name": "FortiEDR-PAYG-MSSP-FEE",
+   "category": "FortiEDR",
+   "end_of_order": "2027-03-21",
+   "last_service_extension": "2027-03-21",
+   "end_of_support": "2028-03-21",
+   "notice_published": "2026-12-20T23:11:02-08:00",
+   "title_raw": "FortiEDR-PAYG-MSSP-FEE"
   },
   {
    "name": "FortiEDR-Repository-Storage",
