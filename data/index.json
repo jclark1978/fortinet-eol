@@ -4,7 +4,7 @@
   "hardware": {
    "index": "hardware/index.json",
    "record_count": 1496,
-   "feed_last_build_date": "2026-12-20T23:11:02-08:00",
+   "feed_last_build_date": "2026-12-22T14:55:11-08:00",
    "source": "https://support.fortinet.com/rss/Hardware.xml"
   },
   "software": {
@@ -16,7 +16,7 @@
   "services": {
    "index": "services/index.json",
    "record_count": 159,
-   "feed_last_build_date": "2026-12-20T23:11:02-08:00",
+   "feed_last_build_date": "2026-12-22T14:55:11-08:00",
    "source": "https://support.fortinet.com/rss/Services.xml"
   }
  }

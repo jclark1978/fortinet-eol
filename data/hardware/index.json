@@ -1,7 +1,7 @@
 {
  "how_to_use": "Check 'filed_elsewhere' first: it lists models whose name doesn't match the family Fortinet filed them under (FortiSwitch-5203B is filed under FortiGate). Otherwise find the family and read only its file. FortiGate is split by model number: pick the tier containing the model's number (FortiGate-60F -> 60 -> entry-level); FortiWiFi and FortiGate-Rugged are in the FortiGate tiers. If still not found, search hardware/all.csv. Paths are relative to https://raw.githubusercontent.com/jclark1978/fortinet-eol/main/data/",
  "source": "https://support.fortinet.com/rss/Hardware.xml",
- "feed_last_build_date": "2026-12-20T23:11:02-08:00",
+ "feed_last_build_date": "2026-12-22T14:55:11-08:00",
  "record_count": 1496,
  "families": {
   "Accessory": {

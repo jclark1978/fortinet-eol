@@ -2,7 +2,7 @@
  "meta": {
   "source": "https://support.fortinet.com/rss/Services.xml",
   "feed_title": "Fortinet Product Lifecycle (Services)",
-  "feed_last_build_date": "2026-12-20T23:11:02-08:00",
+  "feed_last_build_date": "2026-12-22T14:55:11-08:00",
   "record_count": 159
  },
  "records": [
@@ -732,7 +732,7 @@
    "end_of_order": "2026-10-29",
    "last_service_extension": "2027-03-29",
    "end_of_support": "2027-10-29",
-   "notice_published": "2026-11-25T11:08:00-08:00",
+   "notice_published": "2026-12-22T14:55:11-08:00",
    "title_raw": "FortiSwitchManager"
   },
   {
